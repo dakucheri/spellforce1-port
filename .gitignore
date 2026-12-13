@@ -1,0 +1,4 @@
+assets_out/
+__pycache__/
+*.pyc
+build/

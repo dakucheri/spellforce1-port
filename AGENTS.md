@@ -44,3 +44,7 @@
    - Delete `WATCHDOG_HINT.md` (`rm -f WATCHDOG_HINT.md`) once applied.
 2. **3-Strike Stop-Loop Rule:** NEVER alternate between adding and removing the same code block twice. If a build or test fails 2 times with the same error, STOP editing blindly — print exact values/offsets/errors first to diagnose the root cause.
 3. **Binary Parser Safety:** Before ANY `.resize()` when parsing binary files (`.cff`, `.pak`, `.msb`), ALWAYS validate `chunkSize <= remainingBytes` to prevent `std::length_error`.
+
+## FINALIZATION & EXIT RULE (ANTI-LOOP)
+- Once the build succeeds, verification tests pass, and `PROGRESS.md` / `PORTING_PLAN.md` are updated, **STOP calling tools immediately** and output the final summary message.
+- NEVER re-run `cmake`, `grep`, or `Edit PROGRESS.md` after writing the completion status.

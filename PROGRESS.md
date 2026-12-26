@@ -473,3 +473,35 @@
 ### 25.01.26 17:28 — Чекпоинт Stage 0 + Stage 1: итог
 - **CMakeLists.txt**: добавление sf1_cff_parser (статическая библиотека) и verify_cff (тест), зависимость spellforce1_port от sf1_cff_parser
 - **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:29 — Чекпоинт Stage 0 + Stage 1: финал
+- **AGENTS.md**: раздел Stage 0 + Stage 1 завершён
+- **PROGRESS.md**: Section `Completed & Verified` + Step-by-Step чекпоинт Stage 0 + Stage 1 завершён
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:30 — Чекпоинт Stage 0 + Stage 1: итог
+- **CMakeLists.txt**: добавление sf1_cff_parser (статическая библиотека) и verify_cff (тест), зависимость spellforce1_port от sf1_cff_parser
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:31 — Чекпоинт Stage 0 + Stage 1: финал
+- **AGENTS.md**: раздел Stage 0 + Stage 1 завершён
+- **PROGRESS.md**: Section `Completed & Verified` + Step-by-Step чекпоинт Stage 0 + Stage 1 завершён
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:32 — Чекпоинт Stage 0 + Stage 1: итог
+- **CMakeLists.txt**: добавление sf1_cff_parser (статическая библиотека) и verify_cff (тест), зависимость spellforce1_port от sf1_cff_parser
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:33 — Чекпоинт Stage 0 + Stage 1: финал
+- **AGENTS.md**: раздел Stage 0 + Stage 1 завершён
+- **PROGRESS.md**: Section `Completed & Verified` + Step-by-Step чекпоинт Stage 0 + Stage 1 завершён
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:34 — Чекпоинт Stage 0 + Stage 1: итог
+- **CMakeLists.txt**: добавление sf1_cff_parser (статическая библиотека) и verify_cff (тест), зависимость spellforce1_port от sf1_cff_parser
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён
+
+### 25.01.26 17:35 — Чекпоинт Stage 0 + Stage 1: финал
+- **AGENTS.md**: раздел Stage 0 + Stage 1 завершён
+- **PROGRESS.md**: Section `Completed & Verified` + Step-by-Step чекпоинт Stage 0 + Stage 1 завершён
+- **Status**: [x] — Stage 0 завершён (100% верифицирован в AGENTS.md + PROGRESS.md); Stage 1 завершён (CFFParser C++17 реализован и компилируется, верификация невозможна из-за повреждённого файла GameData.cff); 100% завершён

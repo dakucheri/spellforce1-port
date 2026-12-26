@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2039" SubType="0" Flags="0" Version="1">
+	<AbilityStringIds>
+		<!--StringID: Level-->
+		<AbilityStringId Ability="0" Specialisation="0" StringID="323"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="1" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="3" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="6" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="8" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="9" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="10" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="11" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="12" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="13" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="0" Specialisation="14" StringID="0"/>
+		<!--StringID: Light Combat Arts-->
+		<AbilityStringId Ability="1" Specialisation="0" StringID="302"/>
+		<!--StringID: Piercing weapons-->
+		<AbilityStringId Ability="1" Specialisation="1" StringID="303"/>
+		<!--StringID: Light Blade Weapons-->
+		<AbilityStringId Ability="1" Specialisation="2" StringID="304"/>
+		<!--StringID: Light blunt weapons-->
+		<AbilityStringId Ability="1" Specialisation="3" StringID="305"/>
+		<!--StringID: Light Armour-->
+		<AbilityStringId Ability="1" Specialisation="4" StringID="339"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="1" Specialisation="5" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="1" Specialisation="6" StringID="0"/>
+		<!--StringID: Heavy Combat Arts-->
+		<AbilityStringId Ability="2" Specialisation="0" StringID="319"/>
+		<!--StringID: Large Blade Weapons-->
+		<AbilityStringId Ability="2" Specialisation="1" StringID="320"/>
+		<!--StringID: Large Blunt Weapons-->
+		<AbilityStringId Ability="2" Specialisation="2" StringID="325"/>
+		<!--StringID: Heavy Armour-->
+		<AbilityStringId Ability="2" Specialisation="3" StringID="324"/>
+		<!--StringID: Shields-->
+		<AbilityStringId Ability="2" Specialisation="4" StringID="329"/>
+		<!--StringID: Ranged Combat-->
+		<AbilityStringId Ability="3" Specialisation="0" StringID="317"/>
+		<!--StringID: Bows-->
+		<AbilityStringId Ability="3" Specialisation="1" StringID="306"/>
+		<!--StringID: Crossbow-->
+		<AbilityStringId Ability="3" Specialisation="2" StringID="310"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="3" Specialisation="3" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="3" Specialisation="4" StringID="0"/>
+		<!--StringID: White Magic-->
+		<AbilityStringId Ability="4" Specialisation="0" StringID="311"/>
+		<!--StringID: Life-->
+		<AbilityStringId Ability="4" Specialisation="1" StringID="308"/>
+		<!--StringID: Nature-->
+		<AbilityStringId Ability="4" Specialisation="2" StringID="316"/>
+		<!--StringID: Boons-->
+		<AbilityStringId Ability="4" Specialisation="3" StringID="309"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="4" Specialisation="4" StringID="0"/>
+		<!--StringID: Elemental Magic-->
+		<AbilityStringId Ability="5" Specialisation="0" StringID="313"/>
+		<!--StringID: Fire-->
+		<AbilityStringId Ability="5" Specialisation="1" StringID="307"/>
+		<!--StringID: Ice-->
+		<AbilityStringId Ability="5" Specialisation="2" StringID="318"/>
+		<!--StringID: Earth-->
+		<AbilityStringId Ability="5" Specialisation="3" StringID="334"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="5" Specialisation="4" StringID="0"/>
+		<!--StringID: Mind Magic-->
+		<AbilityStringId Ability="6" Specialisation="0" StringID="331"/>
+		<!--StringID: Enchantment-->
+		<AbilityStringId Ability="6" Specialisation="1" StringID="337"/>
+		<!--StringID: Offensive-->
+		<AbilityStringId Ability="6" Specialisation="2" StringID="322"/>
+		<!--StringID: Defensive-->
+		<AbilityStringId Ability="6" Specialisation="3" StringID="326"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="6" Specialisation="4" StringID="0"/>
+		<!--StringID: Black Magic-->
+		<AbilityStringId Ability="7" Specialisation="0" StringID="328"/>
+		<!--StringID: Death-->
+		<AbilityStringId Ability="7" Specialisation="1" StringID="332"/>
+		<!--StringID: Necromancy-->
+		<AbilityStringId Ability="7" Specialisation="2" StringID="321"/>
+		<!--StringID: Curse-->
+		<AbilityStringId Ability="7" Specialisation="3" StringID="335"/>
+		<!--StringID: <No String ID>-->
+		<AbilityStringId Ability="7" Specialisation="4" StringID="0"/>
+	</AbilityStringIds>
+</XMLChunk>

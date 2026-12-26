@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2057" SubType="0" Flags="0" Version="2">
+	<ObjectOutlines>
+		<!--Coordinates may be negative; they are signed 16bit integers.-->
+		<ObjectOutline ObjectID="769" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-2" Y="-87"/>
+			<Coords2D X="135" Y="-100"/>
+			<Coords2D X="231" Y="0"/>
+			<Coords2D X="141" Y="95"/>
+			<Coords2D X="0" Y="90"/>
+			<Coords2D X="-92" Y="-2"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="771" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-510" Y="-640"/>
+			<Coords2D X="-190" Y="-640"/>
+			<Coords2D X="-190" Y="60"/>
+			<Coords2D X="190" Y="60"/>
+			<Coords2D X="190" Y="-640"/>
+			<Coords2D X="520" Y="-640"/>
+			<Coords2D X="520" Y="670"/>
+			<Coords2D X="-530" Y="670"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="772" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-313" Y="256"/>
+			<Coords2D X="-434" Y="149"/>
+			<Coords2D X="-436" Y="-18"/>
+			<Coords2D X="-332" Y="-117"/>
+			<Coords2D X="-294" Y="-300"/>
+			<Coords2D X="-118" Y="-341"/>
+			<Coords2D X="-113" Y="-216"/>
+			<Coords2D X="-243" Y="-42"/>
+			<Coords2D X="-238" Y="125"/>
+			<Coords2D X="245" Y="113"/>
+			<Coords2D X="231" Y="-69"/>
+			<Coords2D X="115" Y="-218"/>
+			<Coords2D X="115" Y="-348"/>
+			<Coords2D X="305" Y="-310"/>
+			<Coords2D X="339" Y="-165"/>
+			<Coords2D X="440" Y="-16"/>
+			<Coords2D X="433" Y="147"/>
+			<Coords2D X="349" Y="263"/>
+			<Coords2D X="245" Y="439"/>
+			<Coords2D X="-219" Y="439"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="773" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-439" Y="547"/>
+			<Coords2D X="-533" Y="283"/>
+			<Coords2D X="-493" Y="-82"/>
+			<Coords2D X="-323" Y="-284"/>
+			<Coords2D X="-152" Y="-324"/>
+			<Coords2D X="-146" Y="-142"/>
+			<Coords2D X="-285" Y="91"/>
+			<Coords2D X="-1" Y="139"/>
+			<Coords2D X="310" Y="103"/>
+			<Coords2D X="156" Y="-134"/>
+			<Coords2D X="150" Y="-332"/>
+			<Coords2D X="387" Y="-242"/>
+			<Coords2D X="489" Y="-68"/>
+			<Coords2D X="523" Y="280"/>
+			<Coords2D X="426" Y="504"/>
+			<Coords2D X="137" Y="678"/>
+			<Coords2D X="-144" Y="684"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="774" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-212" Y="57"/>
+			<Coords2D X="243" Y="50"/>
+			<Coords2D X="243" Y="-465"/>
+			<Coords2D X="351" Y="-460"/>
+			<Coords2D X="375" Y="-50"/>
+			<Coords2D X="481" Y="-62"/>
+			<Coords2D X="493" Y="72"/>
+			<Coords2D X="373" Y="106"/>
+			<Coords2D X="358" Y="359"/>
+			<Coords2D X="-349" Y="363"/>
+			<Coords2D X="-359" Y="96"/>
+			<Coords2D X="-479" Y="89"/>
+			<Coords2D X="-470" Y="-72"/>
+			<Coords2D X="-357" Y="-77"/>
+			<Coords2D X="-357" Y="-460"/>
+			<Coords2D X="-372" Y="-466"/>
+			<Coords2D X="-298" Y="-471"/>
+			<Coords2D X="-272" Y="-476"/>
+			<Coords2D X="-249" Y="-478"/>
+			<Coords2D X="-230" Y="-479"/>
+			<Coords2D X="-218" Y="-476"/>
+			<Coords2D X="-212" Y="-470"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="775" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-180" Y="-380"/>
+			<Coords2D X="-180" Y="210"/>
+			<Coords2D X="190" Y="220"/>
+			<Coords2D X="180" Y="-380"/>
+			<Coords2D X="370" Y="-380"/>
+			<Coords2D X="370" Y="-200"/>
+			<Coords2D X="500" Y="-200"/>
+			<Coords2D X="500" Y="660"/>
+			<Coords2D X="-490" Y="660"/>
+			<Coords2D X="-490" Y="-210"/>
+			<Coords2D X="-380" Y="-200"/>
+			<Coords2D X="-380" Y="-380"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="776" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-221" Y="120"/>
+			<Coords2D X="246" Y="120"/>
+			<Coords2D X="257" Y="-17"/>
+			<Coords2D X="236" Y="-186"/>
+			<Coords2D X="116" Y="-259"/>
+			<Coords2D X="113" Y="-329"/>
+			<Coords2D X="292" Y="-317"/>
+			<Coords2D X="438" Y="-35"/>
+			<Coords2D X="448" Y="160"/>
+			<Coords2D X="189" Y="445"/>
+			<Coords2D X="-183" Y="452"/>
+			<Coords2D X="-434" Y="198"/>
+			<Coords2D X="-450" Y="-17"/>
+			<Coords2D X="-268" Y="-334"/>
+			<Coords2D X="-97" Y="-339"/>
+			<Coords2D X="-92" Y="-241"/>
+			<Coords2D X="-213" Y="-204"/>
+			<Coords2D X="-248" Y="-12"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="777" OutlineID="1" bCastShadow="0">
+			<Coords2D X="190" Y="-500"/>
+			<Coords2D X="490" Y="-510"/>
+			<Coords2D X="510" Y="-240"/>
+			<Coords2D X="600" Y="-220"/>
+			<Coords2D X="610" Y="240"/>
+			<Coords2D X="500" Y="240"/>
+			<Coords2D X="500" Y="520"/>
+			<Coords2D X="220" Y="520"/>
+			<Coords2D X="220" Y="610"/>
+			<Coords2D X="-210" Y="610"/>
+			<Coords2D X="-210" Y="520"/>
+			<Coords2D X="-500" Y="520"/>
+			<Coords2D X="-500" Y="230"/>
+			<Coords2D X="-630" Y="240"/>
+			<Coords2D X="-620" Y="-200"/>
+			<Coords2D X="-520" Y="-210"/>
+			<Coords2D X="-490" Y="-480"/>
+			<Coords2D X="-220" Y="-490"/>
+			<Coords2D X="-220" Y="-220"/>
+			<Coords2D X="-350" Y="-210"/>
+			<Coords2D X="-350" Y="200"/>
+			<Coords2D X="-210" Y="200"/>
+			<Coords2D X="-210" Y="340"/>
+			<Coords2D X="220" Y="340"/>
+			<Coords2D X="210" Y="190"/>
+			<Coords2D X="330" Y="180"/>
+			<Coords2D X="340" Y="-220"/>
+			<Coords2D X="180" Y="-220"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="780" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-170" Y="5"/>
+			<Coords2D X="-50" Y="-64"/>
+			<Coords2D X="153" Y="50"/>
+			<Coords2D X="152" Y="50"/>
+			<Coords2D X="-158" Y="54"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="781" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-102" Y="8"/>
+			<Coords2D X="5" Y="-46"/>
+			<Coords2D X="-20" Y="-118"/>
+			<Coords2D X="42" Y="-163"/>
+			<Coords2D X="135" Y="-48"/>
+			<Coords2D X="137" Y="21"/>
+			<Coords2D X="-89" Y="92"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="782" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-320" Y="76"/>
+			<Coords2D X="-350" Y="49"/>
+			<Coords2D X="-350" Y="-94"/>
+			<Coords2D X="-260" Y="-124"/>
+			<Coords2D X="-170" Y="-55"/>
+			<Coords2D X="222" Y="55"/>
+			<Coords2D X="213" Y="41"/>
+			<Coords2D X="-207" Y="38"/>
+			<Coords2D X="-233" Y="174"/>
+			<Coords2D X="-317" Y="174"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="783" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-162" Y="-62"/>
+			<Coords2D X="213" Y="-58"/>
+			<Coords2D X="213" Y="40"/>
+			<Coords2D X="-153" Y="45"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="784" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-155" Y="93"/>
+			<Coords2D X="-133" Y="51"/>
+			<Coords2D X="-105" Y="-70"/>
+			<Coords2D X="219" Y="-66"/>
+			<Coords2D X="218" Y="41"/>
+			<Coords2D X="9" Y="47"/>
+			<Coords2D X="9" Y="216"/>
+			<Coords2D X="-151" Y="217"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="785" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-155" Y="93"/>
+			<Coords2D X="-215" Y="-28"/>
+			<Coords2D X="-140" Y="-84"/>
+			<Coords2D X="261" Y="-86"/>
+			<Coords2D X="236" Y="69"/>
+			<Coords2D X="-32" Y="66"/>
+			<Coords2D X="-57" Y="94"/>
+			<Coords2D X="-277" Y="98"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="863" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-200" Y="200"/>
+			<Coords2D X="200" Y="200"/>
+			<Coords2D X="200" Y="-200"/>
+			<Coords2D X="-200" Y="-200"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="919" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-225" Y="225"/>
+			<Coords2D X="65" Y="225"/>
+			<Coords2D X="200" Y="183"/>
+			<Coords2D X="335" Y="0"/>
+			<Coords2D X="140" Y="-200"/>
+			<Coords2D X="-165" Y="-200"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="925" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-200" Y="300"/>
+			<Coords2D X="200" Y="300"/>
+			<Coords2D X="200" Y="-200"/>
+			<Coords2D X="-200" Y="-200"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="948" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-365" Y="300"/>
+			<Coords2D X="115" Y="300"/>
+			<Coords2D X="115" Y="-430"/>
+			<Coords2D X="-365" Y="-430"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1956" OutlineID="1" bCastShadow="1">
+			<Coords2D X="304" Y="-373"/>
+			<Coords2D X="354" Y="-236"/>
+			<Coords2D X="482" Y="-142"/>
+			<Coords2D X="376" Y="-14"/>
+			<Coords2D X="154" Y="372"/>
+			<Coords2D X="-84" Y="336"/>
+			<Coords2D X="-215" Y="191"/>
+			<Coords2D X="-267" Y="73"/>
+			<Coords2D X="-385" Y="-57"/>
+			<Coords2D X="-396" Y="-373"/>
+			<Coords2D X="-292" Y="-488"/>
+			<Coords2D X="-108" Y="-485"/>
+			<Coords2D X="-92" Y="-373"/>
+			<Coords2D X="-256" Y="-340"/>
+			<Coords2D X="-245" Y="-173"/>
+			<Coords2D X="-229" Y="-79"/>
+			<Coords2D X="-122" Y="-38"/>
+			<Coords2D X="-76" Y="180"/>
+			<Coords2D X="30" Y="172"/>
+			<Coords2D X="126" Y="51"/>
+			<Coords2D X="200" Y="-140"/>
+			<Coords2D X="195" Y="-348"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1957" OutlineID="1" bCastShadow="1">
+			<Coords2D X="42" Y="-862"/>
+			<Coords2D X="164" Y="-854"/>
+			<Coords2D X="318" Y="-667"/>
+			<Coords2D X="310" Y="-187"/>
+			<Coords2D X="428" Y="-179"/>
+			<Coords2D X="439" Y="-33"/>
+			<Coords2D X="431" Y="366"/>
+			<Coords2D X="277" Y="374"/>
+			<Coords2D X="277" Y="223"/>
+			<Coords2D X="39" Y="241"/>
+			<Coords2D X="13" Y="575"/>
+			<Coords2D X="-114" Y="553"/>
+			<Coords2D X="-125" Y="293"/>
+			<Coords2D X="-265" Y="230"/>
+			<Coords2D X="-408" Y="230"/>
+			<Coords2D X="-408" Y="117"/>
+			<Coords2D X="-532" Y="58"/>
+			<Coords2D X="-540" Y="-205"/>
+			<Coords2D X="-254" Y="-183"/>
+			<Coords2D X="-257" Y="73"/>
+			<Coords2D X="39" Y="139"/>
+			<Coords2D X="149" Y="32"/>
+			<Coords2D X="145" Y="-473"/>
+			<Coords2D X="28" Y="-509"/>
+			<Coords2D X="-96" Y="-667"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1958" OutlineID="1" bCastShadow="1">
+			<Coords2D X="631" Y="-662"/>
+			<Coords2D X="868" Y="-597"/>
+			<Coords2D X="875" Y="-232"/>
+			<Coords2D X="751" Y="-53"/>
+			<Coords2D X="755" Y="79"/>
+			<Coords2D X="603" Y="72"/>
+			<Coords2D X="594" Y="200"/>
+			<Coords2D X="440" Y="316"/>
+			<Coords2D X="216" Y="318"/>
+			<Coords2D X="11" Y="318"/>
+			<Coords2D X="-101" Y="492"/>
+			<Coords2D X="-236" Y="427"/>
+			<Coords2D X="-190" Y="224"/>
+			<Coords2D X="-227" Y="-145"/>
+			<Coords2D X="-482" Y="-227"/>
+			<Coords2D X="-480" Y="-353"/>
+			<Coords2D X="-332" Y="-360"/>
+			<Coords2D X="-351" Y="-617"/>
+			<Coords2D X="-182" Y="-623"/>
+			<Coords2D X="-179" Y="-371"/>
+			<Coords2D X="-81" Y="-299"/>
+			<Coords2D X="-64" Y="61"/>
+			<Coords2D X="74" Y="55"/>
+			<Coords2D X="79" Y="-60"/>
+			<Coords2D X="213" Y="-68"/>
+			<Coords2D X="379" Y="-75"/>
+			<Coords2D X="375" Y="-197"/>
+			<Coords2D X="477" Y="-212"/>
+			<Coords2D X="483" Y="-338"/>
+			<Coords2D X="359" Y="-366"/>
+			<Coords2D X="357" Y="-504"/>
+			<Coords2D X="355" Y="-636"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1960" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-209" Y="-360"/>
+			<Coords2D X="-83" Y="-364"/>
+			<Coords2D X="-70" Y="-243"/>
+			<Coords2D X="48" Y="-239"/>
+			<Coords2D X="58" Y="-72"/>
+			<Coords2D X="-56" Y="-73"/>
+			<Coords2D X="-54" Y="55"/>
+			<Coords2D X="40" Y="81"/>
+			<Coords2D X="53" Y="216"/>
+			<Coords2D X="179" Y="210"/>
+			<Coords2D X="198" Y="345"/>
+			<Coords2D X="341" Y="340"/>
+			<Coords2D X="338" Y="490"/>
+			<Coords2D X="332" Y="624"/>
+			<Coords2D X="265" Y="761"/>
+			<Coords2D X="76" Y="746"/>
+			<Coords2D X="-70" Y="745"/>
+			<Coords2D X="-61" Y="483"/>
+			<Coords2D X="-229" Y="462"/>
+			<Coords2D X="-249" Y="320"/>
+			<Coords2D X="-349" Y="338"/>
+			<Coords2D X="-358" Y="196"/>
+			<Coords2D X="-205" Y="187"/>
+			<Coords2D X="-234" Y="43"/>
+			<Coords2D X="-368" Y="49"/>
+			<Coords2D X="-368" Y="-87"/>
+			<Coords2D X="-231" Y="-111"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1960" OutlineID="2" bCastShadow="1">
+			<Coords2D X="625" Y="-403"/>
+			<Coords2D X="766" Y="-394"/>
+			<Coords2D X="768" Y="-233"/>
+			<Coords2D X="1034" Y="-242"/>
+			<Coords2D X="1039" Y="-94"/>
+			<Coords2D X="973" Y="56"/>
+			<Coords2D X="927" Y="61"/>
+			<Coords2D X="890" Y="302"/>
+			<Coords2D X="644" Y="307"/>
+			<Coords2D X="639" Y="19"/>
+			<Coords2D X="598" Y="-67"/>
+			<Coords2D X="473" Y="-75"/>
+			<Coords2D X="486" Y="-350"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1964" OutlineID="1" bCastShadow="1">
+			<Coords2D X="59" Y="-226"/>
+			<Coords2D X="63" Y="-70"/>
+			<Coords2D X="205" Y="-60"/>
+			<Coords2D X="210" Y="358"/>
+			<Coords2D X="-78" Y="353"/>
+			<Coords2D X="-77" Y="201"/>
+			<Coords2D X="-231" Y="202"/>
+			<Coords2D X="-233" Y="64"/>
+			<Coords2D X="-331" Y="66"/>
+			<Coords2D X="-337" Y="-215"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1965" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-68" Y="-222"/>
+			<Coords2D X="236" Y="-226"/>
+			<Coords2D X="231" Y="186"/>
+			<Coords2D X="-204" Y="199"/>
+			<Coords2D X="-212" Y="38"/>
+			<Coords2D X="-464" Y="49"/>
+			<Coords2D X="-465" Y="-66"/>
+			<Coords2D X="-349" Y="-74"/>
+			<Coords2D X="-354" Y="-210"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1966" OutlineID="1" bCastShadow="1">
+			<Coords2D X="84" Y="-231"/>
+			<Coords2D X="205" Y="-225"/>
+			<Coords2D X="197" Y="201"/>
+			<Coords2D X="-102" Y="198"/>
+			<Coords2D X="-195" Y="93"/>
+			<Coords2D X="-182" Y="-46"/>
+			<Coords2D X="-462" Y="-51"/>
+			<Coords2D X="-458" Y="-194"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1967" OutlineID="1" bCastShadow="1">
+			<Coords2D X="0" Y="-220"/>
+			<Coords2D X="192" Y="-170"/>
+			<Coords2D X="179" Y="97"/>
+			<Coords2D X="326" Y="94"/>
+			<Coords2D X="323" Y="216"/>
+			<Coords2D X="-336" Y="185"/>
+			<Coords2D X="-325" Y="71"/>
+			<Coords2D X="-185" Y="75"/>
+			<Coords2D X="-188" Y="-54"/>
+			<Coords2D X="-56" Y="-59"/>
+			<Coords2D X="-54" Y="-216"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1968" OutlineID="1" bCastShadow="1">
+			<Coords2D X="71" Y="-196"/>
+			<Coords2D X="71" Y="-65"/>
+			<Coords2D X="463" Y="-69"/>
+			<Coords2D X="464" Y="69"/>
+			<Coords2D X="-198" Y="70"/>
+			<Coords2D X="-214" Y="-313"/>
+			<Coords2D X="-68" Y="-325"/>
+			<Coords2D X="-61" Y="-177"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="1969" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-68" Y="-193"/>
+			<Coords2D X="101" Y="-191"/>
+			<Coords2D X="99" Y="-60"/>
+			<Coords2D X="216" Y="-59"/>
+			<Coords2D X="204" Y="72"/>
+			<Coords2D X="-75" Y="70"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2013" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-220" Y="40"/>
+			<Coords2D X="360" Y="40"/>
+			<Coords2D X="360" Y="480"/>
+			<Coords2D X="-220" Y="480"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2112" OutlineID="1" bCastShadow="1">
+			<Coords2D X="490" Y="-226"/>
+			<Coords2D X="494" Y="-65"/>
+			<Coords2D X="653" Y="-67"/>
+			<Coords2D X="649" Y="218"/>
+			<Coords2D X="492" Y="225"/>
+			<Coords2D X="487" Y="480"/>
+			<Coords2D X="219" Y="641"/>
+			<Coords2D X="-359" Y="637"/>
+			<Coords2D X="-364" Y="355"/>
+			<Coords2D X="-518" Y="362"/>
+			<Coords2D X="-509" Y="-205"/>
+			<Coords2D X="-227" Y="-208"/>
+			<Coords2D X="-214" Y="468"/>
+			<Coords2D X="226" Y="459"/>
+			<Coords2D X="219" Y="225"/>
+			<Coords2D X="344" Y="209"/>
+			<Coords2D X="333" Y="-228"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2114" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-380" Y="40"/>
+			<Coords2D X="380" Y="40"/>
+			<Coords2D X="380" Y="500"/>
+			<Coords2D X="-380" Y="500"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2141" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-800" Y="-240"/>
+			<Coords2D X="780" Y="-240"/>
+			<Coords2D X="780" Y="230"/>
+			<Coords2D X="-800" Y="220"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2142" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-520" Y="-220"/>
+			<Coords2D X="520" Y="-220"/>
+			<Coords2D X="520" Y="230"/>
+			<Coords2D X="-520" Y="240"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2434" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-160" Y="-160"/>
+			<Coords2D X="-160" Y="160"/>
+			<Coords2D X="160" Y="160"/>
+			<Coords2D X="160" Y="-160"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2435" OutlineID="1" bCastShadow="0">
+			<Coords2D X="-610" Y="140"/>
+			<Coords2D X="-550" Y="-280"/>
+			<Coords2D X="-280" Y="-530"/>
+			<Coords2D X="-190" Y="-370"/>
+			<Coords2D X="-400" Y="-120"/>
+			<Coords2D X="-300" Y="0"/>
+			<Coords2D X="-230" Y="220"/>
+			<Coords2D X="0" Y="270"/>
+			<Coords2D X="210" Y="240"/>
+			<Coords2D X="290" Y="0"/>
+			<Coords2D X="400" Y="-120"/>
+			<Coords2D X="190" Y="-370"/>
+			<Coords2D X="280" Y="-530"/>
+			<Coords2D X="560" Y="-290"/>
+			<Coords2D X="620" Y="140"/>
+			<Coords2D X="420" Y="470"/>
+			<Coords2D X="0" Y="650"/>
+			<Coords2D X="-450" Y="450"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2527" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-1520" Y="-1370"/>
+			<Coords2D X="-1150" Y="-1380"/>
+			<Coords2D X="-940" Y="-610"/>
+			<Coords2D X="-450" Y="-110"/>
+			<Coords2D X="-170" Y="40"/>
+			<Coords2D X="-170" Y="370"/>
+			<Coords2D X="-630" Y="190"/>
+			<Coords2D X="-1060" Y="-170"/>
+			<Coords2D X="-1310" Y="-460"/>
+			<Coords2D X="-1510" Y="-1100"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2528" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-2230" Y="1830"/>
+			<Coords2D X="-1800" Y="1040"/>
+			<Coords2D X="-1380" Y="660"/>
+			<Coords2D X="-830" Y="340"/>
+			<Coords2D X="-190" Y="190"/>
+			<Coords2D X="-190" Y="520"/>
+			<Coords2D X="-960" Y="810"/>
+			<Coords2D X="-1580" Y="1300"/>
+			<Coords2D X="-1920" Y="1940"/>
+			<Coords2D X="-1910" Y="2590"/>
+			<Coords2D X="-2270" Y="2590"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2529" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-2150" Y="410"/>
+			<Coords2D X="-2150" Y="150"/>
+			<Coords2D X="-1710" Y="110"/>
+			<Coords2D X="-1170" Y="300"/>
+			<Coords2D X="-500" Y="330"/>
+			<Coords2D X="-160" Y="490"/>
+			<Coords2D X="-40" Y="1010"/>
+			<Coords2D X="-50" Y="1700"/>
+			<Coords2D X="120" Y="1980"/>
+			<Coords2D X="110" Y="2340"/>
+			<Coords2D X="-120" Y="2340"/>
+			<Coords2D X="-180" Y="2030"/>
+			<Coords2D X="-310" Y="1760"/>
+			<Coords2D X="-330" Y="1070"/>
+			<Coords2D X="-420" Y="670"/>
+			<Coords2D X="-1110" Y="610"/>
+			<Coords2D X="-1790" Y="450"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2530" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-1170" Y="610"/>
+			<Coords2D X="-1180" Y="210"/>
+			<Coords2D X="-640" Y="210"/>
+			<Coords2D X="-140" Y="80"/>
+			<Coords2D X="310" Y="170"/>
+			<Coords2D X="690" Y="180"/>
+			<Coords2D X="1220" Y="220"/>
+			<Coords2D X="1210" Y="530"/>
+			<Coords2D X="440" Y="510"/>
+			<Coords2D X="-50" Y="430"/>
+			<Coords2D X="-510" Y="510"/>
+			<Coords2D X="-860" Y="610"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2531" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-1310" Y="400"/>
+			<Coords2D X="-1310" Y="70"/>
+			<Coords2D X="-520" Y="70"/>
+			<Coords2D X="90" Y="170"/>
+			<Coords2D X="380" Y="180"/>
+			<Coords2D X="1070" Y="80"/>
+			<Coords2D X="1070" Y="380"/>
+			<Coords2D X="440" Y="450"/>
+			<Coords2D X="80" Y="550"/>
+			<Coords2D X="-510" Y="450"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2533" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-230" Y="-230"/>
+			<Coords2D X="230" Y="-230"/>
+			<Coords2D X="240" Y="230"/>
+			<Coords2D X="-240" Y="230"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2534" OutlineID="1" bCastShadow="1">
+			<Coords2D X="200" Y="-200"/>
+			<Coords2D X="210" Y="500"/>
+			<Coords2D X="-360" Y="510"/>
+			<Coords2D X="-350" Y="-220"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2535" OutlineID="1" bCastShadow="1">
+			<Coords2D X="360" Y="-360"/>
+			<Coords2D X="360" Y="220"/>
+			<Coords2D X="-230" Y="230"/>
+			<Coords2D X="-220" Y="-350"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2536" OutlineID="1" bCastShadow="1">
+			<Coords2D X="350" Y="-350"/>
+			<Coords2D X="360" Y="360"/>
+			<Coords2D X="-370" Y="360"/>
+			<Coords2D X="-370" Y="-360"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2583" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-390" Y="50"/>
+			<Coords2D X="390" Y="50"/>
+			<Coords2D X="390" Y="380"/>
+			<Coords2D X="-370" Y="390"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2602" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-490" Y="330"/>
+			<Coords2D X="-490" Y="50"/>
+			<Coords2D X="490" Y="50"/>
+			<Coords2D X="480" Y="330"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2607" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-390" Y="50"/>
+			<Coords2D X="390" Y="50"/>
+			<Coords2D X="390" Y="380"/>
+			<Coords2D X="-370" Y="390"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2611" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-220" Y="-360"/>
+			<Coords2D X="80" Y="-370"/>
+			<Coords2D X="90" Y="-230"/>
+			<Coords2D X="370" Y="-240"/>
+			<Coords2D X="370" Y="240"/>
+			<Coords2D X="220" Y="240"/>
+			<Coords2D X="220" Y="380"/>
+			<Coords2D X="70" Y="390"/>
+			<Coords2D X="70" Y="530"/>
+			<Coords2D X="-230" Y="540"/>
+			<Coords2D X="-240" Y="220"/>
+			<Coords2D X="-370" Y="210"/>
+			<Coords2D X="-380" Y="90"/>
+			<Coords2D X="-520" Y="90"/>
+			<Coords2D X="-520" Y="-70"/>
+			<Coords2D X="-370" Y="-70"/>
+			<Coords2D X="-370" Y="-200"/>
+			<Coords2D X="-210" Y="-200"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="2772" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-650" Y="50"/>
+			<Coords2D X="750" Y="60"/>
+			<Coords2D X="760" Y="390"/>
+			<Coords2D X="-660" Y="380"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="3022" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-350" Y="60"/>
+			<Coords2D X="360" Y="60"/>
+			<Coords2D X="360" Y="350"/>
+			<Coords2D X="-360" Y="340"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="3071" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-230" Y="60"/>
+			<Coords2D X="220" Y="60"/>
+			<Coords2D X="220" Y="230"/>
+			<Coords2D X="-220" Y="230"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="3158" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-660" Y="60"/>
+			<Coords2D X="650" Y="60"/>
+			<Coords2D X="650" Y="220"/>
+			<Coords2D X="-650" Y="220"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="3160" OutlineID="1" bCastShadow="1">
+			<Coords2D X="-520" Y="60"/>
+			<Coords2D X="500" Y="60"/>
+			<Coords2D X="500" Y="220"/>
+			<Coords2D X="-510" Y="220"/>
+		</ObjectOutline>
+		<ObjectOutline ObjectID="3240" OutlineID="1" bCastShadow="1">
+			<Coords2D X="120" Y="-120"/>
+			<Coords2D X="120" Y="120"/>
+			<Coords2D X="-120" Y="120"/>
+			<Coords2D X="-120" Y="-120"/>
+		</ObjectOutline>
+	</ObjectOutlines>
+</XMLChunk>

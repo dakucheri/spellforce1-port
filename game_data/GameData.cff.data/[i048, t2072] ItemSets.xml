@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2072" SubType="0" Flags="0" Version="1">
+	<ItemSets>
+		<!--StringID: Rune magic - The effect of the items in the set is increased by 50%%%.-->
+		<!--Item effect: RuneMagic-->
+		<ItemSet SetID="1" StringID="37127" Effect="1"/>
+		<!--StringID: Aonirs Light - Regeneration of Mana and life points by 50%%%.-->
+		<!--Item effect: AonirsLight-->
+		<ItemSet SetID="2" StringID="37128" Effect="2"/>
+		<!--StringID: Counterattack - with a 10%%% chance that an enemy hand-to-hand fighter will hit himself, if his target is the carrier.-->
+		<!--Item effect: Riposte-->
+		<ItemSet SetID="3" StringID="37136" Effect="3"/>
+		<!--StringID: Critical hand-to-hand hits - with a 10%%% chance for the carrier to cause 3 times as much damage during hand-to-hand combat.-->
+		<!--Item effect: CriticalHitMelee-->
+		<ItemSet SetID="4" StringID="37135" Effect="4"/>
+		<!--StringID: Critical Long-distance hits - with a 10%%% chance for the carrier to cause 4 times as much damage during long-distance combat.-->
+		<!--Item effect: CriticalHitRange-->
+		<ItemSet SetID="5" StringID="37134" Effect="5"/>
+		<!--StringID: Efficient magic - every spell (except for auras) costs 20%%% less Mana.-->
+		<!--Item effect: EfficientCasting-->
+		<ItemSet SetID="6" StringID="37131" Effect="6"/>
+		<!--StringID: Efficient Aura - every Aura spell costs 33%%% less Mana.-->
+		<!--Item effect: EfficientCastingAura-->
+		<ItemSet SetID="7" StringID="37133" Effect="7"/>
+		<!--StringID: Critical magic hits - All damage-spells have a doubled effect with 25%%% damage-->
+		<!--Item effect: CriticalHitMagic-->
+		<ItemSet SetID="8" StringID="37132" Effect="8"/>
+		<!--StringID: Healing - All healing spells have a 50%%% higher effect.-->
+		<!--Item effect: HealingPower-->
+		<ItemSet SetID="9" StringID="37129" Effect="9"/>
+		<!--StringID: Devine Runes - the effects of the set-items are increased by 50%%%.-->
+		<!--Item effect: RuneMagic-->
+		<ItemSet SetID="10" StringID="37518" Effect="1"/>
+		<!--StringID: Aonir's Power - Regeneration of Life and Mana increases by 50%%%-->
+		<!--Item effect: AonirsLight-->
+		<ItemSet SetID="11" StringID="37519" Effect="2"/>
+		<!--StringID: Zerbo's Protection - 10%%% chance that an enemy hand-to-hand fighter will hit himself, if he is targeting the carrier.-->
+		<!--Item effect: Riposte-->
+		<ItemSet SetID="12" StringID="37520" Effect="3"/>
+		<!--StringID: Niethalf's Blessing: 10%%% chance that the carrier will cause 3x damage in hand-to-hand combat.-->
+		<!--Item effect: CriticalHitMelee-->
+		<ItemSet SetID="13" StringID="37521" Effect="4"/>
+		<!--StringID: Elen's Breath - 10%%% chance that the carrier will cause 4x damage in long-distance combat.-->
+		<!--Item effect: CriticalHitRange-->
+		<ItemSet SetID="14" StringID="37522" Effect="5"/>
+		<!--StringID: Ereon's Knowledge - Every spell (except Auras) costs 20%%% less Mana.-->
+		<!--Item effect: EfficientCasting-->
+		<ItemSet SetID="15" StringID="37523" Effect="6"/>
+		<!--StringID: Tiara's Power - Every Aura costs 33%%% less Mana.-->
+		<!--Item effect: EfficientCastingAura-->
+		<ItemSet SetID="16" StringID="37524" Effect="7"/>
+		<!--StringID: Nor's Revenge - 25%%% chance that all damage spells will cause 2x damage.-->
+		<!--Item effect: CriticalHitMagic-->
+		<ItemSet SetID="17" StringID="37525" Effect="8"/>
+		<!--StringID: Shanna's Healing - the effect of all healing spells increases by 50%%%.-->
+		<!--Item effect: HealingPower-->
+		<ItemSet SetID="18" StringID="37526" Effect="9"/>
+		<!--StringID: Rune of the Pantheon - the effects of the set-items are increased by 50%%%.-->
+		<!--Item effect: RuneMagic-->
+		<ItemSet SetID="19" StringID="42164" Effect="1"/>
+	</ItemSets>
+</XMLChunk>

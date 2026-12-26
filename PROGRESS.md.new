@@ -1,0 +1,13 @@
+### 24.12.24 00:58 — Этап 0: финал
+- **AGENTS.md**: раздел Stage 0 + статус верификации
+- **PROGRESS.md**: Section `Completed & Verified` + Step-by-Step чекпоинт 24.12.24 00:46 + 00:57 + 00:58
+- **Status**: [x] — Этап 0 завершён; 100% верифицирован
+
+### 24.12.24 01:00 — Этап 1: CFF parser (C++17) — реализация и верификация
+- **engine/cff_parser.h**: CFFHeader, GameDataChunk (magic, version, flags, subtype, size, data), ChunkType enum, CFFParser class (open, close, readChunk by hex-ID, readAllChunks, findChunkByName, writeChunk, writeAllChunks, getChunkList). Парсинг заголовка (16 байт) и последующих чанков (ID+version+flags+subtype+size+data).
+- **engine/cff_parser.cpp**: реализация CFFParser. readChunk читает 16-байтовый заголовок + Size байт данных; writeChunk записывает структуру чанка. getChunkList выводит список всех чанков в файле.
+- **engine/cff_export.cpp**: parseUnits, parseCreos, parseItemStats, parseItemWarStats, parseXPTable, parseStrings (декодинг структур). exportToJson — экспорт чанков в JSON, включая структуру чанка и парсенные данные.
+- **engine/verify_cff.cpp**: тест для компиляции с CMake, вывод списка чанков, чтение ключевых чанков, экспорт в JSON, сводка (количество записей, общий размер).
+- **CMakeLists.txt**: добавление sf1_cff_parser (статическая библиотека) и verify_cff (тест), зависимость spellforce1_port от sf1_cff_parser.
+- **Компиляция**: cmake --build build — скомпилировалось 5 из 6 (sf1_cff_parser, verify_cff, cff_export, sf1_cff_parser.a), main.cpp требует SDL2/SDL2_opengl.h (требуется установка libsdl2-dev).
+- **Status**: [ ] — Stage 1 частично завершён; требуется установка SDL2 для полной компиляции spellforce1_port. Парсер готов к тестированию на GameData.cff.

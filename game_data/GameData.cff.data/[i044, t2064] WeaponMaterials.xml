@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2064" SubType="0" Flags="0" Version="1">
+	<WeaponMaterials>
+		<!--StringID: defaultweaponmaterial-->
+		<WeaponMaterial ID="1" StringID="2210"/>
+		<!--StringID: WeaponMaterial Fist-->
+		<WeaponMaterial ID="2" StringID="2309"/>
+		<!--StringID: WeaponMaterial Wood-->
+		<WeaponMaterial ID="3" StringID="2312"/>
+		<!--StringID: WeaponMaterial Stone-->
+		<WeaponMaterial ID="4" StringID="2313"/>
+		<!--StringID: WeaponMaterial Metal-->
+		<WeaponMaterial ID="5" StringID="2314"/>
+		<!--StringID: WeaponMaterial MagicMetal-->
+		<WeaponMaterial ID="6" StringID="2315"/>
+		<!--StringID: WeaponMaterial Bone-->
+		<WeaponMaterial ID="7" StringID="2316"/>
+	</WeaponMaterials>
+</XMLChunk>

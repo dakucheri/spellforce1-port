@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2044" SubType="0" Flags="0" Version="1">
+	<Goods>
+		<!--StringID: Wood-->
+		<Good ID="1" StringID="174"/>
+		<!--StringID: Stone-->
+		<Good ID="2" StringID="175"/>
+		<!--StringID: Log-->
+		<Good ID="3" StringID="176"/>
+		<!--StringID: Moonsilver-->
+		<Good ID="4" StringID="177"/>
+		<!--StringID: Food-->
+		<Good ID="5" StringID="37032"/>
+		<!--StringID: Berry-->
+		<Good ID="6" StringID="23949"/>
+		<!--StringID: Iron-->
+		<Good ID="7" StringID="371"/>
+		<!--StringID: Tree-->
+		<Good ID="8" StringID="4119"/>
+		<!--StringID: Grain-->
+		<Good ID="9" StringID="181"/>
+		<!--StringID: Fish-->
+		<Good ID="11" StringID="183"/>
+		<!--StringID: Mushroom-->
+		<Good ID="15" StringID="342"/>
+		<!--StringID: Meat-->
+		<Good ID="16" StringID="343"/>
+		<!--StringID: Aria-->
+		<Good ID="18" StringID="1266"/>
+		<!--StringID: Lenya-->
+		<Good ID="19" StringID="1267"/>
+	</Goods>
+</XMLChunk>

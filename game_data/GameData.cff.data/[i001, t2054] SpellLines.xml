@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2054" SubType="0" Flags="0" Version="5">
+	<SpellLines>
+		<!--SpellLine: FireBurst-->
+		<!--StringID: Fireburst-->
+		<SpellLine ID="1" StringID="27631" Flags="16" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6689" MeshName="ui_spell_EM_Fire_FireBurst"/>
+		<!--SpellLine: Healing-->
+		<!--StringID: Healing-->
+		<SpellLine ID="2" StringID="37063" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6665" MeshName="ui_spell_WM_Life_Healing"/>
+		<!--SpellLine: Death-->
+		<!--StringID: Death-->
+		<SpellLine ID="3" StringID="37068" Flags="0" MagicBase="3" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6644" MeshName="ui_spell_BM_Death_Death"/>
+		<!--SpellLine: Slowness-->
+		<!--StringID: Slowness-->
+		<SpellLine ID="4" StringID="27632" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2000" MeshName="ui_spell_BM_Curse_AuraSlowWalking"/>
+		<!--SpellLine: Poison-->
+		<!--StringID: Poison-->
+		<SpellLine ID="5" StringID="7587" Flags="17" MagicBase="3" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6658" MeshName="ui_spell_BM_Curse_Poison"/>
+		<!--SpellLine: Invulnerability-->
+		<!--StringID: Invulnerability-->
+		<SpellLine ID="6" StringID="27660" Flags="17" MagicBase="0" MinLevel="12" MaxLevel="20" Availability="3" UIExtTTId="6688" MeshName="ui_spell_WM_Blessing_Invulnerability"/>
+		<!--SpellLine: CurePoison-->
+		<!--StringID: Cure Poison-->
+		<SpellLine ID="7" StringID="37067" Flags="0" MagicBase="0" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6678" MeshName="ui_spell_WM_Nature_CurePoison"/>
+		<!--SpellLine: Freeze-->
+		<!--StringID: Freeze-->
+		<SpellLine ID="9" StringID="27651" Flags="17" MagicBase="2" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6699" MeshName="ui_spell_EM_Ice_Freeze"/>
+		<!--SpellLine: Fog-->
+		<!--StringID: Fog-->
+		<SpellLine ID="10" StringID="37074" Flags="1" MagicBase="0" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6700" MeshName="ui_spell_EM_Ice_Fog"/>
+		<!--SpellLine: Illuminate-->
+		<!--StringID: Illuminate-->
+		<SpellLine ID="11" StringID="37062" Flags="1" MagicBase="0" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6692" MeshName="ui_spell_EM_Fire_Illuminate"/>
+		<!--SpellLine: FireShield-->
+		<!--StringID: Fireshield-->
+		<SpellLine ID="12" StringID="27649" Flags="25" MagicBase="1" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6690" MeshName="ui_spell_EM_Fire_FireShield"/>
+		<!--SpellLine: FireBall-->
+		<!--StringID: Fireball-->
+		<SpellLine ID="13" StringID="27630" Flags="16" MagicBase="1" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6691" MeshName="ui_spell_EM_Fire_FireBall"/>
+		<!--SpellLine: IceBurst-->
+		<!--StringID: Icestrike-->
+		<SpellLine ID="14" StringID="24164" Flags="17" MagicBase="2" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6697" MeshName="ui_spell_EM_Ice_IceBurst"/>
+		<!--SpellLine: IceShield-->
+		<!--StringID: Iceshield-->
+		<SpellLine ID="15" StringID="27655" Flags="25" MagicBase="2" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6698" MeshName="ui_spell_EM_Ice_IceShield"/>
+		<!--SpellLine: Decay-->
+		<!--StringID: Decay-->
+		<SpellLine ID="16" StringID="27641" Flags="17" MagicBase="3" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6708" MeshName="ui_spell_EM_Earth_Decay"/>
+		<!--SpellLine: DecayArea-->
+		<!--StringID: Decay-->
+		<SpellLine ID="17" StringID="27641" Flags="0" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName="ui_spell_EM_Earth_Decay"/>
+		<!--SpellLine: Pain-->
+		<!--StringID: Pain-->
+		<SpellLine ID="18" StringID="37058" Flags="1" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6641" MeshName="ui_spell_BM_Death_Pain"/>
+		<!--SpellLine: LifeTap-->
+		<!--StringID: Lifetap-->
+		<SpellLine ID="19" StringID="2459" Flags="1" MagicBase="3" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6650" MeshName="ui_spell_BM_Necro_LifeTap"/>
+		<!--SpellLine: SummonGoblin-->
+		<!--StringID: Summon Undead Goblin-->
+		<SpellLine ID="20" StringID="27676" Flags="24" MagicBase="3" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6652" MeshName="ui_spell_BM_Necro_SummonGoblin"/>
+		<!--SpellLine: Hypnotize-->
+		<!--StringID: Hypnotize-->
+		<SpellLine ID="21" StringID="27653" Flags="17" MagicBase="4" MinLevel="3" MaxLevel="20" Availability="2" UIExtTTId="6723" MeshName="ui_spell_MM_Offensive_Hypnotize"/>
+		<!--SpellLine: IceShieldStun-->
+		<!--StringID: Iceshield-->
+		<SpellLine ID="22" StringID="27655" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2001" MeshName="ui_spell_EM_Ice_IceShield"/>
+		<!--SpellLine: Pestilence-->
+		<!--StringID: Pestilence-->
+		<SpellLine ID="23" StringID="27663" Flags="16" MagicBase="3" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6645" MeshName="ui_spell_BM_Death_Pestilence"/>
+		<!--SpellLine: CureDisease-->
+		<!--StringID: Cure Disease-->
+		<SpellLine ID="24" StringID="37066" Flags="0" MagicBase="0" MinLevel="2" MaxLevel="20" Availability="1" UIExtTTId="6674" MeshName="ui_spell_WM_Nature_CureDisease"/>
+		<!--SpellLine: Petrify-->
+		<!--StringID: Petrify-->
+		<SpellLine ID="25" StringID="27664" Flags="16" MagicBase="0" MinLevel="10" MaxLevel="20" Availability="3" UIExtTTId="6711" MeshName="ui_spell_EM_Earth_Petrify"/>
+		<!--SpellLine: PainArea-->
+		<!--StringID: Area Pain-->
+		<SpellLine ID="28" StringID="37059" Flags="0" MagicBase="3" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6646" MeshName="ui_spell_BM_Death_AreaPain"/>
+		<!--SpellLine: SummonSkeleton-->
+		<!--StringID: Summon Skeleton-->
+		<SpellLine ID="29" StringID="27677" Flags="24" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6649" MeshName="ui_spell_BM_Necro_SummonSkeleton"/>
+		<!--SpellLine: RaiseDead-->
+		<!--StringID: Raise Dead-->
+		<SpellLine ID="30" StringID="27668" Flags="0" MagicBase="3" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6653" MeshName="ui_spell_BM_Necro_RaiseDead"/>
+		<!--SpellLine: SummonDemon-->
+		<!--StringID: Spell Summon Demon-->
+		<SpellLine ID="31" StringID="3777" Flags="24" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: DeathGrasp-->
+		<!--StringID: Death Grasp-->
+		<SpellLine ID="32" StringID="27640" Flags="16" MagicBase="3" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6651" MeshName="ui_spell_BM_Necro_DeathGrasp"/>
+		<!--SpellLine: SummonChanneler-->
+		<!--StringID: Spell Summon Channeler-->
+		<SpellLine ID="33" StringID="464" Flags="8" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Inflexibility-->
+		<!--StringID: Inflexibility-->
+		<SpellLine ID="34" StringID="27658" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2002" MeshName="ui_spell_BM_Curse_AuraInflexibility"/>
+		<!--SpellLine: Weaken-->
+		<!--StringID: Weaken-->
+		<SpellLine ID="35" StringID="27683" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2003" MeshName="ui_spell_BM_Death_AuraWeakness"/>
+		<!--SpellLine: DarkBanishing-->
+		<!--StringID: Dark Banishing-->
+		<SpellLine ID="36" StringID="27639" Flags="16" MagicBase="3" MinLevel="8" MaxLevel="20" Availability="3" UIExtTTId="6662" MeshName="ui_spell_BM_Curse_DarkBanishing"/>
+		<!--SpellLine: SlownessArea-->
+		<!--StringID: Spell Area Slowness-->
+		<SpellLine ID="37" StringID="468" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName="ui_spell_BM_Curse_AuraSlowWalking"/>
+		<!--SpellLine: InflexibilityArea-->
+		<!--StringID: Spell Area Inflexibility-->
+		<SpellLine ID="38" StringID="469" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName="ui_spell_BM_Curse_AuraInflexibility"/>
+		<!--SpellLine: WeakenArea-->
+		<!--StringID: Spell Area Weaken-->
+		<SpellLine ID="39" StringID="470" Flags="0" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName="ui_spell_BM_Death_AuraWeakness"/>
+		<!--SpellLine: PlagueArea-->
+		<!--StringID: Spell Area Plague-->
+		<SpellLine ID="40" StringID="3752" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Remediless-->
+		<!--StringID: Remediless-->
+		<SpellLine ID="41" StringID="27670" Flags="16" MagicBase="3" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6664" MeshName="ui_spell_BM_Curse_Remediless"/>
+		<!--SpellLine: DarkMight-->
+		<!--StringID: Spell Dark Might-->
+		<SpellLine ID="42" StringID="3748" Flags="0" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: HealingArea-->
+		<!--StringID: Area Healing-->
+		<SpellLine ID="43" StringID="37064" Flags="0" MagicBase="0" MinLevel="2" MaxLevel="20" Availability="1" UIExtTTId="6666" MeshName="ui_spell_WM_Life_AreaHealing"/>
+		<!--SpellLine: SentinelHealing-->
+		<!--StringID: Sentinel Healing-->
+		<SpellLine ID="44" StringID="27672" Flags="16" MagicBase="0" MinLevel="10" MaxLevel="20" Availability="3" UIExtTTId="6671" MeshName="ui_spell_WM_Life_SentinelHealing"/>
+		<!--SpellLine: GreaterHealing-->
+		<!--StringID: Greater Healing-->
+		<SpellLine ID="45" StringID="37075" Flags="16" MagicBase="0" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6668" MeshName="ui_spell_WM_Life_GreaterHealing"/>
+		<!--SpellLine: CharmAnimal-->
+		<!--StringID: Charm Animal-->
+		<SpellLine ID="46" StringID="27635" Flags="16" MagicBase="0" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6680" MeshName="ui_spell_WM_Nature_CharmAnimal"/>
+		<!--SpellLine: ThornShield-->
+		<!--StringID: Thorn Shield-->
+		<SpellLine ID="47" StringID="27680" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6673" MeshName="ui_spell_WM_Nature_ThornShield"/>
+		<!--SpellLine: Quickness-->
+		<!--StringID: Quickness-->
+		<SpellLine ID="48" StringID="27666" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2004" MeshName="ui_spell_WM_Blessing_AuraFastWalking"/>
+		<!--SpellLine: QuicknessArea-->
+		<!--StringID: Spell Area Quickness-->
+		<SpellLine ID="49" StringID="480" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName="ui_spell_WM_Blessing_AuraFastWalking"/>
+		<!--SpellLine: Flexibility-->
+		<!--StringID: Flexibility-->
+		<SpellLine ID="50" StringID="27650" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2005" MeshName="ui_spell_WM_Blessing_Flexibility"/>
+		<!--SpellLine: FlexibilityArea-->
+		<!--StringID: Spell Area Flexibility-->
+		<SpellLine ID="51" StringID="482" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName="ui_spell_WM_Blessing_AuraFlexibility"/>
+		<!--SpellLine: Strengthen-->
+		<!--StringID: Strength-->
+		<SpellLine ID="52" StringID="4399" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2006" MeshName="ui_spell_WM_Life_AuraStrength"/>
+		<!--SpellLine: StrengthenArea-->
+		<!--StringID: Spell Area Strengthen-->
+		<SpellLine ID="53" StringID="3932" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName="ui_spell_WM_Life_AuraStrength"/>
+		<!--SpellLine: Guard-->
+		<!--StringID: Spell Guard-->
+		<SpellLine ID="54" StringID="3585" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: RemoveCurse-->
+		<!--StringID: Spell Remove Curse-->
+		<SpellLine ID="55" StringID="3761" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Regenerate-->
+		<!--StringID: Regenerate-->
+		<SpellLine ID="56" StringID="27669" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2007" MeshName="ui_spell_WM_Nature_AuraRegeneration"/>
+		<!--SpellLine: HolyMight-->
+		<!--StringID: Spell Holy Might-->
+		<SpellLine ID="57" StringID="488" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Hallow-->
+		<!--StringID: Hallow-->
+		<SpellLine ID="58" StringID="27652" Flags="16" MagicBase="3" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6682" MeshName="ui_spell_WM_Blessing_Hallow"/>
+		<!--SpellLine: FireShieldDamage-->
+		<!--StringID: Fireshield-->
+		<SpellLine ID="60" StringID="27649" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="2008" MeshName="ui_spell_EM_Fire_FireShield"/>
+		<!--SpellLine: ThornShieldDamage-->
+		<!--StringID: Thorn Shield-->
+		<SpellLine ID="61" StringID="27680" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2009" MeshName="ui_spell_WM_Nature_ThornShield"/>
+		<!--SpellLine: Forget-->
+		<!--StringID: Spell Forget-->
+		<SpellLine ID="62" StringID="3753" Flags="1" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: SelfIllusion-->
+		<!--StringID: Self Illusion-->
+		<SpellLine ID="63" StringID="27671" Flags="25" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6713" MeshName="ui_spell_MM_Enchantment_SelfIllusion"/>
+		<!--SpellLine: Retention-->
+		<!--StringID: Spell Retention-->
+		<SpellLine ID="64" StringID="3603" Flags="1" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Brilliance-->
+		<!--StringID: Brilliance-->
+		<SpellLine ID="65" StringID="27633" Flags="17" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2010" MeshName="ui_spell_MM_Defensive_Brilliance"/>
+		<!--SpellLine: SacrificeMana-->
+		<!--StringID: Sacrifice Mana-->
+		<SpellLine ID="66" StringID="37057" Flags="1" MagicBase="4" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6730" MeshName="ui_spell_MM_Defensive_SacrificeMana"/>
+		<!--SpellLine: ManaTap-->
+		<!--StringID: Manatap-->
+		<SpellLine ID="67" StringID="37061" Flags="1" MagicBase="4" MinLevel="4" MaxLevel="20" Availability="2" UIExtTTId="6732" MeshName="ui_spell_MM_Defensive_Manatap"/>
+		<!--SpellLine: ManaDrain-->
+		<!--StringID: Manadrain-->
+		<SpellLine ID="68" StringID="37060" Flags="1" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="6729" MeshName="ui_spell_MM_Defensive_Manadrain"/>
+		<!--SpellLine: Shock-->
+		<!--StringID: Shock-->
+		<SpellLine ID="69" StringID="37076" Flags="1" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6721" MeshName="ui_spell_MM_Offensive_Shock"/>
+		<!--SpellLine: Disrupt-->
+		<!--StringID: Disrupt-->
+		<SpellLine ID="70" StringID="37071" Flags="1" MagicBase="4" MinLevel="8" MaxLevel="20" Availability="3" UIExtTTId="6726" MeshName="ui_spell_MM_Offensive_Disrupt"/>
+		<!--SpellLine: Fear-->
+		<!--StringID: Spell Fear-->
+		<SpellLine ID="71" StringID="3731" Flags="0" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Confuse-->
+		<!--StringID: Confuse-->
+		<SpellLine ID="72" StringID="27637" Flags="17" MagicBase="4" MinLevel="2" MaxLevel="20" Availability="1" UIExtTTId="6722" MeshName="ui_spell_MM_Offensive_Confuse"/>
+		<!--SpellLine: RainOfFire-->
+		<!--StringID: Rain of Fire-->
+		<SpellLine ID="73" StringID="27667" Flags="1" MagicBase="1" MinLevel="12" MaxLevel="20" Availability="3" UIExtTTId="6696" MeshName="ui_spell_EM_Fire_RainOfFire"/>
+		<!--SpellLine: Blizzard-->
+		<!--StringID: Blizzard-->
+		<SpellLine ID="74" StringID="37055" Flags="1" MagicBase="2" MinLevel="12" MaxLevel="20" Availability="3" UIExtTTId="6704" MeshName="ui_spell_EM_Ice_Blizzard"/>
+		<!--SpellLine: AcidCloud-->
+		<!--StringID: Spell Acid Cloud-->
+		<SpellLine ID="75" StringID="3580" Flags="1" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: StoneRain-->
+		<!--StringID: Spell Stone Rain-->
+		<SpellLine ID="76" StringID="3714" Flags="1" MagicBase="0" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6712" MeshName="ui_spell_EM_Earth_StoneRain"/>
+		<!--SpellLine: WallOfRocks-->
+		<!--StringID: Spell Wall of Rocks-->
+		<SpellLine ID="77" StringID="3762" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: RingOfRocks-->
+		<!--StringID: Spell Ring of Rocks-->
+		<SpellLine ID="78" StringID="3700" Flags="17" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Amok-->
+		<!--StringID: Amok-->
+		<SpellLine ID="79" StringID="27684" Flags="17" MagicBase="4" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6724" MeshName="ui_spell_MM_Offensive_Amok"/>
+		<!--SpellLine: Extinct-->
+		<!--StringID: Extinct-->
+		<SpellLine ID="81" StringID="37073" Flags="8" MagicBase="3" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6643" MeshName="ui_spell_BM_Death_Extinct"/>
+		<!--SpellLine: DetectMetal-->
+		<!--StringID: Spell Detect Metal-->
+		<SpellLine ID="82" StringID="1125" Flags="8" MagicBase="4" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6707" MeshName="ui_spell_EM_Earth_DetectMetal"/>
+		<!--SpellLine: DetectMagic-->
+		<!--StringID: Spell Detect Magic-->
+		<SpellLine ID="83" StringID="1126" Flags="8" MagicBase="4" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6731" MeshName="ui_spell_MM_Defensive_DetectMagic"/>
+		<!--SpellLine: Arrow-->
+		<!--StringID: <No String ID>-->
+		<SpellLine ID="84" StringID="0" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Berserk-->
+		<!--StringID: <No String ID>-->
+		<SpellLine ID="85" StringID="0" Flags="16" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Invisibility-->
+		<!--StringID: Invisibility-->
+		<SpellLine ID="86" StringID="27659" Flags="17" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="1" UIExtTTId="6716" MeshName="ui_spell_MM_Enchantment_Invisible"/>
+		<!--SpellLine: Stone-->
+		<!--StringID: Spell Stone-->
+		<SpellLine ID="87" StringID="24818" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: AuraWeakness-->
+		<!--StringID: Aura of Weakness-->
+		<SpellLine ID="88" StringID="27706" Flags="28" MagicBase="3" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6642" MeshName="ui_spell_BM_Death_AuraWeakness"/>
+		<!--SpellLine: AuraSuffocation-->
+		<!--StringID: Aura of Suffocation-->
+		<SpellLine ID="89" StringID="27705" Flags="28" MagicBase="3" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6647" MeshName="ui_spell_BM_Death_AuraSuffocation"/>
+		<!--SpellLine: SuicideDeath-->
+		<!--StringID: Spell Suicide Death-->
+		<SpellLine ID="90" StringID="3869" Flags="0" MagicBase="3" MinLevel="12" MaxLevel="20" Availability="3" UIExtTTId="6648" MeshName="ui_spell_BM_Death_SuicideDeath"/>
+		<!--SpellLine: AuraLifeTap-->
+		<!--StringID: Aura of Lifetap-->
+		<SpellLine ID="91" StringID="27698" Flags="28" MagicBase="3" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6654" MeshName="ui_spell_BM_Necro_AuraLifeTap"/>
+		<!--SpellLine: SummonSpectre-->
+		<!--StringID: Spectre-->
+		<SpellLine ID="92" StringID="27678" Flags="24" MagicBase="3" MinLevel="10" MaxLevel="20" Availability="3" UIExtTTId="6655" MeshName="ui_spell_BM_Necro_SummonSpectre"/>
+		<!--SpellLine: FeignDeath-->
+		<!--StringID: Feign Death-->
+		<SpellLine ID="93" StringID="27647" Flags="25" MagicBase="3" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6656" MeshName="ui_spell_BM_Necro_FeignDeath"/>
+		<!--SpellLine: AuraSlowFighting-->
+		<!--StringID: Aura of Slow Fighting-->
+		<SpellLine ID="94" StringID="27702" Flags="28" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6657" MeshName="ui_spell_BM_Curse_AuraSlowFighting"/>
+		<!--SpellLine: AuraInflexibility-->
+		<!--StringID: Aura of Inflexibility-->
+		<SpellLine ID="95" StringID="27697" Flags="28" MagicBase="3" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6659" MeshName="ui_spell_BM_Curse_AuraInflexibility"/>
+		<!--SpellLine: DispelWhiteAura-->
+		<!--StringID: Dispel White Aura-->
+		<SpellLine ID="96" StringID="37070" Flags="16" MagicBase="3" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6660" MeshName="ui_spell_BM_Curse_DispelWhiteAura"/>
+		<!--SpellLine: AuraSlowWalking-->
+		<!--StringID: Aura of Slow Walking-->
+		<SpellLine ID="97" StringID="27703" Flags="28" MagicBase="3" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6661" MeshName="ui_spell_BM_Curse_AuraSlowWalking"/>
+		<!--SpellLine: AuraInability-->
+		<!--StringID: Aura of Inability-->
+		<SpellLine ID="98" StringID="27696" Flags="28" MagicBase="3" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6663" MeshName="ui_spell_BM_Curse_AuraInability"/>
+		<!--SpellLine: Suffocation-->
+		<!--StringID: Suffocation-->
+		<SpellLine ID="99" StringID="27674" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2011" MeshName="ui_spell_BM_Death_AuraSuffocation"/>
+		<!--SpellLine: Inability-->
+		<!--StringID: Inability-->
+		<SpellLine ID="100" StringID="27657" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2012" MeshName="ui_spell_BM_Curse_AuraInability"/>
+		<!--SpellLine: SlowFighting-->
+		<!--StringID: Slow Fighting-->
+		<SpellLine ID="101" StringID="27673" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2013" MeshName="ui_spell_BM_Curse_AuraSlowFighting"/>
+		<!--SpellLine: AuraStrength-->
+		<!--StringID: Aura of Strength-->
+		<SpellLine ID="102" StringID="27704" Flags="28" MagicBase="0" MinLevel="3" MaxLevel="20" Availability="2" UIExtTTId="6667" MeshName="ui_spell_WM_Life_AuraStrength"/>
+		<!--SpellLine: AuraHealing-->
+		<!--StringID: Aura of Healing-->
+		<SpellLine ID="103" StringID="27694" Flags="28" MagicBase="0" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6669" MeshName="ui_spell_WM_Life_AuraHealing"/>
+		<!--SpellLine: AuraEndurance-->
+		<!--StringID: Aura of Endurance-->
+		<SpellLine ID="104" StringID="27691" Flags="28" MagicBase="0" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6670" MeshName="ui_spell_WM_Life_AuraEndurance"/>
+		<!--SpellLine: SuicideHeal-->
+		<!--StringID: Spell Suicide Heal-->
+		<SpellLine ID="105" StringID="3903" Flags="0" MagicBase="0" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6672" MeshName="ui_spell_WM_Life_SuicideHeal"/>
+		<!--SpellLine: SummonWolf-->
+		<!--StringID: Wolf-->
+		<SpellLine ID="106" StringID="27679" Flags="24" MagicBase="0" MinLevel="3" MaxLevel="20" Availability="2" UIExtTTId="6675" MeshName="ui_spell_WM_Nature_TransformWolf"/>
+		<!--SpellLine: AuraRegeneration-->
+		<!--StringID: Aura of Regeneration-->
+		<SpellLine ID="107" StringID="27701" Flags="28" MagicBase="0" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6676" MeshName="ui_spell_WM_Nature_AuraRegeneration"/>
+		<!--SpellLine: DominateAnimal-->
+		<!--StringID: Dominate Animal-->
+		<SpellLine ID="108" StringID="27644" Flags="16" MagicBase="0" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6677" MeshName="ui_spell_WM_Nature_DominateAnimal"/>
+		<!--SpellLine: SummonBear-->
+		<!--StringID: Summon Bear-->
+		<SpellLine ID="109" StringID="27675" Flags="24" MagicBase="0" MinLevel="10" MaxLevel="20" Availability="3" UIExtTTId="6679" MeshName="ui_spell_WM_Nature_TransformBear"/>
+		<!--SpellLine: AuraFastFighting-->
+		<!--StringID: Aura of Fast Fighting-->
+		<SpellLine ID="110" StringID="27692" Flags="28" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6681" MeshName="ui_spell_WM_Blessing_AuraFastFighting"/>
+		<!--SpellLine: AuraFlexibility-->
+		<!--StringID: Aura of Flexibility-->
+		<SpellLine ID="111" StringID="27688" Flags="28" MagicBase="0" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6683" MeshName="ui_spell_WM_Blessing_AuraFlexibility"/>
+		<!--SpellLine: DispelBlackAura-->
+		<!--StringID: Dispel Black Aura-->
+		<SpellLine ID="112" StringID="37069" Flags="16" MagicBase="0" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6684" MeshName="ui_spell_WM_Blessing_DispelBlackAura"/>
+		<!--SpellLine: AuraFastWalking-->
+		<!--StringID: Aura of Fast Walking-->
+		<SpellLine ID="113" StringID="27693" Flags="28" MagicBase="0" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6685" MeshName="ui_spell_WM_Blessing_AuraFastWalking"/>
+		<!--SpellLine: AuraLight-->
+		<!--StringID: Aura of Light-->
+		<SpellLine ID="114" StringID="27699" Flags="28" MagicBase="0" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6686" MeshName="ui_spell_WM_Blessing_AuraLight"/>
+		<!--SpellLine: AuraDexterity-->
+		<!--StringID: Aura of Dexterity-->
+		<SpellLine ID="115" StringID="27690" Flags="28" MagicBase="0" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6687" MeshName="ui_spell_WM_Blessing_AuraDexterity"/>
+		<!--SpellLine: Dexterity-->
+		<!--StringID: Dexterity-->
+		<SpellLine ID="116" StringID="3914" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2014" MeshName="ui_spell_WM_Blessing_AuraDexterity"/>
+		<!--SpellLine: Endurance-->
+		<!--StringID: Endurance-->
+		<SpellLine ID="117" StringID="3915" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2015" MeshName="ui_spell_WM_Life_AuraEndurance"/>
+		<!--SpellLine: FastFighting-->
+		<!--StringID: Fast Fighting-->
+		<SpellLine ID="118" StringID="27629" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2016" MeshName="ui_spell_WM_Blessing_AuraFastFighting"/>
+		<!--SpellLine: Distract-->
+		<!--StringID: Distract-->
+		<SpellLine ID="119" StringID="37072" Flags="24" MagicBase="4" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6714" MeshName="ui_spell_MM_Enchantment_Distract"/>
+		<!--SpellLine: Dominate-->
+		<!--StringID: Dominate-->
+		<SpellLine ID="120" StringID="27643" Flags="16" MagicBase="4" MinLevel="3" MaxLevel="20" Availability="1" UIExtTTId="6715" MeshName="ui_spell_MM_Enchantment_Dominate"/>
+		<!--SpellLine: ObjectIllusion-->
+		<!--StringID: Spell Object Illusion-->
+		<SpellLine ID="121" StringID="3935" Flags="8" MagicBase="4" MinLevel="4" MaxLevel="20" Availability="1" UIExtTTId="6716" MeshName="ui_spell_MM_Enchantment_ObjectIllusion"/>
+		<!--SpellLine: Charm-->
+		<!--StringID: Charm-->
+		<SpellLine ID="122" StringID="27634" Flags="16" MagicBase="4" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6717" MeshName="ui_spell_MM_Enchantment_Charm"/>
+		<!--SpellLine: Befriend-->
+		<!--StringID: Befriend-->
+		<SpellLine ID="123" StringID="37065" Flags="0" MagicBase="4" MinLevel="8" MaxLevel="20" Availability="3" UIExtTTId="6718" MeshName="ui_spell_MM_Enchantment_Befriend"/>
+		<!--SpellLine: Disenchant-->
+		<!--StringID: Spell Disenchant-->
+		<SpellLine ID="124" StringID="3938" Flags="0" MagicBase="4" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6719" MeshName="ui_spell_MM_Enchantment_Disentchant"/>
+		<!--SpellLine: Charisma-->
+		<!--StringID: Charisma-->
+		<SpellLine ID="125" StringID="4403" Flags="24" MagicBase="4" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6720" MeshName="ui_spell_MM_Enchantment_Charisma"/>
+		<!--SpellLine: Shockwave-->
+		<!--StringID: Shockwave-->
+		<SpellLine ID="126" StringID="24160" Flags="8" MagicBase="4" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6725" MeshName="ui_spell_MM_Offensive_Shockwave"/>
+		<!--SpellLine: AuraHypnotization-->
+		<!--StringID: Aura of Hypnotization-->
+		<SpellLine ID="127" StringID="27695" Flags="28" MagicBase="4" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6727" MeshName="ui_spell_MM_Offensive_AuraHypnotization"/>
+		<!--SpellLine: Demoralization-->
+		<!--StringID: Demoralization-->
+		<SpellLine ID="128" StringID="27642" Flags="16" MagicBase="4" MinLevel="12" MaxLevel="20" Availability="1" UIExtTTId="6728" MeshName="ui_spell_MM_Offensive_Demoralization"/>
+		<!--SpellLine: AuraBrilliance-->
+		<!--StringID: Aura of Brilliance-->
+		<SpellLine ID="129" StringID="27689" Flags="28" MagicBase="4" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6733" MeshName="ui_spell_MM_Defensive_AuraBrilliance"/>
+		<!--SpellLine: Enlightenment-->
+		<!--StringID: Enlightenment-->
+		<SpellLine ID="130" StringID="27646" Flags="24" MagicBase="4" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6734" MeshName="ui_spell_MM_Defensive_Enlightenment"/>
+		<!--SpellLine: AuraManaTap-->
+		<!--StringID: Aura of Manatap-->
+		<SpellLine ID="131" StringID="27700" Flags="28" MagicBase="4" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6735" MeshName="ui_spell_MM_Defensive_AuraManatap"/>
+		<!--SpellLine: Meditation-->
+		<!--StringID: Meditation-->
+		<SpellLine ID="132" StringID="27661" Flags="8" MagicBase="4" MinLevel="12" MaxLevel="20" Availability="3" UIExtTTId="6736" MeshName="ui_spell_MM_Defensive_Meditation"/>
+		<!--SpellLine: FireElemental-->
+		<!--StringID: Fire Elemental-->
+		<SpellLine ID="133" StringID="27648" Flags="24" MagicBase="1" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6693" MeshName="ui_spell_EM_Fire_FireElemental"/>
+		<!--SpellLine: WaveOfFire-->
+		<!--StringID: Wave of Fire-->
+		<SpellLine ID="134" StringID="27681" Flags="8" MagicBase="1" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6694" MeshName="ui_spell_EM_Fire_WaveOfFire"/>
+		<!--SpellLine: MeltResistance-->
+		<!--StringID: Melt Resistance-->
+		<SpellLine ID="135" StringID="27662" Flags="16" MagicBase="1" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6695" MeshName="ui_spell_EM_Fire_MeltResistance"/>
+		<!--SpellLine: IceElemental-->
+		<!--StringID: Ice Elemental-->
+		<SpellLine ID="136" StringID="27654" Flags="24" MagicBase="2" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6701" MeshName="ui_spell_EM_Ice_IceElemental"/>
+		<!--SpellLine: WaveOfIce-->
+		<!--StringID: Wave of Ice-->
+		<SpellLine ID="137" StringID="27682" Flags="8" MagicBase="2" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6702" MeshName="ui_spell_EM_Ice_WaveOfIce"/>
+		<!--SpellLine: ChillResistance-->
+		<!--StringID: Chill Resistance-->
+		<SpellLine ID="138" StringID="27636" Flags="16" MagicBase="2" MinLevel="10" MaxLevel="20" Availability="1" UIExtTTId="6703" MeshName="ui_spell_EM_Ice_ChillResistance"/>
+		<!--SpellLine: RockBullet-->
+		<!--StringID: Rock Bullet-->
+		<SpellLine ID="139" StringID="37056" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="2" UIExtTTId="6705" MeshName="ui_spell_EM_Earth_RockBullet"/>
+		<!--SpellLine: Conservation-->
+		<!--StringID: Conservation-->
+		<SpellLine ID="140" StringID="27638" Flags="24" MagicBase="0" MinLevel="2" MaxLevel="20" Availability="2" UIExtTTId="6706" MeshName="ui_spell_EM_Earth_Conservation"/>
+		<!--SpellLine: EarthElemental-->
+		<!--StringID: Earth Elemental-->
+		<SpellLine ID="141" StringID="27645" Flags="24" MagicBase="0" MinLevel="6" MaxLevel="20" Availability="1" UIExtTTId="6709" MeshName="ui_spell_EM_Earth_EarthElemental"/>
+		<!--SpellLine: WaveOfRocks-->
+		<!--StringID: Spell Wave of Rocks-->
+		<SpellLine ID="142" StringID="3956" Flags="8" MagicBase="0" MinLevel="8" MaxLevel="20" Availability="1" UIExtTTId="6710" MeshName="ui_spell_EM_Earth_WaveOfRocks"/>
+		<!--SpellLine: ArrowTower-->
+		<!--StringID: Spell ArrowTower-->
+		<SpellLine ID="143" StringID="4135" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2017" MeshName=""/>
+		<!--SpellLine: HealingTower-->
+		<!--StringID: Healing-->
+		<SpellLine ID="144" StringID="37063" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2018" MeshName="ui_spell_WM_Life_Healing"/>
+		<!--SpellLine: IceburstTower-->
+		<!--StringID: Icestrike-->
+		<SpellLine ID="145" StringID="24164" Flags="16" MagicBase="2" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2019" MeshName="ui_spell_EM_Ice_IceBurst"/>
+		<!--SpellLine: LifeTapAura-->
+		<!--StringID: Aura of Lifetap-->
+		<SpellLine ID="146" StringID="27698" Flags="1" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2020" MeshName="ui_spell_BM_Necro_LifeTap"/>
+		<!--SpellLine: FireBallEffect-->
+		<!--StringID: Fireball-->
+		<SpellLine ID="147" StringID="27630" Flags="16" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2021" MeshName="ui_spell_EM_Fire_FireBall"/>
+		<!--SpellLine: AbilityWarCry-->
+		<!--StringID: War Cry-->
+		<SpellLine ID="148" StringID="18572" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6634" MeshName="ui_spell_melee_berserk"/>
+		<!--SpellLine: AbilityBenefactions-->
+		<!--StringID: Benefactions-->
+		<SpellLine ID="149" StringID="18573" Flags="9" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6635" MeshName="ui_spell_melee_blessing"/>
+		<!--SpellLine: AbilityPatronize-->
+		<!--StringID: Patronize-->
+		<SpellLine ID="150" StringID="18574" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6636" MeshName="ui_spell_melee_shelter"/>
+		<!--SpellLine: AbilityEndurance-->
+		<!--StringID: Endurance-->
+		<SpellLine ID="151" StringID="18575" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6637" MeshName="ui_spell_melee_durability"/>
+		<!--SpellLine: AbilityBerserk-->
+		<!--StringID: Berserk-->
+		<SpellLine ID="152" StringID="18576" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6630" MeshName="ui_spell_melee_berserk"/>
+		<!--SpellLine: AbilityBlessing-->
+		<!--StringID: Boons-->
+		<SpellLine ID="153" StringID="309" Flags="9" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6631" MeshName="ui_spell_melee_blessing"/>
+		<!--SpellLine: AbilityShelter-->
+		<!--StringID: Shelter-->
+		<SpellLine ID="154" StringID="18578" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6632" MeshName="ui_spell_melee_shelter"/>
+		<!--SpellLine: AbilityDurability-->
+		<!--StringID: Durability-->
+		<SpellLine ID="155" StringID="18579" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6633" MeshName="ui_spell_melee_durability"/>
+		<!--SpellLine: AbilityTrueShot-->
+		<!--StringID: Trueshot-->
+		<SpellLine ID="156" StringID="18580" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6638" MeshName="ui_spell_melee_trueshot"/>
+		<!--SpellLine: AbilitySteelSkin-->
+		<!--StringID: Steelskin-->
+		<SpellLine ID="157" StringID="18581" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6639" MeshName="ui_spell_melee_steelskin"/>
+		<!--SpellLine: AbilitySalvo-->
+		<!--StringID: Salvo-->
+		<SpellLine ID="158" StringID="18582" Flags="25" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="6640" MeshName="ui_spell_melee_salvo"/>
+		<!--SpellLine: FireBurstTower-->
+		<!--StringID: Fireburst-->
+		<SpellLine ID="159" StringID="27631" Flags="16" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2022" MeshName="ui_spell_EM_Fire_FireBurst"/>
+		<!--SpellLine: Spark-->
+		<!--StringID: Spark-->
+		<SpellLine ID="160" StringID="23711" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2023" MeshName=""/>
+		<!--SpellLine: HypnotizeTower-->
+		<!--StringID: Hypnotize-->
+		<SpellLine ID="161" StringID="27653" Flags="17" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2024" MeshName="ui_spell_MM_Offensive_Hypnotize"/>
+		<!--SpellLine: PainTower-->
+		<!--StringID: Pain-->
+		<SpellLine ID="162" StringID="37058" Flags="1" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2025" MeshName="ui_spell_BM_Death_Pain"/>
+		<!--SpellLine: StoneTower-->
+		<!--StringID: Spell Stone Tower-->
+		<SpellLine ID="163" StringID="24819" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2026" MeshName=""/>
+		<!--SpellLine: ProtectionBlack-->
+		<!--StringID: Cloak of Nor-->
+		<SpellLine ID="164" StringID="27665" Flags="17" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2027" MeshName="ui_spell_WM_Blessing_ProtectFromBlack"/>
+		<!--SpellLine: DoNotTouchMe-->
+		<!--StringID: <No String ID>-->
+		<SpellLine ID="165" StringID="0" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: HealingAura-->
+		<!--StringID: Aura of Healing-->
+		<SpellLine ID="166" StringID="27694" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2028" MeshName="ui_spell_WM_Life_Healing"/>
+		<!--SpellLine: HypnotizeTwo-->
+		<!--StringID: Hypnotize-->
+		<SpellLine ID="167" StringID="27653" Flags="17" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2029" MeshName="ui_spell_MM_Offensive_Hypnotize"/>
+		<!--SpellLine: IceArrowEffect-->
+		<!--StringID: Freeze-->
+		<SpellLine ID="168" StringID="27651" Flags="17" MagicBase="2" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2030" MeshName="ui_spell_EM_Ice_IceBurst"/>
+		<!--SpellLine: IceBlockEffect-->
+		<!--StringID: Freeze-->
+		<SpellLine ID="169" StringID="27651" Flags="17" MagicBase="2" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2031" MeshName="ui_spell_EM_Ice_IceBurst"/>
+		<!--SpellLine: FireBlockEffect-->
+		<!--StringID: Lavabullet-->
+		<SpellLine ID="170" StringID="27686" Flags="16" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2032" MeshName="ui_spell_EM_Fire_FireBurst"/>
+		<!--SpellLine: ExtinctTower-->
+		<!--StringID: Spell Extinct Tower-->
+		<SpellLine ID="171" StringID="27471" Flags="8" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName="ui_spell_BM_Death_Extinct"/>
+		<!--SpellLine: ManaTapAura-->
+		<!--StringID: Aura of Manatap-->
+		<SpellLine ID="172" StringID="27700" Flags="1" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2033" MeshName="ui_spell_MM_Defensive_Manatap"/>
+		<!--SpellLine: FireResistance-->
+		<!--StringID: Fire resistance-->
+		<SpellLine ID="173" StringID="28629" Flags="24" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7270" MeshName="ui_spell_EM_Fire_FireResistance"/>
+		<!--SpellLine: EssenceBlack-->
+		<!--StringID: Black essence-->
+		<SpellLine ID="174" StringID="28630" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7271" MeshName="ui_spell_BM_Essence"/>
+		<!--SpellLine: EssenceWhite-->
+		<!--StringID: White essence-->
+		<SpellLine ID="175" StringID="28631" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7273" MeshName="ui_spell_WM_Essence"/>
+		<!--SpellLine: EssenceElemental-->
+		<!--StringID: Elemental essence-->
+		<SpellLine ID="176" StringID="36810" Flags="0" MagicBase="5" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7275" MeshName="ui_spell_EM_Essence"/>
+		<!--SpellLine: EssenceMental-->
+		<!--StringID: Mental essence-->
+		<SpellLine ID="177" StringID="28633" Flags="0" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7277" MeshName="ui_spell_MM_Essence"/>
+		<!--SpellLine: AlmightinessBlack-->
+		<!--StringID: Black almightiness-->
+		<SpellLine ID="178" StringID="28634" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7272" MeshName="ui_spell_BM_Allmightiness"/>
+		<!--SpellLine: AlmightinessWhite-->
+		<!--StringID: White almightiness-->
+		<SpellLine ID="179" StringID="28635" Flags="16" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7274" MeshName="ui_spell_WM_Allmightiness"/>
+		<!--SpellLine: AlmightinessElemental-->
+		<!--StringID: Elemental almightiness-->
+		<SpellLine ID="180" StringID="36809" Flags="0" MagicBase="5" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7276" MeshName="ui_spell_EM_Allmightiness"/>
+		<!--SpellLine: AlmightinessMental-->
+		<!--StringID: Mentale Allmacht-->
+		<SpellLine ID="181" StringID="28637" Flags="0" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="4" UIExtTTId="7278" MeshName="ui_spell_MM_Allmightiness"/>
+		<!--SpellLine: AlmightinessElementalEffect-->
+		<!--StringID: Elemental almightiness-->
+		<SpellLine ID="182" StringID="36809" Flags="0" MagicBase="5" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2034" MeshName="ui_spell_EM_Allmightiness"/>
+		<!--SpellLine: EssenceElementalEffect-->
+		<!--StringID: Elemental essence-->
+		<SpellLine ID="183" StringID="36810" Flags="0" MagicBase="5" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2035" MeshName="ui_spell_EM_Essence"/>
+		<!--SpellLine: Assistance-->
+		<!--StringID: Assistance-->
+		<SpellLine ID="184" StringID="47514" Flags="16" MagicBase="0" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7432" MeshName="ui_spell_WM_Life_Assistance"/>
+		<!--SpellLine: HolyTouch-->
+		<!--StringID: Holy Touch-->
+		<SpellLine ID="185" StringID="47515" Flags="2" MagicBase="0" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7433" MeshName="ui_spell_WM_Life_HolyTouch"/>
+		<!--SpellLine: Revenge-->
+		<!--StringID: Revenge-->
+		<SpellLine ID="186" StringID="47516" Flags="1" MagicBase="0" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7434" MeshName="ui_spell_WM_Life_Revenge"/>
+		<!--SpellLine: RootsArea-->
+		<!--StringID: Area Roots-->
+		<SpellLine ID="187" StringID="47517" Flags="18" MagicBase="0" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7437" MeshName="ui_spell_WM_Nature_AreaRoots"/>
+		<!--SpellLine: SummonTreeWraith-->
+		<!--StringID: Summon Treewraith-->
+		<SpellLine ID="188" StringID="47518" Flags="24" MagicBase="0" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7436" MeshName="ui_spell_WM_Nature_SummonTreewrath"/>
+		<!--SpellLine: Roots-->
+		<!--StringID: Roots-->
+		<SpellLine ID="189" StringID="47519" Flags="18" MagicBase="0" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7435" MeshName="ui_spell_WM_Nature_Roots"/>
+		<!--SpellLine: ChainHallow-->
+		<!--StringID: Chain Hallow-->
+		<SpellLine ID="190" StringID="47520" Flags="2" MagicBase="0" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7438" MeshName="ui_spell_WM_Blessing_Hallow_chain"/>
+		<!--SpellLine: Reinforcement-->
+		<!--StringID: Reinforcement-->
+		<SpellLine ID="191" StringID="47521" Flags="0" MagicBase="0" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7482" MeshName="ui_spell_WM_Blessing_Reinforcement"/>
+		<!--SpellLine: AuraEternity-->
+		<!--StringID: Aura of Eternity-->
+		<SpellLine ID="192" StringID="47522" Flags="28" MagicBase="0" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7439" MeshName="ui_spell_WM_Blessing_AuraOfEternity"/>
+		<!--SpellLine: ChainPain-->
+		<!--StringID: Chain Pain-->
+		<SpellLine ID="193" StringID="47523" Flags="0" MagicBase="3" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7440" MeshName="ui_spell_BM_Death_Pain_chain"/>
+		<!--SpellLine: Cannibalize-->
+		<!--StringID: Cannibalize-->
+		<SpellLine ID="194" StringID="47524" Flags="8" MagicBase="3" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7441" MeshName="ui_spell_BM_Death_Cannibalize"/>
+		<!--SpellLine: Torture-->
+		<!--StringID: Torture-->
+		<SpellLine ID="195" StringID="47525" Flags="0" MagicBase="3" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7442" MeshName="ui_spell_BM_Death_Torture"/>
+		<!--SpellLine: ChainLifetap-->
+		<!--StringID: Chain Lifetap-->
+		<SpellLine ID="196" StringID="47526" Flags="2" MagicBase="3" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7443" MeshName="ui_spell_BM_Necro_LifeTap_chain"/>
+		<!--SpellLine: DominateUndead-->
+		<!--StringID: Dominate Undead-->
+		<SpellLine ID="197" StringID="47527" Flags="2" MagicBase="3" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7444" MeshName="ui_spell_BM_Necro_DominateUndead"/>
+		<!--SpellLine: SummonBlade-->
+		<!--StringID: Summon Blade-->
+		<SpellLine ID="198" StringID="47528" Flags="24" MagicBase="3" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7445" MeshName="ui_spell_BM_Necro_SummonBlade"/>
+		<!--SpellLine: Mutation-->
+		<!--StringID: Mutation-->
+		<SpellLine ID="199" StringID="38092" Flags="18" MagicBase="3" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7446" MeshName="ui_spell_BM_Curse_Mutation"/>
+		<!--SpellLine: DarknessArea-->
+		<!--StringID: Area of Darkness-->
+		<SpellLine ID="200" StringID="47529" Flags="16" MagicBase="3" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7447" MeshName="ui_spell_BM_Curse_AreaOfDarkness"/>
+		<!--SpellLine: ChainMutation-->
+		<!--StringID: Chain Mutation-->
+		<SpellLine ID="201" StringID="47530" Flags="16" MagicBase="3" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7448" MeshName="ui_spell_BM_Curse_Mutation_chain"/>
+		<!--SpellLine: ChainFireburst-->
+		<!--StringID: Chain Fireburst-->
+		<SpellLine ID="202" StringID="47531" Flags="0" MagicBase="1" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7449" MeshName="ui_spell_EM_Fire_FireBurst_chain"/>
+		<!--SpellLine: SummonFireGolem-->
+		<!--StringID: Summon Fire Golem-->
+		<SpellLine ID="203" StringID="47532" Flags="24" MagicBase="1" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7450" MeshName="ui_spell_EM_Fire_SummonFireGolem"/>
+		<!--SpellLine: ChainFireball-->
+		<!--StringID: Chain Fireball-->
+		<SpellLine ID="204" StringID="47533" Flags="0" MagicBase="1" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7451" MeshName="ui_spell_EM_Fire_FireBall_chain"/>
+		<!--SpellLine: ChainIceburst-->
+		<!--StringID: Chain Iceburst-->
+		<SpellLine ID="205" StringID="47534" Flags="0" MagicBase="2" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7452" MeshName="ui_spell_EM_Ice_IceBurst_chain"/>
+		<!--SpellLine: SummonIceGolem-->
+		<!--StringID: Summon Ice Golem-->
+		<SpellLine ID="206" StringID="47535" Flags="24" MagicBase="2" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7453" MeshName="ui_spell_EM_Ice_SummonIceGolem"/>
+		<!--SpellLine: FreezeArea-->
+		<!--StringID: Area Freeze-->
+		<SpellLine ID="207" StringID="47536" Flags="16" MagicBase="2" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7454" MeshName="ui_spell_EM_Ice_AreaFreeze"/>
+		<!--SpellLine: ChainRockBullet-->
+		<!--StringID: Chain Rock Bullet-->
+		<SpellLine ID="208" StringID="47537" Flags="0" MagicBase="0" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7455" MeshName="ui_spell_EM_Earth_RockBullet_chain"/>
+		<!--SpellLine: SummonEarthGolem-->
+		<!--StringID: Summon Stone Golem-->
+		<SpellLine ID="209" StringID="47538" Flags="24" MagicBase="0" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7456" MeshName="ui_spell_EM_Earth_SummonEarthGolem"/>
+		<!--SpellLine: FeetClay-->
+		<!--StringID: Feet of Clay-->
+		<SpellLine ID="210" StringID="47539" Flags="16" MagicBase="0" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7457" MeshName="ui_spell_EM_Earth_FeetOfClay"/>
+		<!--SpellLine: MirrorImage-->
+		<!--StringID: Mirage-->
+		<SpellLine ID="211" StringID="37857" Flags="24" MagicBase="4" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7458" MeshName="ui_spell_MM_Enchantment_GreaterIllusion"/>
+		<!--SpellLine: ChainCharm-->
+		<!--StringID: Chain Charm-->
+		<SpellLine ID="212" StringID="47540" Flags="0" MagicBase="4" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7459" MeshName="ui_spell_MM_Enchantment_Charm_chain"/>
+		<!--SpellLine: Voodoo-->
+		<!--StringID: Feedback-->
+		<SpellLine ID="213" StringID="47541" Flags="16" MagicBase="4" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7460" MeshName="ui_spell_MM_Enchantment_Voodoo"/>
+		<!--SpellLine: ChainShock-->
+		<!--StringID: Chain Shock-->
+		<SpellLine ID="214" StringID="47542" Flags="0" MagicBase="4" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7483" MeshName="ui_spell_MM_Offensive_Shock_chain"/>
+		<!--SpellLine: HypnotizeArea-->
+		<!--StringID: Area Hypnotize-->
+		<SpellLine ID="215" StringID="47543" Flags="16" MagicBase="4" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7461" MeshName="ui_spell_MM_Offensive_AreaHypnotize"/>
+		<!--SpellLine: ConfuseArea-->
+		<!--StringID: Area Confuse-->
+		<SpellLine ID="216" StringID="47544" Flags="16" MagicBase="4" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7462" MeshName="ui_spell_MM_Offensive_AreaConfuse"/>
+		<!--SpellLine: ChainManatap-->
+		<!--StringID: Chain Manatap-->
+		<SpellLine ID="217" StringID="47545" Flags="0" MagicBase="4" MinLevel="14" MaxLevel="20" Availability="1" UIExtTTId="7463" MeshName="ui_spell_MM_Defensive_Manatap_chain"/>
+		<!--SpellLine: ManaShield-->
+		<!--StringID: Manashield-->
+		<SpellLine ID="218" StringID="47546" Flags="16" MagicBase="4" MinLevel="16" MaxLevel="20" Availability="1" UIExtTTId="7464" MeshName="ui_spell_MM_Defensive_Manashield"/>
+		<!--SpellLine: ShiftMana-->
+		<!--StringID: Shift Mana-->
+		<SpellLine ID="219" StringID="47547" Flags="9" MagicBase="4" MinLevel="18" MaxLevel="20" Availability="1" UIExtTTId="7465" MeshName="ui_spell_MM_Defensive_Manashift"/>
+		<!--SpellLine: AbilityShiftLife-->
+		<!--StringID: Shift Life-->
+		<SpellLine ID="220" StringID="38113" Flags="25" MagicBase="0" MinLevel="13" MaxLevel="20" Availability="1" UIExtTTId="7466" MeshName="ui_spell_melee_shiftlife"/>
+		<!--SpellLine: AbilityRiposte-->
+		<!--StringID: Riposte-->
+		<SpellLine ID="221" StringID="38114" Flags="24" MagicBase="0" MinLevel="13" MaxLevel="20" Availability="1" UIExtTTId="7467" MeshName="ui_spell_melee_riposte"/>
+		<!--SpellLine: AbilityCriticalHits-->
+		<!--StringID: Critical Hits-->
+		<SpellLine ID="222" StringID="47548" Flags="24" MagicBase="0" MinLevel="13" MaxLevel="20" Availability="1" UIExtTTId="7468" MeshName="ui_spell_melee_criticalhits"/>
+		<!--SpellLine: AuraSiegeHuman-->
+		<!--StringID: Aura Siege Human-->
+		<SpellLine ID="223" StringID="38581" Flags="12" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: AuraSiegeElf-->
+		<!--StringID: Aura Siege Elf-->
+		<SpellLine ID="225" StringID="38580" Flags="12" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: AuraSiegeOrc-->
+		<!--StringID: Aura Siege Orc-->
+		<SpellLine ID="226" StringID="38582" Flags="12" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: AuraSiegeTroll-->
+		<!--StringID: Aura Siege Troll-->
+		<SpellLine ID="227" StringID="38583" Flags="12" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: AuraSiegeDarkElf-->
+		<!--StringID: Aura Siege Darkelf-->
+		<SpellLine ID="228" StringID="38584" Flags="12" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+		<!--SpellLine: Eternity-->
+		<!--StringID: Aura of Eternity-->
+		<SpellLine ID="229" StringID="47522" Flags="16" MagicBase="1" MinLevel="13" MaxLevel="20" Availability="0" UIExtTTId="2036" MeshName="ui_spell_WM_Blessing_AuraOfEternity"/>
+		<!--SpellLine: HallowChained-->
+		<!--StringID: Hallow-->
+		<SpellLine ID="230" StringID="27652" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="12" Availability="0" UIExtTTId="2037" MeshName="ui_spell_WM_Blessing_Hallow"/>
+		<!--SpellLine: LifeTapChained-->
+		<!--StringID: Lifetap-->
+		<SpellLine ID="231" StringID="2459" Flags="0" MagicBase="3" MinLevel="1" MaxLevel="12" Availability="0" UIExtTTId="2038" MeshName="ui_spell_BM_Necro_LifeTap"/>
+		<!--SpellLine: ManaTapChained-->
+		<!--StringID: Manatap-->
+		<SpellLine ID="232" StringID="37061" Flags="0" MagicBase="4" MinLevel="1" MaxLevel="12" Availability="0" UIExtTTId="2039" MeshName="ui_spell_MM_Defensive_Manatap"/>
+		<!--SpellLine: MutationChained-->
+		<!--StringID: Mutation-->
+		<SpellLine ID="233" StringID="38092" Flags="16" MagicBase="3" MinLevel="1" MaxLevel="12" Availability="0" UIExtTTId="2040" MeshName="ui_spell_BM_Curse_Mutation"/>
+		<!--SpellLine: FireBurstChained-->
+		<!--StringID: Fireburst-->
+		<SpellLine ID="234" StringID="27631" Flags="16" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2041" MeshName="ui_spell_EM_Fire_FireBurst"/>
+		<!--SpellLine: IceBurstChained-->
+		<!--StringID: Icestrike-->
+		<SpellLine ID="235" StringID="24164" Flags="16" MagicBase="2" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2042" MeshName="ui_spell_EM_Ice_IceBurst"/>
+		<!--SpellLine: RockBulletChained-->
+		<!--StringID: Rock Bullet-->
+		<SpellLine ID="236" StringID="37056" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2043" MeshName="ui_spell_EM_Earth_RockBullet"/>
+		<!--SpellLine: CharmChained-->
+		<!--StringID: Charm-->
+		<SpellLine ID="237" StringID="27634" Flags="16" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2044" MeshName="ui_spell_MM_Enchantment_Charm"/>
+		<!--SpellLine: ShockChained-->
+		<!--StringID: Shock-->
+		<SpellLine ID="238" StringID="37076" Flags="0" MagicBase="4" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2045" MeshName="ui_spell_MM_Offensive_Shock"/>
+		<!--SpellLine: FireBallChained-->
+		<!--StringID: Fireball-->
+		<SpellLine ID="239" StringID="27630" Flags="16" MagicBase="1" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2046" MeshName="ui_spell_EM_Fire_FireBall"/>
+		<!--SpellLine: PainChained-->
+		<!--StringID: Pain-->
+		<SpellLine ID="240" StringID="37058" Flags="0" MagicBase="3" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="2047" MeshName="ui_spell_BM_Death_Pain"/>
+		<!--SpellLine: FakeSpellOneFigure-->
+		<!--StringID: FakeSpellOneFigure-->
+		<SpellLine ID="241" StringID="42425" Flags="0" MagicBase="0" MinLevel="1" MaxLevel="20" Availability="0" UIExtTTId="0" MeshName=""/>
+	</SpellLines>
+</XMLChunk>

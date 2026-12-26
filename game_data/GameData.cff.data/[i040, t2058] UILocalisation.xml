@@ -1,0 +1,2659 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2058" SubType="0" Flags="0" Version="1">
+	<Localisations>
+		<!--StringID: 'UI String 0'-->
+		<Localisation ID="0" StringID="26945"/>
+		<!--StringID: 'Human Worker'-->
+		<Localisation ID="21" StringID="21"/>
+		<!--StringID: 'Load character'-->
+		<Localisation ID="105" StringID="28344"/>
+		<!--StringID: 'Building'-->
+		<Localisation ID="441" StringID="4419"/>
+		<!--StringID: 'Humans'-->
+		<Localisation ID="1000" StringID="1048"/>
+		<!--StringID: 'Dwarves'-->
+		<Localisation ID="1001" StringID="1049"/>
+		<!--StringID: 'Elves'-->
+		<Localisation ID="1002" StringID="1050"/>
+		<!--StringID: 'Orcs'-->
+		<Localisation ID="1003" StringID="1051"/>
+		<!--StringID: 'Trolls'-->
+		<Localisation ID="1004" StringID="1052"/>
+		<!--StringID: 'Darkelves'-->
+		<Localisation ID="1005" StringID="1053"/>
+		<!--StringID: 'Walk speed is reduced by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2000" StringID="48290"/>
+		<!--StringID: 'Target unit is frozen in place and disabled for {[0]:3,1} seconds.'-->
+		<Localisation ID="2001" StringID="48291"/>
+		<!--StringID: 'Agility is reduced by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2002" StringID="48292"/>
+		<!--StringID: 'Strength is reduced by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2003" StringID="48293"/>
+		<!--StringID: 'Walk speed is increased by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2004" StringID="48294"/>
+		<!--StringID: 'Agility is increased by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2005" StringID="48295"/>
+		<!--StringID: 'Strength is increased by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2006" StringID="48296"/>
+		<!--StringID: 'Regenerates {[0]*[2]} health over {[1]*[2]:3,1} seconds.'-->
+		<Localisation ID="2007" StringID="48297"/>
+		<!--StringID: 'Affected unit takes {[0]} damage.'-->
+		<Localisation ID="2008" StringID="48298"/>
+		<!--StringID: 'Affected unit takes {[0]} damage. This damage is reduced by armor.'-->
+		<Localisation ID="2009" StringID="48299"/>
+		<!--StringID: 'Wisdom is increased by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2010" StringID="48300"/>
+		<!--StringID: 'Stamina is reduced by {[0]}%%% for {[1]:3,1} seconds.'-->
+		<Localisation ID="2011" StringID="48301"/>
+		<!--StringID: 'Dexterity is reduced by {[0]} for {[1]:3,1} seconds.'-->
+		<Localisation ID="2012" StringID="48302"/>
+		<!--StringID: 'Fight speed is reduced by {[0]} for {[1]:3,1} seconds.'-->
+		<Localisation ID="2013" StringID="48303"/>
+		<!--StringID: 'Dexterity is increased by {[0]} for {[1]:3,1} seconds.'-->
+		<Localisation ID="2014" StringID="48304"/>
+		<!--StringID: 'Stamina is increased by {[0]} for {[1]:3,1} seconds.'-->
+		<Localisation ID="2015" StringID="48305"/>
+		<!--StringID: 'Fight speed is increased by {[0]} for {[1]:3,1} seconds.'-->
+		<Localisation ID="2016" StringID="48306"/>
+		<!--StringID: 'Inflicts {[0]} damage.'-->
+		<Localisation ID="2017" StringID="48307"/>
+		<!--StringID: 'Target unit recovers {[0]} life points.'-->
+		<Localisation ID="2018" StringID="48308"/>
+		<!--StringID: 'Target is frozen for {[2]:3,1} seconds and loses {([0]*([0]+1))/2} health points over {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="2019" StringID="48309"/>
+		<!--StringID: 'Target unit suffers {[0]} damage, which is added to the caster's health points.'-->
+		<Localisation ID="2020" StringID="48310"/>
+		<!--StringID: 'Causes immediate {[0]} damage to the target unit and further {[1]*[2]} damage over {[3]*[2]:3,1} seconds.'-->
+		<Localisation ID="2021" StringID="48311"/>
+		<!--StringID: 'Causes immediate {[0]} damage to the target unit and further {[1]*[2]} damage over {[3]*[2]:3,1} seconds.'-->
+		<Localisation ID="2022" StringID="48312"/>
+		<!--StringID: 'Inflicts {[0]} damage to the target enemy and nearby units.'-->
+		<Localisation ID="2023" StringID="48313"/>
+		<!--StringID: 'Targeted enemy unit is hypnotized for {[0]*[1]:3,1} seconds, but will awaken as soon as it suffers damage.'-->
+		<Localisation ID="2024" StringID="48314"/>
+		<!--StringID: 'Target unit takes {[0]} damage.'-->
+		<Localisation ID="2025" StringID="48315"/>
+		<!--StringID: 'Casts rocks at the target unit, which cause up to {[0]} damage depending on the target’s armour.'-->
+		<Localisation ID="2026" StringID="48316"/>
+		<!--StringID: 'Immunity to black magic. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="2027" StringID="48317"/>
+		<!--StringID: 'Target unit recovers {[0]} life points.'-->
+		<Localisation ID="2028" StringID="48318"/>
+		<!--StringID: 'Targeted enemy unit is hypnotized for {[0]*[1]:3,1} seconds, but will awaken as soon as it suffers damage.'-->
+		<Localisation ID="2029" StringID="48319"/>
+		<!--StringID: 'Target is frozen for {[0]:3,1} seconds and takes {[1]} damage.'-->
+		<Localisation ID="2030" StringID="48320"/>
+		<!--StringID: 'Target is frozen for {[0]:3,1} seconds and takes {[1]} damage.'-->
+		<Localisation ID="2031" StringID="48321"/>
+		<!--StringID: 'Inflicts {[0]} damage.'-->
+		<Localisation ID="2032" StringID="48322"/>
+		<!--StringID: 'Enemy unit loses {[0]} mana, which is then transferred to the caster.'-->
+		<Localisation ID="2033" StringID="48323"/>
+		<!--StringID: 'Inflicts {([0]+[2])}-{([0]+[2])+[4]} damage immediately and {([1]+[3])*[5]} damage over {[5]*[6]:3,1} seconds. '-->
+		<Localisation ID="2034" StringID="48324"/>
+		<!--StringID: 'Inflicts {([0]+[2])}-{([0]+[2])+[4]} damage immediately and {([1]+[3])*[5]} damage over {[5]*[6]:3,1} seconds. '-->
+		<Localisation ID="2035" StringID="48325"/>
+		<!--StringID: 'Increases agility by {[0]}%%%, dexterity by {[1]}%%%, walk speed by {[2]}%%% and fight speed by {[3]}%%%. Lasts {[4]:3,1} seconds.'-->
+		<Localisation ID="2036" StringID="48326"/>
+		<!--StringID: 'Only affects undead creatures and causes them to take {[0]*[2]} damage over {[1]*[2]:3,1} seconds.'-->
+		<Localisation ID="2037" StringID="48327"/>
+		<!--StringID: 'Target unit suffers {[0]} damage, which is added to the caster's health points.'-->
+		<Localisation ID="2038" StringID="48328"/>
+		<!--StringID: 'Enemy unit loses {[0]} mana, which is then transferred to the caster.'-->
+		<Localisation ID="2039" StringID="48329"/>
+		<!--StringID: 'The target's attributes are randomly changed between {[1]}%%% and {[2]}%%% of the original value. Can result in high damage, is coincidental, though.'-->
+		<Localisation ID="2040" StringID="48330"/>
+		<!--StringID: 'Causes immediate {[0]} damage to the target unit and further {[1]*[2]} damage over {[3]*[2]:3,1} seconds.'-->
+		<Localisation ID="2041" StringID="48331"/>
+		<!--StringID: 'Target is frozen for {[2]:3,1} seconds and loses {([0]*([0]+1))/2} health points over {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="2042" StringID="48332"/>
+		<!--StringID: 'Casts rocks at the target unit, which cause up to {[0]} damage depending on the target’s armour.'-->
+		<Localisation ID="2043" StringID="48333"/>
+		<!--StringID: 'Temporary charm of the target, which will then support the caster in battle - duration of effect uncertain. Consumes {[5]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="2044" StringID="48334"/>
+		<!--StringID: 'Inflicts {[1]}-{[0]} damage to target enemy, whereby the damage depends on the enemy’s intelligence - the higher it is, the more damage done.'-->
+		<Localisation ID="2045" StringID="48335"/>
+		<!--StringID: '#SPELLREF(4)Immediately causes a high level of damage to the target unit and will cause further damage over a short period of time.'-->
+		<Localisation ID="2046" StringID="48336"/>
+		<!--StringID: 'Target unit takes {[0]} damage.'-->
+		<Localisation ID="2047" StringID="48337"/>
+		<!--StringID: 'Human'-->
+		<Localisation ID="4387" StringID="4387"/>
+		<!--StringID: 'Dwarf'-->
+		<Localisation ID="4388" StringID="4388"/>
+		<!--StringID: 'Elf'-->
+		<Localisation ID="4389" StringID="4389"/>
+		<!--StringID: 'Orc'-->
+		<Localisation ID="4390" StringID="4390"/>
+		<!--StringID: 'Troll'-->
+		<Localisation ID="4391" StringID="4391"/>
+		<!--StringID: 'Darkelf'-->
+		<Localisation ID="4392" StringID="4392"/>
+		<!--StringID: 'Hero'-->
+		<Localisation ID="4393" StringID="4393"/>
+		<!--StringID: 'Stats'-->
+		<Localisation ID="4394" StringID="4394"/>
+		<!--StringID: 'Current'-->
+		<Localisation ID="4395" StringID="4395"/>
+		<!--StringID: 'Base'-->
+		<Localisation ID="4396" StringID="4396"/>
+		<!--StringID: 'Wisdom'-->
+		<Localisation ID="4397" StringID="4397"/>
+		<!--StringID: 'Intelligence'-->
+		<Localisation ID="4398" StringID="4398"/>
+		<!--StringID: 'Strength'-->
+		<Localisation ID="4399" StringID="4399"/>
+		<!--StringID: 'Agility'-->
+		<Localisation ID="4400" StringID="4400"/>
+		<!--StringID: 'Dexterity'-->
+		<Localisation ID="4401" StringID="4401"/>
+		<!--StringID: 'Stamina'-->
+		<Localisation ID="4402" StringID="4402"/>
+		<!--StringID: 'Charisma'-->
+		<Localisation ID="4403" StringID="4403"/>
+		<!--StringID: 'Speed'-->
+		<Localisation ID="4404" StringID="4404"/>
+		<!--StringID: 'Resistance'-->
+		<Localisation ID="4405" StringID="4405"/>
+		<!--StringID: 'Armourclass'-->
+		<Localisation ID="4406" StringID="4406"/>
+		<!--StringID: 'Life'-->
+		<Localisation ID="4407" StringID="4407"/>
+		<!--StringID: 'Mana'-->
+		<Localisation ID="4408" StringID="4408"/>
+		<!--StringID: 'Cancel'-->
+		<Localisation ID="4409" StringID="4409"/>
+		<!--StringID: 'Open'-->
+		<Localisation ID="4410" StringID="4410"/>
+		<!--StringID: 'Close'-->
+		<Localisation ID="4411" StringID="4411"/>
+		<!--StringID: 'Equipment'-->
+		<Localisation ID="4412" StringID="4412"/>
+		<!--StringID: 'Spellbook'-->
+		<Localisation ID="4413" StringID="4413"/>
+		<!--StringID: 'Plans'-->
+		<Localisation ID="4414" StringID="4414"/>
+		<!--StringID: 'Questbook'-->
+		<Localisation ID="4415" StringID="4415"/>
+		<!--StringID: 'Runeboard'-->
+		<Localisation ID="4416" StringID="4416"/>
+		<!--StringID: 'Character Info'-->
+		<Localisation ID="4417" StringID="4417"/>
+		<!--StringID: 'Bench'-->
+		<Localisation ID="4418" StringID="4418"/>
+		<!--StringID: 'Building'-->
+		<Localisation ID="4419" StringID="4419"/>
+		<!--StringID: 'Units'-->
+		<Localisation ID="4420" StringID="4420"/>
+		<!--StringID: 'Main Character'-->
+		<Localisation ID="4421" StringID="4421"/>
+		<!--StringID: 'Remaining Points'-->
+		<Localisation ID="4422" StringID="4422"/>
+		<!--StringID: 'Destroy Item'-->
+		<Localisation ID="4423" StringID="4423"/>
+		<!--StringID: 'Close'-->
+		<Localisation ID="4424" StringID="4411"/>
+		<!--StringID: 'Level'-->
+		<Localisation ID="4425" StringID="4425"/>
+		<!--StringID: 'HUM'-->
+		<Localisation ID="4426" StringID="4426"/>
+		<!--StringID: 'ELF'-->
+		<Localisation ID="4427" StringID="4427"/>
+		<!--StringID: 'DWF'-->
+		<Localisation ID="4428" StringID="4428"/>
+		<!--StringID: 'ORC'-->
+		<Localisation ID="4429" StringID="4429"/>
+		<!--StringID: 'TRL'-->
+		<Localisation ID="4430" StringID="4430"/>
+		<!--StringID: 'DEF'-->
+		<Localisation ID="4431" StringID="4431"/>
+		<!--StringID: 'Main Quests'-->
+		<Localisation ID="4432" StringID="4432"/>
+		<!--StringID: 'No Entries'-->
+		<Localisation ID="4433" StringID="4433"/>
+		<!--StringID: 'Side Quests'-->
+		<Localisation ID="4434" StringID="4434"/>
+		<!--StringID: 'Active Quests'-->
+		<Localisation ID="4435" StringID="4435"/>
+		<!--StringID: 'Solved Quests'-->
+		<Localisation ID="4436" StringID="4436"/>
+		<!--StringID: 'Delete Quest'-->
+		<Localisation ID="4437" StringID="4437"/>
+		<!--StringID: 'Sorry, not enough money'-->
+		<Localisation ID="4438" StringID="4438"/>
+		<!--StringID: 'Lore item already exists'-->
+		<Localisation ID="4439" StringID="4439"/>
+		<!--StringID: 'No room in inventory'-->
+		<Localisation ID="4440" StringID="4440"/>
+		<!--StringID: 'Buy'-->
+		<Localisation ID="4441" StringID="4441"/>
+		<!--StringID: 'Merchant demands'-->
+		<Localisation ID="4442" StringID="4442"/>
+		<!--StringID: 'per item'-->
+		<Localisation ID="4443" StringID="4443"/>
+		<!--StringID: 'Offer'-->
+		<Localisation ID="4444" StringID="4444"/>
+		<!--StringID: 'Demand'-->
+		<Localisation ID="4445" StringID="4445"/>
+		<!--StringID: 'Sell'-->
+		<Localisation ID="4446" StringID="4446"/>
+		<!--StringID: 'Merchant offers'-->
+		<Localisation ID="4447" StringID="4447"/>
+		<!--StringID: 'Buy/Sell'-->
+		<Localisation ID="4448" StringID="4448"/>
+		<!--StringID: 'Transfer'-->
+		<Localisation ID="4449" StringID="4449"/>
+		<!--StringID: 'Loot all'-->
+		<Localisation ID="4450" StringID="4450"/>
+		<!--StringID: 'Load Map'-->
+		<Localisation ID="4451" StringID="4451"/>
+		<!--StringID: 'Load Game'-->
+		<Localisation ID="4452" StringID="4452"/>
+		<!--StringID: 'Create Character'-->
+		<Localisation ID="4453" StringID="4453"/>
+		<!--StringID: 'Exit'-->
+		<Localisation ID="4454" StringID="4454"/>
+		<!--StringID: 'Server Logon'-->
+		<Localisation ID="4455" StringID="4455"/>
+		<!--StringID: 'Character Creation'-->
+		<Localisation ID="4456" StringID="4456"/>
+		<!--StringID: 'Choose an Ability'-->
+		<Localisation ID="4457" StringID="4457"/>
+		<!--StringID: 'Choose a Specialisation'-->
+		<Localisation ID="4458" StringID="4458"/>
+		<!--StringID: 'Back'-->
+		<Localisation ID="4459" StringID="4459"/>
+		<!--StringID: 'Reset'-->
+		<Localisation ID="4460" StringID="4460"/>
+		<!--StringID: 'Body'-->
+		<Localisation ID="4461" StringID="4461"/>
+		<!--StringID: 'Face'-->
+		<Localisation ID="4462" StringID="4462"/>
+		<!--StringID: 'Female'-->
+		<Localisation ID="4463" StringID="4463"/>
+		<!--StringID: 'Male'-->
+		<Localisation ID="4464" StringID="4464"/>
+		<!--StringID: 'Open'-->
+		<Localisation ID="4465" StringID="4465"/>
+		<!--StringID: 'Open Inventory'-->
+		<Localisation ID="4466" StringID="4466"/>
+		<!--StringID: 'Formation'-->
+		<Localisation ID="4467" StringID="4467"/>
+		<!--StringID: 'Circle'-->
+		<Localisation ID="4468" StringID="4468"/>
+		<!--StringID: 'Semi-Circle'-->
+		<Localisation ID="4469" StringID="4469"/>
+		<!--StringID: 'Double Row'-->
+		<Localisation ID="4470" StringID="4470"/>
+		<!--StringID: 'Detailed Explanation %i %i'-->
+		<Localisation ID="4471" StringID="4471"/>
+		<!--StringID: 'Resistance versus Icemagic'-->
+		<Localisation ID="4472" StringID="4472"/>
+		<!--StringID: 'Resistance versus Black Magic'-->
+		<Localisation ID="4473" StringID="4473"/>
+		<!--StringID: 'Resistance versus Mind Magic'-->
+		<Localisation ID="4474" StringID="4474"/>
+		<!--StringID: 'Explanation what a specific stat is good for'-->
+		<Localisation ID="4475" StringID="4475"/>
+		<!--StringID: 'Minimum Level'-->
+		<Localisation ID="4476" StringID="4476"/>
+		<!--StringID: 'You must reach %s to increase this ability any further.'-->
+		<Localisation ID="4477" StringID="4477"/>
+		<!--StringID: 'You can increase this stat for a maximum of %i points.'-->
+		<Localisation ID="4478" StringID="4478"/>
+		<!--StringID: 'Runspeed'-->
+		<Localisation ID="4479" StringID="4479"/>
+		<!--StringID: 'Fightspeed'-->
+		<Localisation ID="4480" StringID="4480"/>
+		<!--StringID: 'Castspeed'-->
+		<Localisation ID="4481" StringID="4481"/>
+		<!--StringID: 'and'-->
+		<Localisation ID="4482" StringID="4482"/>
+		<!--StringID: 'In order to increase this ability, you must meet the following requirements (base values)'-->
+		<Localisation ID="4483" StringID="4483"/>
+		<!--StringID: 'You have spend all your available ability points'-->
+		<Localisation ID="4484" StringID="4484"/>
+		<!--StringID: 'You do not have any ability points left at the moment. Increasing a level will give you additional ability points'-->
+		<Localisation ID="4485" StringID="4485"/>
+		<!--StringID: 'Your ability in %s allow you to increase this ability.'-->
+		<Localisation ID="4486" StringID="4486"/>
+		<!--StringID: 'You must increase your abilities in %s to be able to train this ability any further'-->
+		<Localisation ID="4487" StringID="4487"/>
+		<!--StringID: 'You do not have any ability points left at the moment. Increasing a level will give you additional ability points'-->
+		<Localisation ID="4488" StringID="4488"/>
+		<!--StringID: 'Ability Points'-->
+		<Localisation ID="4489" StringID="4489"/>
+		<!--StringID: 'Stat Points'-->
+		<Localisation ID="4490" StringID="4490"/>
+		<!--StringID: 'None'-->
+		<Localisation ID="4491" StringID="4491"/>
+		<!--StringID: 'Run'-->
+		<Localisation ID="4492" StringID="4492"/>
+		<!--StringID: 'Fight'-->
+		<Localisation ID="4493" StringID="4493"/>
+		<!--StringID: 'Cast'-->
+		<Localisation ID="4494" StringID="4494"/>
+		<!--StringID: 'Fire Magic'-->
+		<Localisation ID="4495" StringID="4495"/>
+		<!--StringID: 'Ice Magic'-->
+		<Localisation ID="4496" StringID="4496"/>
+		<!--StringID: 'Black Magic'-->
+		<Localisation ID="4497" StringID="4497"/>
+		<!--StringID: 'Mind Magic'-->
+		<Localisation ID="4498" StringID="4498"/>
+		<!--StringID: 'Ability'-->
+		<Localisation ID="4499" StringID="4499"/>
+		<!--StringID: 'Points'-->
+		<Localisation ID="4509" StringID="4509"/>
+		<!--StringID: 'New Ability'-->
+		<Localisation ID="4510" StringID="4510"/>
+		<!--StringID: 'Auto Setting'-->
+		<Localisation ID="4511" StringID="4511"/>
+		<!--StringID: 'Train Ability'-->
+		<Localisation ID="4512" StringID="4512"/>
+		<!--StringID: 'ESC'-->
+		<Localisation ID="4513" StringID="4513"/>
+		<!--StringID: 'Exit'-->
+		<Localisation ID="4514" StringID="4514"/>
+		<!--StringID: 'YOU'-->
+		<Localisation ID="4515" StringID="4515"/>
+		<!--StringID: 'Space'-->
+		<Localisation ID="4516" StringID="4516"/>
+		<!--StringID: 'Continue'-->
+		<Localisation ID="4517" StringID="4517"/>
+		<!--StringID: 'Releasing the last monument causes all units of this race to vanish. Continue?'-->
+		<Localisation ID="4518" StringID="4518"/>
+		<!--StringID: 'Release this monument? You still have %u other monuments of this race.'-->
+		<Localisation ID="4519" StringID="4519"/>
+		<!--StringID: 'Releasing the last monument causes all units of this race to vanish. Continue?'-->
+		<Localisation ID="4520" StringID="4520"/>
+		<!--StringID: 'Removing this rune will cause all monuments of this race to be released and you will lose all workers of this race on this island. Do you want to continue?'-->
+		<Localisation ID="4521" StringID="4521"/>
+		<!--StringID: 'Before you can take out this rune you must unequip your hero.'-->
+		<Localisation ID="4522" StringID="4522"/>
+		<!--StringID: 'Removing this rune will cause your hero to vanish on this platform. Do you want to continue?'-->
+		<Localisation ID="4523" StringID="4523"/>
+		<!--StringID: 'Are you sure that you want to destroy this item? You will not be able to undo this operation.'-->
+		<Localisation ID="4524" StringID="4524"/>
+		<!--StringID: 'Are you sure that you want to delete this quest?'-->
+		<Localisation ID="4525" StringID="4525"/>
+		<!--StringID: 'Are you sure that you want to enter this portal?'-->
+		<Localisation ID="4526" StringID="4526"/>
+		<!--StringID: 'Really kill selected Unit(s)?'-->
+		<Localisation ID="4527" StringID="4527"/>
+		<!--StringID: 'You can only own one item of this type.'-->
+		<Localisation ID="4528" StringID="4528"/>
+		<!--StringID: 'Conditions'-->
+		<Localisation ID="4529" StringID="4529"/>
+		<!--StringID: 'Weapon Stats'-->
+		<Localisation ID="4530" StringID="4530"/>
+		<!--StringID: 'Damage'-->
+		<Localisation ID="4531" StringID="4531"/>
+		<!--StringID: 'Range'-->
+		<Localisation ID="4532" StringID="4532"/>
+		<!--StringID: 'Speed'-->
+		<Localisation ID="4533" StringID="4533"/>
+		<!--StringID: 'Str'-->
+		<Localisation ID="4534" StringID="4534"/>
+		<!--StringID: 'Off'-->
+		<Localisation ID="4535" StringID="4535"/>
+		<!--StringID: 'Agi'-->
+		<Localisation ID="4536" StringID="4536"/>
+		<!--StringID: 'Dex'-->
+		<Localisation ID="4537" StringID="4537"/>
+		<!--StringID: 'Int'-->
+		<Localisation ID="4538" StringID="4538"/>
+		<!--StringID: 'Wis'-->
+		<Localisation ID="4539" StringID="4539"/>
+		<!--StringID: 'Cha'-->
+		<Localisation ID="4540" StringID="4540"/>
+		<!--StringID: 'Resistances'-->
+		<Localisation ID="4541" StringID="4541"/>
+		<!--StringID: 'Fire Magic'-->
+		<Localisation ID="4542" StringID="4542"/>
+		<!--StringID: 'Ice Magic'-->
+		<Localisation ID="4543" StringID="4543"/>
+		<!--StringID: 'Black Magic'-->
+		<Localisation ID="4544" StringID="4544"/>
+		<!--StringID: 'Mind Magic'-->
+		<Localisation ID="4545" StringID="4545"/>
+		<!--StringID: 'Casting Time'-->
+		<Localisation ID="4546" StringID="4546"/>
+		<!--StringID: 'Recast Time'-->
+		<Localisation ID="4547" StringID="4547"/>
+		<!--StringID: 'Range'-->
+		<Localisation ID="4548" StringID="4548"/>
+		<!--StringID: 'Amount'-->
+		<Localisation ID="4549" StringID="4549"/>
+		<!--StringID: 'Abilities'-->
+		<Localisation ID="4550" StringID="4550"/>
+		<!--StringID: 'Construct building'-->
+		<Localisation ID="4551" StringID="4551"/>
+		<!--StringID: 'Attack'-->
+		<Localisation ID="4552" StringID="4552"/>
+		<!--StringID: 'Destroy building'-->
+		<Localisation ID="4553" StringID="4553"/>
+		<!--StringID: 'Monument'-->
+		<Localisation ID="4554" StringID="4554"/>
+		<!--StringID: 'Your Avatar must get closer to the Monument'-->
+		<Localisation ID="4555" StringID="4555"/>
+		<!--StringID: 'Rune %s'-->
+		<Localisation ID="4556" StringID="4556"/>
+		<!--StringID: 'Summon Workers'-->
+		<Localisation ID="4557" StringID="4557"/>
+		<!--StringID: 'Claim Monument'-->
+		<Localisation ID="4558" StringID="4558"/>
+		<!--StringID: 'Abandon Monument'-->
+		<Localisation ID="4559" StringID="4559"/>
+		<!--StringID: 'Rally Point'-->
+		<Localisation ID="4560" StringID="4560"/>
+		<!--StringID: 'OK'-->
+		<Localisation ID="4561" StringID="4561"/>
+		<!--StringID: 'Yes'-->
+		<Localisation ID="4562" StringID="4562"/>
+		<!--StringID: 'No'-->
+		<Localisation ID="4563" StringID="4563"/>
+		<!--StringID: 'Spell already memorized'-->
+		<Localisation ID="4564" StringID="4564"/>
+		<!--StringID: 'Swap not allowed'-->
+		<Localisation ID="4565" StringID="4565"/>
+		<!--StringID: 'Not enough money'-->
+		<Localisation ID="4566" StringID="4566"/>
+		<!--StringID: 'Can not use this item'-->
+		<Localisation ID="4567" StringID="4567"/>
+		<!--StringID: 'Name'-->
+		<Localisation ID="4568" StringID="4568"/>
+		<!--StringID: 'Resistance versus Fire Magic'-->
+		<Localisation ID="4569" StringID="4569"/>
+		<!--StringID: 'Open Runeboard'-->
+		<Localisation ID="4570" StringID="4570"/>
+		<!--StringID: 'Load Testmap'-->
+		<Localisation ID="4668" StringID="4668"/>
+		<!--StringID: 'Load Default Map'-->
+		<Localisation ID="4669" StringID="4669"/>
+		<!--StringID: 'Load Figure Template'-->
+		<Localisation ID="4670" StringID="4670"/>
+		<!--StringID: 'Spell already in book'-->
+		<Localisation ID="4671" StringID="4671"/>
+		<!--StringID: 'Someone already looting'-->
+		<Localisation ID="4672" StringID="36811"/>
+		<!--StringID: 'A value of %i means that you have a %i%% chance to resist a Fire Magic or otherwise fire based attacks form an opponent of the same level.'-->
+		<Localisation ID="4686" StringID="4686"/>
+		<!--StringID: 'A value of %i means that you have a %i%% chance to resist a Ice Magic or other cold based attacks form an opponent of the same level.'-->
+		<Localisation ID="4687" StringID="4687"/>
+		<!--StringID: 'A value of %i means that you have a %i%% chance to resist a Black Magic attack form an opponent of the same level.'-->
+		<Localisation ID="4688" StringID="4688"/>
+		<!--StringID: 'A value of %i means that you have a %i%% chance to resist a Mind Magic attack form an opponent of the same level.'-->
+		<Localisation ID="4689" StringID="4689"/>
+		<!--StringID: 'Merchant'-->
+		<Localisation ID="4690" StringID="4690"/>
+		<!--StringID: 'Accept'-->
+		<Localisation ID="4691" StringID="4691"/>
+		<!--StringID: 'Human Monument'-->
+		<Localisation ID="4692" StringID="4692"/>
+		<!--StringID: 'Elf Monument'-->
+		<Localisation ID="4693" StringID="4693"/>
+		<!--StringID: 'Dwarf Monument'-->
+		<Localisation ID="4694" StringID="4694"/>
+		<!--StringID: 'Orc Monument'-->
+		<Localisation ID="4695" StringID="4695"/>
+		<!--StringID: 'Troll Monument'-->
+		<Localisation ID="4696" StringID="4696"/>
+		<!--StringID: 'Darkelf Monument'-->
+		<Localisation ID="4697" StringID="4697"/>
+		<!--StringID: 'Human Unitplan'-->
+		<Localisation ID="4698" StringID="4698"/>
+		<!--StringID: 'Elf Unitplan'-->
+		<Localisation ID="4699" StringID="4699"/>
+		<!--StringID: 'Dwarf Unitplan'-->
+		<Localisation ID="4700" StringID="4700"/>
+		<!--StringID: 'Orc Unitplan'-->
+		<Localisation ID="4701" StringID="4701"/>
+		<!--StringID: 'Troll Unitplan'-->
+		<Localisation ID="4702" StringID="4702"/>
+		<!--StringID: 'Darkelf Unitplan'-->
+		<Localisation ID="4703" StringID="4703"/>
+		<!--StringID: 'Human Buildingplan'-->
+		<Localisation ID="4704" StringID="4704"/>
+		<!--StringID: 'Elf Buildingplan'-->
+		<Localisation ID="4705" StringID="4705"/>
+		<!--StringID: 'Dwarf Buildingplan'-->
+		<Localisation ID="4706" StringID="4706"/>
+		<!--StringID: 'Orc Buildingplan'-->
+		<Localisation ID="4707" StringID="4707"/>
+		<!--StringID: 'Troll Buildingplan'-->
+		<Localisation ID="4708" StringID="4708"/>
+		<!--StringID: 'Darkelf Buildingplan'-->
+		<Localisation ID="4709" StringID="4709"/>
+		<!--StringID: 'Hero Monument'-->
+		<Localisation ID="4711" StringID="4711"/>
+		<!--StringID: 'Resources'-->
+		<Localisation ID="4734" StringID="4734"/>
+		<!--StringID: 'Not in use'-->
+		<Localisation ID="4735" StringID="4735"/>
+		<!--StringID: 'Produced'-->
+		<Localisation ID="4736" StringID="4736"/>
+		<!--StringID: 'Left hand'-->
+		<Localisation ID="4800" StringID="48338"/>
+		<!--StringID: 'Right hand'-->
+		<Localisation ID="4801" StringID="48339"/>
+		<!--StringID: 'Spells'-->
+		<Localisation ID="4802" StringID="48340"/>
+		<!--StringID: 'every %.1fs'-->
+		<Localisation ID="4803" StringID="48341"/>
+		<!--StringID: 'Twohanded Item will be removed'-->
+		<Localisation ID="6069" StringID="6069"/>
+		<!--StringID: 'Robe is going to be removed form chest slot'-->
+		<Localisation ID="6070" StringID="6070"/>
+		<!--StringID: 'under construction'-->
+		<Localisation ID="6491" StringID="6491"/>
+		<!--StringID: 'Confirm to proceed with the actual transaction, buying or selling what is actually selected.'-->
+		<Localisation ID="6492" StringID="6626"/>
+		<!--StringID: 'Quicksave'-->
+		<Localisation ID="6493" StringID="6750"/>
+		<!--StringID: 'The Avatar will reappear at the Bindstone in a few moments (press ESC)'-->
+		<Localisation ID="6494" StringID="7136"/>
+		<!--StringID: 'Do you really want to overwrite this savegame?'-->
+		<Localisation ID="6495" StringID="7137"/>
+		<!--StringID: 'Save Game'-->
+		<Localisation ID="6496" StringID="7138"/>
+		<!--StringID: 'Corpse no longer there'-->
+		<Localisation ID="6497" StringID="7139"/>
+		<!--StringID: 'Really delete this savegame?'-->
+		<Localisation ID="6498" StringID="8394"/>
+		<!--StringID: 'Return to game'-->
+		<Localisation ID="6499" StringID="8211"/>
+		<!--StringID: 'Delete'-->
+		<Localisation ID="6500" StringID="8212"/>
+		<!--StringID: 'Delete Savegame'-->
+		<Localisation ID="6501" StringID="8213"/>
+		<!--StringID: 'Isle'-->
+		<Localisation ID="6502" StringID="8214"/>
+		<!--StringID: 'Date/Time'-->
+		<Localisation ID="6503" StringID="8215"/>
+		<!--StringID: 'Game saved successfully'-->
+		<Localisation ID="6504" StringID="8216"/>
+		<!--StringID: 'Bindstone'-->
+		<Localisation ID="6505" StringID="8217"/>
+		<!--StringID: 'Really destroy this building?'-->
+		<Localisation ID="6506" StringID="8218"/>
+		<!--StringID: 'Browse through Characters'-->
+		<Localisation ID="6507" StringID="11675"/>
+		<!--StringID: 'Next character'-->
+		<Localisation ID="6508" StringID="8373"/>
+		<!--StringID: 'Create new character'-->
+		<Localisation ID="6509" StringID="8375"/>
+		<!--StringID: 'Select predefined character'-->
+		<Localisation ID="6510" StringID="8376"/>
+		<!--StringID: 'Delete Character'-->
+		<Localisation ID="6511" StringID="8377"/>
+		<!--StringID: 'Full body view'-->
+		<Localisation ID="6512" StringID="9020"/>
+		<!--StringID: 'Portrait view'-->
+		<Localisation ID="6513" StringID="9021"/>
+		<!--StringID: 'Female'-->
+		<Localisation ID="6514" StringID="4463"/>
+		<!--StringID: 'Male'-->
+		<Localisation ID="6515" StringID="4464"/>
+		<!--StringID: 'Reset all'-->
+		<Localisation ID="6516" StringID="9022"/>
+		<!--StringID: 'New Character'-->
+		<Localisation ID="6517" StringID="11671"/>
+		<!--StringID: 'Predefined Character'-->
+		<Localisation ID="6518" StringID="11672"/>
+		<!--StringID: 'Load selected savegame'-->
+		<Localisation ID="6519" StringID="11673"/>
+		<!--StringID: 'Requires'-->
+		<Localisation ID="6520" StringID="11932"/>
+		<!--StringID: 'Campaign'-->
+		<Localisation ID="6521" StringID="11943"/>
+		<!--StringID: 'Multiplayer'-->
+		<Localisation ID="6522" StringID="28340"/>
+		<!--StringID: 'Options'-->
+		<Localisation ID="6523" StringID="11945"/>
+		<!--StringID: 'Character Selection'-->
+		<Localisation ID="6524" StringID="11952"/>
+		<!--StringID: 'Specialization'-->
+		<Localisation ID="6525" StringID="11953"/>
+		<!--StringID: 'Sort the list by game name'-->
+		<Localisation ID="6526" StringID="12536"/>
+		<!--StringID: 'Sort the list by map name'-->
+		<Localisation ID="6527" StringID="12537"/>
+		<!--StringID: 'Sort the list by number of players'-->
+		<Localisation ID="6528" StringID="12538"/>
+		<!--StringID: 'Sort the list by connection speed'-->
+		<Localisation ID="6529" StringID="12539"/>
+		<!--StringID: 'Join the selected game'-->
+		<Localisation ID="6530" StringID="12540"/>
+		<!--StringID: 'Create a new game'-->
+		<Localisation ID="6531" StringID="12541"/>
+		<!--StringID: 'Sort the list by password protected games'-->
+		<Localisation ID="6532" StringID="12542"/>
+		<!--StringID: 'Protect game with a password'-->
+		<Localisation ID="6533" StringID="12575"/>
+		<!--StringID: 'Here you can further limit the maximum number of players.'-->
+		<Localisation ID="6534" StringID="12576"/>
+		<!--StringID: 'Sort the list by team affiliation.'-->
+		<Localisation ID="6535" StringID="12582"/>
+		<!--StringID: 'Darken unexplored areas'-->
+		<Localisation ID="6536" StringID="12583"/>
+		<!--StringID: 'Sort the list by player status.'-->
+		<Localisation ID="6537" StringID="12584"/>
+		<!--StringID: 'Deny participation to an unwanted player.'-->
+		<Localisation ID="6538" StringID="12585"/>
+		<!--StringID: 'No more players will be able to join the game.'-->
+		<Localisation ID="6539" StringID="12586"/>
+		<!--StringID: 'Starts the game if all players are ready.'-->
+		<Localisation ID="6540" StringID="12587"/>
+		<!--StringID: 'Aborts the game creation process and goes back to the previous menu.'-->
+		<Localisation ID="6541" StringID="12588"/>
+		<!--StringID: 'Worker'-->
+		<Localisation ID="6542" StringID="13256"/>
+		<!--StringID: 'Slave'-->
+		<Localisation ID="6543" StringID="13257"/>
+		<!--StringID: 'Artisan'-->
+		<Localisation ID="6544" StringID="13308"/>
+		<!--StringID: 'Summon Titan'-->
+		<Localisation ID="6545" StringID="13314"/>
+		<!--StringID: 'Any Magic Ability'-->
+		<Localisation ID="6546" StringID="18266"/>
+		<!--StringID: 'Any Melee Ability'-->
+		<Localisation ID="6547" StringID="18267"/>
+		<!--StringID: 'or'-->
+		<Localisation ID="6548" StringID="18268"/>
+		<!--StringID: 'Select a claimed Monument'-->
+		<Localisation ID="6549" StringID="18274"/>
+		<!--StringID: 'Effect'-->
+		<Localisation ID="6550" StringID="18285"/>
+		<!--StringID: 'LAN'-->
+		<Localisation ID="6551" StringID="18288"/>
+		<!--StringID: 'Internet'-->
+		<Localisation ID="6552" StringID="18289"/>
+		<!--StringID: 'Join Game'-->
+		<Localisation ID="6553" StringID="18290"/>
+		<!--StringID: 'Create Game'-->
+		<Localisation ID="6554" StringID="18291"/>
+		<!--StringID: 'OK'-->
+		<Localisation ID="6555" StringID="4561"/>
+		<!--StringID: 'predefined Avatar'-->
+		<Localisation ID="6556" StringID="18292"/>
+		<!--StringID: 'Leave Game'-->
+		<Localisation ID="6557" StringID="18293"/>
+		<!--StringID: 'Kick Player'-->
+		<Localisation ID="6558" StringID="18294"/>
+		<!--StringID: 'Close Game'-->
+		<Localisation ID="6559" StringID="18295"/>
+		<!--StringID: 'Start Game'-->
+		<Localisation ID="6560" StringID="18296"/>
+		<!--StringID: 'Cancel Game'-->
+		<Localisation ID="6561" StringID="18297"/>
+		<!--StringID: 'Game'-->
+		<Localisation ID="6562" StringID="18306"/>
+		<!--StringID: 'Map'-->
+		<Localisation ID="6563" StringID="18307"/>
+		<!--StringID: 'Player'-->
+		<Localisation ID="6564" StringID="18308"/>
+		<!--StringID: 'Ping'-->
+		<Localisation ID="6565" StringID="18309"/>
+		<!--StringID: 'Team'-->
+		<Localisation ID="6566" StringID="18310"/>
+		<!--StringID: 'Startpoint'-->
+		<Localisation ID="6567" StringID="18311"/>
+		<!--StringID: 'Status'-->
+		<Localisation ID="6568" StringID="18312"/>
+		<!--StringID: 'READY'-->
+		<Localisation ID="6569" StringID="18313"/>
+		<!--StringID: 'not ready'-->
+		<Localisation ID="6570" StringID="18314"/>
+		<!--StringID: 'Borosh the Westman'-->
+		<Localisation ID="6571" StringID="24269"/>
+		<!--StringID: 'Keshar the noble son'-->
+		<Localisation ID="6572" StringID="24270"/>
+		<!--StringID: 'Gerask the Knight of Faith'-->
+		<Localisation ID="6573" StringID="24271"/>
+		<!--StringID: 'Malin the Shaman'-->
+		<Localisation ID="6574" StringID="24272"/>
+		<!--StringID: 'Cera the Arch-magician'-->
+		<Localisation ID="6575" StringID="24274"/>
+		<!--StringID: 'Aeron Leader of the Bandits'-->
+		<Localisation ID="6576" StringID="24275"/>
+		<!--StringID: 'Blackblade the Assassin'-->
+		<Localisation ID="6577" StringID="24276"/>
+		<!--StringID: 'Ktena, Mistress of the Undead'-->
+		<Localisation ID="6578" StringID="24277"/>
+		<!--StringID: 'Amyo, Acolythe of Zarach'-->
+		<Localisation ID="6579" StringID="24278"/>
+		<!--StringID: 'Mirelle, Mistress of Ice'-->
+		<Localisation ID="6580" StringID="24280"/>
+		<!--StringID: 'Number of Workers'-->
+		<Localisation ID="6581" StringID="20117"/>
+		<!--StringID: 'Number of Warriors'-->
+		<Localisation ID="6582" StringID="20118"/>
+		<!--StringID: 'Activate this Bindstone'-->
+		<Localisation ID="6583" StringID="20269"/>
+		<!--StringID: 'Connect to Address'-->
+		<Localisation ID="6584" StringID="20266"/>
+		<!--StringID: 'Connect'-->
+		<Localisation ID="6585" StringID="20267"/>
+		<!--StringID: 'Host Game'-->
+		<Localisation ID="6586" StringID="20268"/>
+		<!--StringID: 'Play in multiplayer mode in a local network.'-->
+		<Localisation ID="6587" StringID="20491"/>
+		<!--StringID: 'Play in multiplayer mode using an Internet connection.'-->
+		<Localisation ID="6588" StringID="20492"/>
+		<!--StringID: 'Please enter the password:'-->
+		<Localisation ID="6589" StringID="20493"/>
+		<!--StringID: 'Multiplayer Client'-->
+		<Localisation ID="6590" StringID="20494"/>
+		<!--StringID: 'Game'-->
+		<Localisation ID="6591" StringID="18306"/>
+		<!--StringID: 'Password'-->
+		<Localisation ID="6592" StringID="20495"/>
+		<!--StringID: 'Player Limit'-->
+		<Localisation ID="6593" StringID="20496"/>
+		<!--StringID: 'Team Limit'-->
+		<Localisation ID="6594" StringID="20497"/>
+		<!--StringID: 'Unexplored'-->
+		<Localisation ID="6595" StringID="20498"/>
+		<!--StringID: 'Map Name'-->
+		<Localisation ID="6596" StringID="20499"/>
+		<!--StringID: 'max. number of Players'-->
+		<Localisation ID="6597" StringID="20500"/>
+		<!--StringID: 'Game Settings'-->
+		<Localisation ID="6598" StringID="20501"/>
+		<!--StringID: 'Multiplayer Game Creation'-->
+		<Localisation ID="6599" StringID="20502"/>
+		<!--StringID: 'Exit the game without joining.'-->
+		<Localisation ID="6600" StringID="20503"/>
+		<!--StringID: 'Multiplayer'-->
+		<Localisation ID="6601" StringID="11944"/>
+		<!--StringID: 'You haven't chosen an Avatar yet!'-->
+		<Localisation ID="6602" StringID="20504"/>
+		<!--StringID: 'You haven't picked a team yet!'-->
+		<Localisation ID="6603" StringID="20505"/>
+		<!--StringID: 'You haven't picked a starting point yet!'-->
+		<Localisation ID="6604" StringID="20506"/>
+		<!--StringID: 'Some players are still not ready!'-->
+		<Localisation ID="6605" StringID="20507"/>
+		<!--StringID: 'There are too many players in a team!'-->
+		<Localisation ID="6606" StringID="20508"/>
+		<!--StringID: 'One starting point has been picked by several players!'-->
+		<Localisation ID="6607" StringID="20509"/>
+		<!--StringID: 'Not enough players!'-->
+		<Localisation ID="6608" StringID="20510"/>
+		<!--StringID: 'Team'-->
+		<Localisation ID="6609" StringID="20511"/>
+		<!--StringID: 'max. number of teams'-->
+		<Localisation ID="6610" StringID="20737"/>
+		<!--StringID: 'Error while removing a player'-->
+		<Localisation ID="6611" StringID="20952"/>
+		<!--StringID: 'Error: Illegal status'-->
+		<Localisation ID="6612" StringID="20953"/>
+		<!--StringID: 'Error: Invalid map version'-->
+		<Localisation ID="6613" StringID="20954"/>
+		<!--StringID: 'CRC Error: Map is not identical to that of the host!'-->
+		<Localisation ID="6614" StringID="20955"/>
+		<!--StringID: 'Some players are still not ready!'-->
+		<Localisation ID="6615" StringID="20507"/>
+		<!--StringID: 'Error: an illegal connection has been pinged!'-->
+		<Localisation ID="6616" StringID="20956"/>
+		<!--StringID: 'Error: someone has tried to remove an illegal player.'-->
+		<Localisation ID="6617" StringID="20957"/>
+		<!--StringID: 'Player has been removed correctly'-->
+		<Localisation ID="6618" StringID="20958"/>
+		<!--StringID: 'Player removed: Disconnected'-->
+		<Localisation ID="6619" StringID="20959"/>
+		<!--StringID: 'Player removed: Game leader has quit the game'-->
+		<Localisation ID="6620" StringID="20960"/>
+		<!--StringID: 'Game leader has removed the player'-->
+		<Localisation ID="6621" StringID="20961"/>
+		<!--StringID: 'LAN Game leader'-->
+		<Localisation ID="6622" StringID="21225"/>
+		<!--StringID: 'Skip Prologue'-->
+		<Localisation ID="6623" StringID="21422"/>
+		<!--StringID: 'Increases the unit limit'-->
+		<Localisation ID="6624" StringID="21424"/>
+		<!--StringID: 'Mana Usage'-->
+		<Localisation ID="6625" StringID="23627"/>
+		<!--StringID: 'Pause'-->
+		<Localisation ID="6626" StringID="23712"/>
+		<!--StringID: 'Travel to Bindstone'-->
+		<Localisation ID="6627" StringID="24012"/>
+		<!--StringID: 'Inventory full'-->
+		<Localisation ID="6628" StringID="24011"/>
+		<!--StringID: 'spelltest'-->
+		<Localisation ID="6629" StringID="24015"/>
+		<!--StringID: 'For {[0]:3,1} seconds, casting unit causes {[1]}%%% damage with melee weapons.'-->
+		<Localisation ID="6630" StringID="24017"/>
+		<!--StringID: 'Caster heals himself for {[0]}%%% of their maximum health.'-->
+		<Localisation ID="6631" StringID="24018"/>
+		<!--StringID: 'Casting unit receives {[1]}%%% resistance to any type of magic for {[0]:3,1} seconds.'-->
+		<Localisation ID="6632" StringID="24019"/>
+		<!--StringID: 'Casting unit takes {[1]}%%% damage for {[0]:3,1} seconds, as well as it causes {[1]}%%% damage.'-->
+		<Localisation ID="6633" StringID="24020"/>
+		<!--StringID: 'The Caster and up to {[3]} allied units will cause {[1]}%%% damage with melee weapons for {[0]:3,1} seconds.'-->
+		<Localisation ID="6634" StringID="24021"/>
+		<!--StringID: 'The Caster and up to {[2]} allied units will be healed for {[0]}%%% of their maximum health.'-->
+		<Localisation ID="6635" StringID="24022"/>
+		<!--StringID: 'For {[0]:3,1} seconds, the caster and up to {[3]} allied units receive {[1]}%%%  resistance to any type of magic.'-->
+		<Localisation ID="6636" StringID="24023"/>
+		<!--StringID: 'The Caster and up to {[3]} allied units will suffer only {[1]}%%% damage for {[0]:3,1} seconds, as well as causing {[1]}%%% damage.'-->
+		<Localisation ID="6637" StringID="24024"/>
+		<!--StringID: 'The Caster causes {[1]}%%% damage with distance weapons for {[0]:3,1} seconds.'-->
+		<Localisation ID="6638" StringID="24025"/>
+		<!--StringID: 'The Caster becomes immune to distance weapons for {[0]:3,1} seconds.'-->
+		<Localisation ID="6639" StringID="24026"/>
+		<!--StringID: 'For {[0]:3,1} seconds, the caster can fire up to {[1]+1} projectiles simultaneously - however targeted enemies have to be in the same direction.'-->
+		<Localisation ID="6640" StringID="24027"/>
+		<!--StringID: 'Target unit takes {[0]} damage.'-->
+		<Localisation ID="6641" StringID="24028"/>
+		<!--StringID: '#SPELLREF(6)Aura weakens enemies, reducing their inflicted damage. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6642" StringID="24029"/>
+		<!--StringID: 'All enemies in the area with their health below {[0]} die immediately. Remaining enemies take a portion of this damage, depending on their missing health.'-->
+		<Localisation ID="6643" StringID="24030"/>
+		<!--StringID: 'Causes {[0]} damage on the target.'-->
+		<Localisation ID="6644" StringID="24031"/>
+		<!--StringID: 'Target unit is infected with a deadly disease and will perish unless healed.'-->
+		<Localisation ID="6645" StringID="24032"/>
+		<!--StringID: 'All enemy units in the target area suffer {[0]} damage.'-->
+		<Localisation ID="6646" StringID="24033"/>
+		<!--StringID: '#SPELLREF(6)Aura weakens enemies, by reducing their max. number of health points. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6647" StringID="24034"/>
+		<!--StringID: 'Target unit suffers {[0]} damage - caster suffers {[1]} damage as well, but has lesser mana consumption.'-->
+		<Localisation ID="6648" StringID="24035"/>
+		<!--StringID: 'Summons a skeleton to support the caster in battle. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6649" StringID="24036"/>
+		<!--StringID: 'Target unit suffers {[0]} damage, which is added to the caster's health points.'-->
+		<Localisation ID="6650" StringID="24037"/>
+		<!--StringID: 'The casting unit has {[2]}%%% chance of surviving deadly injuries. Lasts {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="6651" StringID="24038"/>
+		<!--StringID: 'Summons an undead goblin to support the caster in battle who can steal health from enemies. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6652" StringID="24039"/>
+		<!--StringID: 'All corpses of your own units in a certain area are reanimated as weaker skeletons and fight for the magician. Effect strength: {[0]}%%%.'-->
+		<Localisation ID="6653" StringID="24040"/>
+		<!--StringID: '#SPELLREF(6)Aura which transfers enemies' health points to the casting mage. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6654" StringID="24041"/>
+		<!--StringID: 'Summons a spectre to support the mage in battle, causing additional damage in combat through its use of black magic. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6655" StringID="24042"/>
+		<!--StringID: 'The magician pretends to be dead and can possibly bluff the enemy when he doesn't move, do magic or isn't hit. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="6656" StringID="27229"/>
+		<!--StringID: '#SPELLREF(6)Aura which causes enemies to fight slower. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6657" StringID="24044"/>
+		<!--StringID: 'Target unit is poisoned and suffers {[0]*[2]} damage over {[1]*[2]:3,1} seconds.'-->
+		<Localisation ID="6658" StringID="24045"/>
+		<!--StringID: '#SPELLREF(6)Aura makes enemies less maneuverable, which makes them easier to hit. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6659" StringID="24046"/>
+		<!--StringID: 'Destroys an active white aura on the target unit and prevents the target unit from activating a new white aura for {[3]:3,1} seconds.'-->
+		<Localisation ID="6660" StringID="27230"/>
+		<!--StringID: '#SPELLREF(6)Aura makes enemies sluggish, causing them to walk slower. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6661" StringID="24047"/>
+		<!--StringID: 'Targeted unit loses {[0]}%%% of its black magic resistance for {[1]:3,1} seconds.'-->
+		<Localisation ID="6662" StringID="24048"/>
+		<!--StringID: '#SPELLREF(6)Aura decreases enemies' dexterity, increasing their chance to miss. Consumes {[8]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6663" StringID="24049"/>
+		<!--StringID: 'Target unit cannot be healed for {[0]:3,1} seconds.'-->
+		<Localisation ID="6664" StringID="24050"/>
+		<!--StringID: 'Target unit recovers {[0]} life points.'-->
+		<Localisation ID="6665" StringID="24051"/>
+		<!--StringID: 'All allied units in surrounding area recover {[1]} health.'-->
+		<Localisation ID="6666" StringID="24052"/>
+		<!--StringID: '#SPELLREF(6)Aura which increases allied units' strength, allowing them to cause more damage. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6667" StringID="24053"/>
+		<!--StringID: 'Target unit recovers {[0]} health.'-->
+		<Localisation ID="6668" StringID="24054"/>
+		<!--StringID: '#SPELLREF(6)Aura which heals allied units. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6669" StringID="24055"/>
+		<!--StringID: '#SPELLREF(6)Aura which strengthens allied units by increasing the maximum number of health points. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6670" StringID="24056"/>
+		<!--StringID: 'Recovers up to {[1]} health of up to four allied units in range, favouring severe injured units.'-->
+		<Localisation ID="6671" StringID="24057"/>
+		<!--StringID: 'Target unit receives {[0]} health points. Caster takes {[1]} damage as well - mana consumption is lower, however.'-->
+		<Localisation ID="6672" StringID="24058"/>
+		<!--StringID: '#SPELLREF(1)Summons a shield of thorns that causes damage to attackers. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="6673" StringID="24059"/>
+		<!--StringID: 'Target unit is healed from diseases.'-->
+		<Localisation ID="6674" StringID="24060"/>
+		<!--StringID: 'Summons a wolf to support the caster in battle. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6675" StringID="24061"/>
+		<!--StringID: '#SPELLREF(6)Aura that causes allied units in range to regenerate faster. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6676" StringID="24062"/>
+		<!--StringID: 'Permanent enchantment of an animal that will support the caster in battle. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6677" StringID="24063"/>
+		<!--StringID: 'Target unit is cured from poison.'-->
+		<Localisation ID="6678" StringID="24064"/>
+		<!--StringID: 'Summons a bear to support the caster in battle. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6679" StringID="24065"/>
+		<!--StringID: 'Charms an animal which will support the caster in battle - duration of effect uncertain. Consumes {[5]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6680" StringID="24066"/>
+		<!--StringID: '#SPELLREF(6)Aura which allows allied units in range to fight faster. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6681" StringID="24067"/>
+		<!--StringID: 'Only affects undead creatures and causes them to take {[0]*[2]} damage over {[1]*[2]:3,1} seconds.'-->
+		<Localisation ID="6682" StringID="24068"/>
+		<!--StringID: '#SPELLREF(6)Aura which increases the maneuverability of allied units, which means they are less easily struck. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6683" StringID="24069"/>
+		<!--StringID: 'Destroys an active black aura on the target unit and prevents the target unit from activating a new white aura for {[3]:3,1} seconds.'-->
+		<Localisation ID="6684" StringID="27231"/>
+		<!--StringID: '#SPELLREF(6)Aura which increases the walking speed of allied units. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6685" StringID="24072"/>
+		<!--StringID: '#SPELLREF(6)Aura which affects undead only and causes a lot of damage to them in a short time. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6686" StringID="24073"/>
+		<!--StringID: '#SPELLREF(6)Aura which increases allied units' dexterity, improving their accuracy in battle. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6687" StringID="24074"/>
+		<!--StringID: 'Casting unit becomes invincible for {[0]:3,1} seconds.'-->
+		<Localisation ID="6688" StringID="24075"/>
+		<!--StringID: 'Causes immediate {[0]} damage to the target unit and further {[1]*[2]} damage over {[3]*[2]:3,1} seconds.'-->
+		<Localisation ID="6689" StringID="24076"/>
+		<!--StringID: '#SPELLREF(1)Summons a shield of fire that causes damage to attacking units. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="6690" StringID="24077"/>
+		<!--StringID: '#SPELLREF(4)Immediately causes a high level of damage to the target unit and will cause further damage over a short period of time.'-->
+		<Localisation ID="6691" StringID="24079"/>
+		<!--StringID: 'Target area is illuminated for {[0]*[1]:3,1} seconds, allowing certain races to see better at night.'-->
+		<Localisation ID="6692" StringID="24081"/>
+		<!--StringID: 'Summons a fire elemental to support the casting unit in battle and cause additional fire damage. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6693" StringID="24082"/>
+		<!--StringID: '#SPELLREF(3)Casts a wave of {[0]}-{[0]+2} fireballs onto nearby enemies, which cause not only immediate damage but further damage over a short period of time.'-->
+		<Localisation ID="6694" StringID="24084"/>
+		<!--StringID: 'The targeted unit becomes {[0]}%%% more susceptible to ice magic. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="6695" StringID="24085"/>
+		<!--StringID: '#SPELLREF(4)A firestorm is created in the target area which damages enemy and allied units alike. Lasts {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="6696" StringID="24086"/>
+		<!--StringID: 'Target is frozen for {[2]:3,1} seconds and loses {([0]*([0]+1))/2} health points over {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="6697" StringID="24087"/>
+		<!--StringID: '#SPELLREF(1)Summons a shield of ice that causes attackers to be briefly frozen whenever they strike a blow. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="6698" StringID="24088"/>
+		<!--StringID: 'Target unit is frozen in place and disabled for {[0]:3,1} seconds.'-->
+		<Localisation ID="6699" StringID="24089"/>
+		<!--StringID: 'Fog rises in the the target area which decreases visibility for most units. Lasts {[1]*[2]:3,1} seconds.'-->
+		<Localisation ID="6700" StringID="24090"/>
+		<!--StringID: 'Summons an ice elemental to support the casting unit in battle and which can freeze enemies. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6701" StringID="24091"/>
+		<!--StringID: '#SPELLREF(3)Casts a wave of {[0]}-{[0]+2} icebursts upon nearby enemies, freezing them and causing further damage over a short time.'-->
+		<Localisation ID="6702" StringID="24092"/>
+		<!--StringID: 'The targeted unit becomes {[0]}%%% more susceptible to fire magic. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="6703" StringID="24093"/>
+		<!--StringID: '#SPELLREF(4)An ice storm is created in the target area that damages friendly and enemy units alike. Lasts {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="6704" StringID="24094"/>
+		<!--StringID: 'Casts rocks at the target unit, which cause up to {[0]} damage depending on the target’s armour.'-->
+		<Localisation ID="6705" StringID="24095"/>
+		<!--StringID: 'Protective shield around the casting unit which enemies must first break through before they can cause damage. Absorbs {[0]} damage and lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="6706" StringID="24096"/>
+		<!--StringID: 'Shows all Iron and Moonsilver resources in large range of the magician on the overview map.'-->
+		<Localisation ID="6707" StringID="27232"/>
+		<!--StringID: 'Target unit’s armour is reduced by {[2]}%%%, making it more susceptible to melee and distance attacks. Lasts {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="6708" StringID="24098"/>
+		<!--StringID: 'Summons an earth elemental to support the caster in battle and which can weaken enemy armour. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6709" StringID="24099"/>
+		<!--StringID: '#SPELLREF(3)Rains a wave of {[0]}-{[0]+2} rocks on nearby enemies which causes damage depending on their armour.'-->
+		<Localisation ID="6710" StringID="24100"/>
+		<!--StringID: 'Target unit is turned to stone for {[3]*[4]:3,1} seconds and cannot perform any actions.'-->
+		<Localisation ID="6711" StringID="24101"/>
+		<!--StringID: 'Rocks rain down upon the target area, inflicting {[4]} damage to allied and enemy units alike, depending on their armour. Lasts {[0]*[1]:3,1} seconds.'-->
+		<Localisation ID="6712" StringID="24102"/>
+		<!--StringID: 'Generates up to {[0]} illusions of the magician which attract the attention of the enemy.'-->
+		<Localisation ID="6713" StringID="27233"/>
+		<!--StringID: 'Any enemies close to the caster will prefer to attack other units.'-->
+		<Localisation ID="6714" StringID="24104"/>
+		<!--StringID: 'Permanent charm of the target, causing it to support the caster in battle. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6715" StringID="24105"/>
+		<!--StringID: 'The target unit becomes invisible for {[0]*[1]:3,1} seconds, as long as it doesn't move, cast magic, or is hit. Enemies usually can no longer find the target.'-->
+		<Localisation ID="6716" StringID="27234"/>
+		<!--StringID: 'Temporary charm of the target, which will then support the caster in battle - duration of effect uncertain. Consumes {[5]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="6717" StringID="24107"/>
+		<!--StringID: 'Enemy unit forgets any aggressive actions and is hypnotized for a short time.'-->
+		<Localisation ID="6718" StringID="24108"/>
+		<!--StringID: 'Target unit which is under the control of another mage no longer obeys him and will attack him.'-->
+		<Localisation ID="6719" StringID="24109"/>
+		<!--StringID: 'Caster receives {[0]}%%% increased charisma values for {[1]:3,1} seconds.'-->
+		<Localisation ID="6720" StringID="24110"/>
+		<!--StringID: 'Inflicts {[1]}-{[0]} damage to target enemy, whereby the damage depends on the enemy’s intelligence - the higher it is, the more damage done.'-->
+		<Localisation ID="6721" StringID="24111"/>
+		<!--StringID: 'Targeted enemy unit cannot cast any spells for {[0]:3,1} seconds.'-->
+		<Localisation ID="6722" StringID="24112"/>
+		<!--StringID: 'Targeted enemy unit is hypnotized for {[0]*[1]:3,1} seconds, but will awaken as soon as it suffers damage.'-->
+		<Localisation ID="6723" StringID="24113"/>
+		<!--StringID: 'Targeted enemy unit can no longer distinguish friend from foe and will attack any nearby units. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="6724" StringID="24114"/>
+		<!--StringID: 'Casts the shock spell on nearby enemies, causing {[1]}-{[0]} damage depending on their intelligence value (the higher it is, the more damage is done).'-->
+		<Localisation ID="6725" StringID="24115"/>
+		<!--StringID: 'Fast spell that interrupts enemy units when casting a spell.'-->
+		<Localisation ID="6726" StringID="24116"/>
+		<!--StringID: '#SPELLREF(6)Aura hypnotizes enemy units for a short time but they will awaken as soon as they suffer damage. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6727" StringID="24117"/>
+		<!--StringID: 'The target unit retreats from battle for {[0]:3,1} seconds. Sometimes it makes other units insecure too, which then retreat from battle as well.'-->
+		<Localisation ID="6728" StringID="27235"/>
+		<!--StringID: 'Enemy unit loses {[0]} mana.'-->
+		<Localisation ID="6729" StringID="24119"/>
+		<!--StringID: 'Casting unit gives {[0]} of his mana to an allied unit.'-->
+		<Localisation ID="6730" StringID="24120"/>
+		<!--StringID: 'Shows all Lenya and Aria resources resources in large range of the magician on the overview map.'-->
+		<Localisation ID="6731" StringID="27236"/>
+		<!--StringID: 'Enemy unit loses {[0]} mana, which is then transferred to the caster.'-->
+		<Localisation ID="6732" StringID="24122"/>
+		<!--StringID: '#SPELLREF(6)Aura increases the mana reserves of friendly units. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6733" StringID="24123"/>
+		<!--StringID: 'Casting unit receives bonus {[0]}%%% wisdom and intelligence values, increasing mana reserves and accelerating mana regeneration. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="6734" StringID="24124"/>
+		<!--StringID: '#SPELLREF(6)Aura transfers mana from enemy units to the caster. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="6735" StringID="24125"/>
+		<!--StringID: 'Total regeneration of your mana.'-->
+		<Localisation ID="6736" StringID="24126"/>
+		<!--StringID: 'Marksman fires at two enemies at once.'-->
+		<Localisation ID="6737" StringID="24127"/>
+		<!--StringID: 'Mentalist receives Shock Wave Spell that can damage up to three enemies.'-->
+		<Localisation ID="6738" StringID="24128"/>
+		<!--StringID: 'Enchanter has increased mana reserves and accelerated mana regeneration.'-->
+		<Localisation ID="6739" StringID="24129"/>
+		<!--StringID: 'Paladin receives flame sword and has high resistance against fire magic.'-->
+		<Localisation ID="6740" StringID="24130"/>
+		<!--StringID: 'Cleric receives shield, has increased mana reserves and accelerated mana regeneration.'-->
+		<Localisation ID="6741" StringID="24131"/>
+		<!--StringID: 'Windarcher fires ice arrows that can freeze enemies for a short time and cause additional damage.'-->
+		<Localisation ID="6742" StringID="24132"/>
+		<!--StringID: 'Warder receives elven wood shield.'-->
+		<Localisation ID="6743" StringID="24133"/>
+		<!--StringID: 'Druid, Healer and Wintermage spend less mana for spells in forest areas.'-->
+		<Localisation ID="6744" StringID="24134"/>
+		<!--StringID: 'Wanderer receives the magic spell Iceshield, an ice-dagger and high resistance against Icemagic.'-->
+		<Localisation ID="6745" StringID="27278"/>
+		<!--StringID: 'Protector receives ice sword and has high resistance against ice magic.'-->
+		<Localisation ID="6746" StringID="24136"/>
+		<!--StringID: 'Battlepriest receives shield and has high resistance against any kind of magic.'-->
+		<Localisation ID="6747" StringID="24137"/>
+		<!--StringID: 'Defender is able to throw his warhammer at enemies.'-->
+		<Localisation ID="6748" StringID="24138"/>
+		<!--StringID: 'Elite and Elder receive more powerful weapons and have high resistance against black magic.'-->
+		<Localisation ID="6749" StringID="24139"/>
+		<!--StringID: 'Warrior receives ability of special blow that damages enemies all around him.'-->
+		<Localisation ID="6750" StringID="24140"/>
+		<!--StringID: 'All dwarven buildings will become more resistant against enemy attacks.'-->
+		<Localisation ID="6751" StringID="24141"/>
+		<!--StringID: 'Drummer and Hornblower have stronger influence.'-->
+		<Localisation ID="6752" StringID="24142"/>
+		<!--StringID: 'Spearman receives ability of scythe blow that can damage up to three enemies at once.'-->
+		<Localisation ID="6753" StringID="24143"/>
+		<!--StringID: 'Firemaster receives Wave of Fire Spell that can damage up to three enemies at once.'-->
+		<Localisation ID="6754" StringID="24144"/>
+		<!--StringID: 'Totem receives shield, more spell power and a poisoned spear.'-->
+		<Localisation ID="6755" StringID="24145"/>
+		<!--StringID: 'Veteran receives a tunderstrike effect on his weapon that can cause additional damage to enemies.'-->
+		<Localisation ID="6756" StringID="24146"/>
+		<!--StringID: 'Smasher receives bigger clubs.'-->
+		<Localisation ID="6757" StringID="24147"/>
+		<!--StringID: 'Thrower bashes hot stone chippings that cause additional damage to enemies.'-->
+		<Localisation ID="6758" StringID="24148"/>
+		<!--StringID: 'Devastator receives a tunderstrike effect on his weapon that can cause additional damage to enemies.'-->
+		<Localisation ID="6759" StringID="24149"/>
+		<!--StringID: 'Champion receives weapon that can cause amok on enemy. Destroyer receives weapon that can take away enemies mana points.'-->
+		<Localisation ID="6760" StringID="24150"/>
+		<!--StringID: 'Bouncer receives ice club, Hurler throws ice boulders. Both have resistance against ice magic.'-->
+		<Localisation ID="6761" StringID="24151"/>
+		<!--StringID: 'Assassin receives ability of finishing blow. Before he dies, he’s killing all surrounding enemies that are already critically damaged and that have the same or a lower level.'-->
+		<Localisation ID="6762" StringID="24152"/>
+		<!--StringID: 'Battlemaster receives weapon that has a multitude of magical effects. It can inflict additional damage or take away health or mana points.'-->
+		<Localisation ID="6763" StringID="24153"/>
+		<!--StringID: 'Necromancer receives ability to return from death at midnight.'-->
+		<Localisation ID="6764" StringID="24154"/>
+		<!--StringID: 'Havoc and Deathknight have high resistance against black magic. Each unit, that inflicts damage to one of them during battle, will be affected with pestilence.'-->
+		<Localisation ID="6765" StringID="24155"/>
+		<!--StringID: 'Warlock will transform into a poison spider after his death.'-->
+		<Localisation ID="6766" StringID="24156"/>
+		<!--StringID: 'Human Titan'-->
+		<Localisation ID="6767" StringID="21398"/>
+		<!--StringID: 'Elf Titan'-->
+		<Localisation ID="6768" StringID="21406"/>
+		<!--StringID: 'Dwarf Titan'-->
+		<Localisation ID="6769" StringID="21413"/>
+		<!--StringID: 'Orc Titan'-->
+		<Localisation ID="6770" StringID="24157"/>
+		<!--StringID: 'Dark Elf Titan'-->
+		<Localisation ID="6771" StringID="21693"/>
+		<!--StringID: 'Troll Titan'-->
+		<Localisation ID="6772" StringID="21687"/>
+		<!--StringID: 'Upgrade already done'-->
+		<Localisation ID="6773" StringID="24189"/>
+		<!--StringID: 'Upgrade in progress (at another building)'-->
+		<Localisation ID="6774" StringID="24190"/>
+		<!--StringID: 'Upgrade in progress'-->
+		<Localisation ID="6775" StringID="24191"/>
+		<!--StringID: 'Internet game preparation'-->
+		<Localisation ID="6776" StringID="24739"/>
+		<!--StringID: 'no Avatar'-->
+		<Localisation ID="6777" StringID="20290"/>
+		<!--StringID: 'no Team'-->
+		<Localisation ID="6778" StringID="20291"/>
+		<!--StringID: 'no Startpoint'-->
+		<Localisation ID="6779" StringID="20292"/>
+		<!--StringID: 'Game'-->
+		<Localisation ID="6780" StringID="18306"/>
+		<!--StringID: 'Video'-->
+		<Localisation ID="6781" StringID="25420"/>
+		<!--StringID: 'Sound'-->
+		<Localisation ID="6782" StringID="25421"/>
+		<!--StringID: 'Controls'-->
+		<Localisation ID="6783" StringID="25422"/>
+		<!--StringID: 'Reset'-->
+		<Localisation ID="6784" StringID="4460"/>
+		<!--StringID: 'Expand'-->
+		<Localisation ID="6785" StringID="25423"/>
+		<!--StringID: 'Extended tips'-->
+		<Localisation ID="6786" StringID="25424"/>
+		<!--StringID: 'Off'-->
+		<Localisation ID="6787" StringID="4535"/>
+		<!--StringID: 'On'-->
+		<Localisation ID="6788" StringID="25425"/>
+		<!--StringID: 'Berserk'-->
+		<Localisation ID="6789" StringID="25507"/>
+		<!--StringID: 'Blessing'-->
+		<Localisation ID="6790" StringID="25508"/>
+		<!--StringID: 'Shelter'-->
+		<Localisation ID="6791" StringID="25509"/>
+		<!--StringID: 'Durability'-->
+		<Localisation ID="6792" StringID="25510"/>
+		<!--StringID: 'Warcry'-->
+		<Localisation ID="6793" StringID="25511"/>
+		<!--StringID: 'Benefactions'-->
+		<Localisation ID="6794" StringID="25512"/>
+		<!--StringID: 'Patronize'-->
+		<Localisation ID="6795" StringID="25513"/>
+		<!--StringID: 'Endurance'-->
+		<Localisation ID="6796" StringID="25514"/>
+		<!--StringID: 'Trueshot'-->
+		<Localisation ID="6797" StringID="25515"/>
+		<!--StringID: 'Steelskin'-->
+		<Localisation ID="6798" StringID="25516"/>
+		<!--StringID: 'Salvo'-->
+		<Localisation ID="6799" StringID="25517"/>
+		<!--StringID: 'Options'-->
+		<Localisation ID="6800" StringID="11945"/>
+		<!--StringID: 'Options'-->
+		<Localisation ID="6801" StringID="11945"/>
+		<!--StringID: 'Save Game'-->
+		<Localisation ID="6802" StringID="7138"/>
+		<!--StringID: 'Main Menu'-->
+		<Localisation ID="6803" StringID="26822"/>
+		<!--StringID: 'Leave Game'-->
+		<Localisation ID="6804" StringID="18293"/>
+		<!--StringID: 'Cancel'-->
+		<Localisation ID="6805" StringID="4337"/>
+		<!--StringID: 'Block'-->
+		<Localisation ID="6806" StringID="25520"/>
+		<!--StringID: 'Player'-->
+		<Localisation ID="6807" StringID="18308"/>
+		<!--StringID: 'Screen resolution'-->
+		<Localisation ID="6808" StringID="25995"/>
+		<!--StringID: '800x600x16'-->
+		<Localisation ID="6809" StringID="26008"/>
+		<!--StringID: '800x600x32'-->
+		<Localisation ID="6810" StringID="26009"/>
+		<!--StringID: '1024x768x16'-->
+		<Localisation ID="6811" StringID="26010"/>
+		<!--StringID: '1024x768x32'-->
+		<Localisation ID="6812" StringID="26011"/>
+		<!--StringID: '1152x864x16'-->
+		<Localisation ID="6813" StringID="26012"/>
+		<!--StringID: '1152x864x32'-->
+		<Localisation ID="6814" StringID="26013"/>
+		<!--StringID: '1280x1024x16'-->
+		<Localisation ID="6815" StringID="26014"/>
+		<!--StringID: '1280x1024x32'-->
+		<Localisation ID="6816" StringID="26015"/>
+		<!--StringID: '1600x1200x16'-->
+		<Localisation ID="6817" StringID="26016"/>
+		<!--StringID: '1600x1200x32'-->
+		<Localisation ID="6818" StringID="26017"/>
+		<!--StringID: 'Filter'-->
+		<Localisation ID="6819" StringID="26020"/>
+		<!--StringID: 'bilinear'-->
+		<Localisation ID="6820" StringID="26022"/>
+		<!--StringID: 'trilinear'-->
+		<Localisation ID="6821" StringID="26023"/>
+		<!--StringID: 'anisotrop 2x'-->
+		<Localisation ID="6822" StringID="26024"/>
+		<!--StringID: 'anisotrop 4x'-->
+		<Localisation ID="6823" StringID="26025"/>
+		<!--StringID: 'anisotrop 8x'-->
+		<Localisation ID="6824" StringID="26026"/>
+		<!--StringID: 'Shadowtype'-->
+		<Localisation ID="6825" StringID="26214"/>
+		<!--StringID: 'None'-->
+		<Localisation ID="6826" StringID="4491"/>
+		<!--StringID: 'Normal'-->
+		<Localisation ID="6827" StringID="26029"/>
+		<!--StringID: 'High'-->
+		<Localisation ID="6828" StringID="26030"/>
+		<!--StringID: 'Very high'-->
+		<Localisation ID="6829" StringID="26031"/>
+		<!--StringID: 'Third person perspective'-->
+		<Localisation ID="6830" StringID="26032"/>
+		<!--StringID: 'Texture quality'-->
+		<Localisation ID="6831" StringID="26036"/>
+		<!--StringID: 'Very low'-->
+		<Localisation ID="6832" StringID="26038"/>
+		<!--StringID: 'Low'-->
+		<Localisation ID="6833" StringID="26039"/>
+		<!--StringID: 'Middle'-->
+		<Localisation ID="6834" StringID="26040"/>
+		<!--StringID: 'Decorative objects'-->
+		<Localisation ID="6835" StringID="26041"/>
+		<!--StringID: 'Environment mapping'-->
+		<Localisation ID="6836" StringID="26045"/>
+		<!--StringID: 'Effect lightmap'-->
+		<Localisation ID="6837" StringID="26046"/>
+		<!--StringID: 'Flat shades'-->
+		<Localisation ID="6838" StringID="26049"/>
+		<!--StringID: 'Vsync'-->
+		<Localisation ID="6839" StringID="26051"/>
+		<!--StringID: 'Avoid input lag'-->
+		<Localisation ID="6840" StringID="26864"/>
+		<!--StringID: 'Easy game'-->
+		<Localisation ID="6841" StringID="26055"/>
+		<!--StringID: 'Hit information'-->
+		<Localisation ID="6842" StringID="26057"/>
+		<!--StringID: 'Music'-->
+		<Localisation ID="6843" StringID="26063"/>
+		<!--StringID: 'Music Volume'-->
+		<Localisation ID="6844" StringID="26062"/>
+		<!--StringID: 'Reduced'-->
+		<Localisation ID="6845" StringID="26065"/>
+		<!--StringID: 'SFX'-->
+		<Localisation ID="6846" StringID="26073"/>
+		<!--StringID: 'SFX Volume'-->
+		<Localisation ID="6847" StringID="26074"/>
+		<!--StringID: 'Speech'-->
+		<Localisation ID="6848" StringID="26075"/>
+		<!--StringID: 'Speech Volume'-->
+		<Localisation ID="6849" StringID="26076"/>
+		<!--StringID: '3D-Sound'-->
+		<Localisation ID="6850" StringID="26863"/>
+		<!--StringID: 'Software'-->
+		<Localisation ID="6851" StringID="26079"/>
+		<!--StringID: 'Hardware'-->
+		<Localisation ID="6852" StringID="26080"/>
+		<!--StringID: '3d Sound'-->
+		<Localisation ID="6853" StringID="26081"/>
+		<!--StringID: 'Channels'-->
+		<Localisation ID="6854" StringID="26084"/>
+		<!--StringID: 'Auto North'-->
+		<Localisation ID="6855" StringID="26087"/>
+		<!--StringID: 'RMB Scroll'-->
+		<Localisation ID="6856" StringID="26088"/>
+		<!--StringID: 'BorderScroll'-->
+		<Localisation ID="6857" StringID="26092"/>
+		<!--StringID: 'BorderScroll Speed'-->
+		<Localisation ID="6858" StringID="26093"/>
+		<!--StringID: 'Modem'-->
+		<Localisation ID="6859" StringID="26096"/>
+		<!--StringID: 'ISDN'-->
+		<Localisation ID="6860" StringID="26097"/>
+		<!--StringID: 'DSL'-->
+		<Localisation ID="6861" StringID="26098"/>
+		<!--StringID: 'LAN'-->
+		<Localisation ID="6862" StringID="18288"/>
+		<!--StringID: 'Behind Router'-->
+		<Localisation ID="6863" StringID="26101"/>
+		<!--StringID: 'Inverted Mouselook'-->
+		<Localisation ID="6864" StringID="26103"/>
+		<!--StringID: 'Net'-->
+		<Localisation ID="6865" StringID="26105"/>
+		<!--StringID: 'Menu'-->
+		<Localisation ID="6866" StringID="26106"/>
+		<!--StringID: 'Connection Speed'-->
+		<Localisation ID="6867" StringID="26523"/>
+		<Localisation ID="6868" StringID="20657"/>
+		<Localisation ID="6869" StringID="20659"/>
+		<Localisation ID="6870" StringID="20660"/>
+		<Localisation ID="6871" StringID="20661"/>
+		<Localisation ID="6872" StringID="20658"/>
+		<Localisation ID="6873" StringID="20662"/>
+		<!--StringID: 'Corspe of Cassius Demer'-->
+		<Localisation ID="6874" StringID="26536"/>
+		<!--StringID: 'Dunhan Glades - Dark elves'-->
+		<Localisation ID="6875" StringID="20666"/>
+		<!--StringID: 'Dunhan Glades - Humans'-->
+		<Localisation ID="6876" StringID="20664"/>
+		<!--StringID: 'Dunhan Glades - Dwarves'-->
+		<Localisation ID="6877" StringID="20663"/>
+		<!--StringID: 'Dunhan Glades - Orcs'-->
+		<Localisation ID="6878" StringID="20665"/>
+		<!--StringID: 'Automatic Defense'-->
+		<Localisation ID="6879" StringID="26645"/>
+		<!--StringID: 'Circle of Fate - Dark elves'-->
+		<Localisation ID="6880" StringID="20641"/>
+		<!--StringID: 'Circle of Fate - Elves'-->
+		<Localisation ID="6881" StringID="20636"/>
+		<!--StringID: 'Circle of Fate - Humans 1'-->
+		<Localisation ID="6882" StringID="20635"/>
+		<!--StringID: 'Circle of Fate - Orcs 1'-->
+		<Localisation ID="6883" StringID="20640"/>
+		<!--StringID: 'Circle of Fate - Orcs 2'-->
+		<Localisation ID="6884" StringID="20642"/>
+		<!--StringID: 'Circle of Fate - Trolls'-->
+		<Localisation ID="6885" StringID="20639"/>
+		<!--StringID: 'Circle of Fate - Dwarves'-->
+		<Localisation ID="6886" StringID="20638"/>
+		<!--StringID: 'Circle of Fate - Humans 2'-->
+		<Localisation ID="6887" StringID="20637"/>
+		<!--StringID: 'The Green Sea - Humans 1'-->
+		<Localisation ID="6888" StringID="20620"/>
+		<!--StringID: 'The Green Sea - Elves 1'-->
+		<Localisation ID="6889" StringID="20619"/>
+		<!--StringID: 'The Green Sea - Orcs 1'-->
+		<Localisation ID="6890" StringID="20621"/>
+		<!--StringID: 'The Green Sea - Dark elves 1'-->
+		<Localisation ID="6891" StringID="20622"/>
+		<!--StringID: 'The Green Sea - Elves 2'-->
+		<Localisation ID="6892" StringID="20623"/>
+		<!--StringID: 'The Green Sea - Orcs 2'-->
+		<Localisation ID="6893" StringID="20625"/>
+		<!--StringID: 'The Green Sea - Dark elves 2'-->
+		<Localisation ID="6894" StringID="20626"/>
+		<!--StringID: 'The Green Sea - Humans 2'-->
+		<Localisation ID="6895" StringID="20624"/>
+		<!--StringID: 'Winterlight Peak - Elves 1'-->
+		<Localisation ID="6896" StringID="20601"/>
+		<!--StringID: 'Winterlight Peak - Dwarves 1'-->
+		<Localisation ID="6897" StringID="20602"/>
+		<!--StringID: 'Winterlight Peak - Dark elves 1'-->
+		<Localisation ID="6898" StringID="20606"/>
+		<!--StringID: 'Winterlight Peak - Orcs 1'-->
+		<Localisation ID="6899" StringID="20605"/>
+		<!--StringID: 'Winterlight Peak - Orcs 2'-->
+		<Localisation ID="6900" StringID="20609"/>
+		<!--StringID: 'Winterlight Peak - Elves 2'-->
+		<Localisation ID="6901" StringID="20607"/>
+		<!--StringID: 'Winterlight Peak - Dwarves 2'-->
+		<Localisation ID="6902" StringID="20608"/>
+		<!--StringID: 'Winterlight Peak - Dark elves 2'-->
+		<Localisation ID="6903" StringID="20610"/>
+		<!--StringID: 'Twohanded Item in left hand not permitted'-->
+		<Localisation ID="6904" StringID="26653"/>
+		<!--StringID: 'Inverted rotation key'-->
+		<Localisation ID="6905" StringID="26707"/>
+		<!--StringID: 'Inverted zoom key'-->
+		<Localisation ID="6906" StringID="26708"/>
+		<!--StringID: 'You have obtained a new battle ability'-->
+		<Localisation ID="6907" StringID="26811"/>
+		<!--StringID: 'You do not have any free fields in your inventory.'-->
+		<Localisation ID="6908" StringID="26812"/>
+		<!--StringID: 'Gold'-->
+		<Localisation ID="6909" StringID="26813"/>
+		<!--StringID: 'Silver'-->
+		<Localisation ID="6910" StringID="26814"/>
+		<!--StringID: 'Copper'-->
+		<Localisation ID="6911" StringID="26815"/>
+		<!--StringID: 'Quest items and valuable items'-->
+		<Localisation ID="6912" StringID="26816"/>
+		<!--StringID: 'Runes'-->
+		<Localisation ID="6913" StringID="26817"/>
+		<!--StringID: 'Magic Spells'-->
+		<Localisation ID="6914" StringID="26818"/>
+		<!--StringID: 'Save current game'-->
+		<Localisation ID="6915" StringID="26823"/>
+		<!--StringID: 'Return to current game'-->
+		<Localisation ID="6916" StringID="26827"/>
+		<!--StringID: 'Adjust setting options for the game'-->
+		<Localisation ID="6917" StringID="26828"/>
+		<!--StringID: 'Exit the program'-->
+		<Localisation ID="6918" StringID="26829"/>
+		<!--StringID: 'To the Start-menu'-->
+		<Localisation ID="6919" StringID="26830"/>
+		<!--StringID: 'General game settings'-->
+		<Localisation ID="6920" StringID="26831"/>
+		<!--StringID: 'Settings for graphics'-->
+		<Localisation ID="6921" StringID="26832"/>
+		<!--StringID: 'Settings for music and soundeffects'-->
+		<Localisation ID="6922" StringID="26833"/>
+		<!--StringID: 'Reset to last saved values'-->
+		<Localisation ID="6923" StringID="26834"/>
+		<!--StringID: 'Settings for networking functions'-->
+		<Localisation ID="6924" StringID="26835"/>
+		<!--StringID: 'Default settings'-->
+		<Localisation ID="6925" StringID="26862"/>
+		<!--StringID: 'Multiplayer mode'-->
+		<Localisation ID="6926" StringID="26884"/>
+		<!--StringID: 'Name of player'-->
+		<Localisation ID="6927" StringID="26885"/>
+		<!--StringID: 'Refresh'-->
+		<Localisation ID="6928" StringID="26886"/>
+		<!--StringID: 'Refreshes the data in this list'-->
+		<Localisation ID="6929" StringID="26887"/>
+		<!--StringID: 'Internet client'-->
+		<Localisation ID="6930" StringID="26889"/>
+		<!--StringID: 'Connect directly with entered server address'-->
+		<Localisation ID="6931" StringID="26890"/>
+		<!--StringID: 'Connect with selected server'-->
+		<Localisation ID="6932" StringID="26898"/>
+		<!--StringID: 'Create a new game'-->
+		<Localisation ID="6933" StringID="12541"/>
+		<!--StringID: 'Server address'-->
+		<Localisation ID="6934" StringID="26901"/>
+		<!--StringID: 'Are you sure you want to quit the game?'-->
+		<Localisation ID="6935" StringID="26904"/>
+		<!--StringID: 'Upgrade is currently in process at another building'-->
+		<Localisation ID="6936" StringID="26906"/>
+		<!--StringID: 'Upgrade already completed'-->
+		<Localisation ID="6937" StringID="26907"/>
+		<!--StringID: 'Upgrade in process'-->
+		<Localisation ID="6938" StringID="26908"/>
+		<!--StringID: 'Initializing network'-->
+		<Localisation ID="6939" StringID="26913"/>
+		<!--StringID: 'Searching for games'-->
+		<Localisation ID="6940" StringID="26914"/>
+		<!--StringID: 'Connecting'-->
+		<Localisation ID="6941" StringID="26915"/>
+		<!--StringID: 'Please wait'-->
+		<Localisation ID="6942" StringID="26916"/>
+		<!--StringID: 'Exiting game'-->
+		<Localisation ID="6943" StringID="26917"/>
+		<!--StringID: 'Level of difficulty'-->
+		<Localisation ID="6944" StringID="26955"/>
+		<!--StringID: 'The host has ended the connection'-->
+		<Localisation ID="6945" StringID="26956"/>
+		<!--StringID: 'Connection end'-->
+		<Localisation ID="6946" StringID="26957"/>
+		<!--StringID: 'Connection interrupted'-->
+		<Localisation ID="6947" StringID="26958"/>
+		<!--StringID: 'None'-->
+		<Localisation ID="6948" StringID="4491"/>
+		<!--StringID: 'Avatar'-->
+		<Localisation ID="6949" StringID="26965"/>
+		<!--StringID: 'Avatar and heroes'-->
+		<Localisation ID="6950" StringID="26966"/>
+		<!--StringID: 'All'-->
+		<Localisation ID="6951" StringID="26967"/>
+		<!--StringID: 'You have gained one level'-->
+		<Localisation ID="6952" StringID="26968"/>
+		<!--StringID: 'You have received money'-->
+		<Localisation ID="6953" StringID="26969"/>
+		<!--StringID: 'You have received an item'-->
+		<Localisation ID="6954" StringID="26970"/>
+		<!--StringID: 'You have received experience points'-->
+		<Localisation ID="6955" StringID="26971"/>
+		<!--StringID: 'Your questbook has been updated'-->
+		<Localisation ID="6956" StringID="26972"/>
+		<!--StringID: 'Connection to Gamespy not possible'-->
+		<Localisation ID="6957" StringID="26973"/>
+		<!--StringID: 'Connection could not be established'-->
+		<Localisation ID="6958" StringID="26974"/>
+		<!--StringID: 'Wrong Password'-->
+		<Localisation ID="6959" StringID="26975"/>
+		<!--StringID: 'Are you sure you want to delete this avatar?'-->
+		<Localisation ID="6960" StringID="27002"/>
+		<!--StringID: 'Valid savegame could not be found'-->
+		<Localisation ID="6961" StringID="27003"/>
+		<!--StringID: 'Network error'-->
+		<Localisation ID="6962" StringID="27005"/>
+		<!--StringID: 'Map'-->
+		<Localisation ID="6963" StringID="18307"/>
+		<!--StringID: 'Creatures'-->
+		<Localisation ID="6964" StringID="27111"/>
+		<!--StringID: 'Activates enemy creatures on the map'-->
+		<Localisation ID="6965" StringID="27112"/>
+		<!--StringID: 'Glitter Pass - Starting point 1 -'-->
+		<Localisation ID="6966" StringID="20627"/>
+		<!--StringID: 'Glitter Pass - Starting point 2 -'-->
+		<Localisation ID="6967" StringID="20628"/>
+		<!--StringID: 'Glitter Pass - Starting point 4 -'-->
+		<Localisation ID="6968" StringID="20630"/>
+		<!--StringID: 'Glitter Pass - Starting point 3 -'-->
+		<Localisation ID="6969" StringID="20629"/>
+		<!--StringID: 'You have been banned from this game'-->
+		<Localisation ID="6971" StringID="27195"/>
+		<!--StringID: 'Greydusk Vale - Fortress'-->
+		<Localisation ID="6972" StringID="27202"/>
+		<!--StringID: 'Greyfell - Shadowpass'-->
+		<Localisation ID="6973" StringID="27237"/>
+		<!--StringID: 'Greyfell - Order of Dawn'-->
+		<Localisation ID="6974" StringID="27238"/>
+		<!--StringID: 'Liannon - Hero monument'-->
+		<Localisation ID="6975" StringID="27239"/>
+		<!--StringID: 'Eloni - South-east'-->
+		<Localisation ID="6976" StringID="27240"/>
+		<!--StringID: 'Eloni - Elf settlement'-->
+		<Localisation ID="6977" StringID="27241"/>
+		<!--StringID: 'Leafshade - Uthran camp'-->
+		<Localisation ID="6978" StringID="27242"/>
+		<!--StringID: 'Leafshade - North'-->
+		<Localisation ID="6979" StringID="27243"/>
+		<!--StringID: 'The Shiel - Refugee camp'-->
+		<Localisation ID="6980" StringID="27244"/>
+		<!--StringID: 'The Shiel - Fortress of Utran'-->
+		<Localisation ID="6981" StringID="27245"/>
+		<!--StringID: 'Wildland Pass - Village of Skye'-->
+		<Localisation ID="6982" StringID="27246"/>
+		<!--StringID: 'Nor. Windwall Mountains-Stonewell'-->
+		<Localisation ID="6983" StringID="27247"/>
+		<!--StringID: 'Nor. Windwall Mountains-Mountain region'-->
+		<Localisation ID="6984" StringID="27248"/>
+		<!--StringID: 'Sou. Windwall Mountains-Northern Portal'-->
+		<Localisation ID="6985" StringID="27249"/>
+		<!--StringID: 'Sou. Windwall Mountains-Coldmark'-->
+		<Localisation ID="6986" StringID="27250"/>
+		<!--StringID: 'Stoneblade Mountain - Gorins camp'-->
+		<Localisation ID="6987" StringID="27251"/>
+		<!--StringID: 'Greydusk Vale - West'-->
+		<Localisation ID="6989" StringID="27253"/>
+		<!--StringID: 'Howling Mounds - South'-->
+		<Localisation ID="6990" StringID="27254"/>
+		<!--StringID: 'Howling Mounds - Inside Fortress'-->
+		<Localisation ID="6991" StringID="27255"/>
+		<!--StringID: 'Whisper - Oasis'-->
+		<Localisation ID="6992" StringID="27256"/>
+		<!--StringID: 'Godwall - Portal Keep'-->
+		<Localisation ID="6993" StringID="27257"/>
+		<!--StringID: '<No String-Id>'-->
+		<Localisation ID="6994" StringID="27176"/>
+		<!--StringID: 'Godwall - Old dwarf town'-->
+		<Localisation ID="6995" StringID="27258"/>
+		<!--StringID: 'Mulandir - South portal'-->
+		<Localisation ID="6996" StringID="27259"/>
+		<!--StringID: 'Mulandir - Palace Area'-->
+		<Localisation ID="6997" StringID="27260"/>
+		<!--StringID: 'Farlorn's Hope - Trade post'-->
+		<Localisation ID="6998" StringID="27261"/>
+		<!--StringID: 'The Rift -West'-->
+		<Localisation ID="6999" StringID="27262"/>
+		<!--StringID: 'The Rift -Ulathers chamber'-->
+		<Localisation ID="7000" StringID="27263"/>
+		<!--StringID: 'Frost Marshes - Rohens end'-->
+		<Localisation ID="7001" StringID="27264"/>
+		<!--StringID: 'Frost Marshes - Ice gate'-->
+		<Localisation ID="7002" StringID="27265"/>
+		<!--StringID: 'Sou. Godmark - Grassland'-->
+		<Localisation ID="7003" StringID="27266"/>
+		<!--StringID: 'Sou. Godmark - empty dwarf village'-->
+		<Localisation ID="7004" StringID="27267"/>
+		<!--StringID: 'Sou. Godmark - dwarf village'-->
+		<Localisation ID="7005" StringID="27268"/>
+		<!--StringID: 'Nightwhisper Dale - path crossing'-->
+		<Localisation ID="7006" StringID="27269"/>
+		<!--StringID: 'The Breathing Forest - East portal'-->
+		<Localisation ID="7007" StringID="27270"/>
+		<!--StringID: 'Sharrow - Swamps'-->
+		<Localisation ID="7008" StringID="27271"/>
+		<!--StringID: 'Sharrow - Plateau'-->
+		<Localisation ID="7009" StringID="27272"/>
+		<!--StringID: 'Sharrow - Obsidian Mountain'-->
+		<Localisation ID="7010" StringID="27273"/>
+		<!--StringID: 'Prolog - Tahiras House'-->
+		<Localisation ID="7011" StringID="27274"/>
+		<!--StringID: 'Prolog - Northern Peak'-->
+		<Localisation ID="7012" StringID="27275"/>
+		<!--StringID: 'Prolog - Hero monument'-->
+		<Localisation ID="7013" StringID="27276"/>
+		<!--StringID: 'Prolog - Human monument'-->
+		<Localisation ID="7014" StringID="27277"/>
+		<!--StringID: 'Trolls/Humans'-->
+		<Localisation ID="7015" StringID="27279"/>
+		<!--StringID: 'Darkelves/Dwarves'-->
+		<Localisation ID="7016" StringID="27280"/>
+		<!--StringID: 'Orcs/Elves'-->
+		<Localisation ID="7017" StringID="27281"/>
+		<!--StringID: 'Elves/Orcs'-->
+		<Localisation ID="7018" StringID="27282"/>
+		<!--StringID: 'Humans/Trolls'-->
+		<Localisation ID="7019" StringID="27283"/>
+		<!--StringID: 'Dwarves/Darkelves'-->
+		<Localisation ID="7020" StringID="27284"/>
+		<!--StringID: 'Prolog - Aufbaumonument'-->
+		<Localisation ID="7021" StringID="27301"/>
+		<!--StringID: 'Credits'-->
+		<Localisation ID="7022" StringID="27302"/>
+		<!--StringID: 'Homepage'-->
+		<Localisation ID="7023" StringID="27303"/>
+		<!--StringID: 'Homepage'-->
+		<Localisation ID="7024" StringID="27304"/>
+		<!--StringID: 'Dunham Glades - Dunkelelfen'-->
+		<Localisation ID="7025" StringID="27305"/>
+		<!--StringID: 'Orks 2'-->
+		<Localisation ID="7026" StringID="20688"/>
+		<!--StringID: 'The Host declined the connection.'-->
+		<Localisation ID="7027" StringID="27330"/>
+		<!--StringID: 'The Host declined the connection because max. number of players has been reached.'-->
+		<Localisation ID="7028" StringID="27331"/>
+		<!--StringID: 'Not permitted'-->
+		<Localisation ID="7029" StringID="27332"/>
+		<!--StringID: 'Not permitted'-->
+		<Localisation ID="7030" StringID="27333"/>
+		<!--StringID: 'Cancel'-->
+		<Localisation ID="7031" StringID="4337"/>
+		<!--StringID: 'A game with this name already exists'-->
+		<Localisation ID="7032" StringID="27334"/>
+		<!--StringID: 'A player with this name already exists'-->
+		<Localisation ID="7033" StringID="27335"/>
+		<!--StringID: 'Incorrect card version'-->
+		<Localisation ID="7034" StringID="27336"/>
+		<!--StringID: 'Incorrect checksum of card'-->
+		<Localisation ID="7035" StringID="27337"/>
+		<!--StringID: 'Not all players are ready yet.'-->
+		<Localisation ID="7036" StringID="27338"/>
+		<!--StringID: 'Nickname not permitted.'-->
+		<Localisation ID="7037" StringID="27339"/>
+		<!--StringID: 'Games may not be listed.'-->
+		<Localisation ID="7038" StringID="27340"/>
+		<!--StringID: 'Server not found.'-->
+		<Localisation ID="7039" StringID="27341"/>
+		<!--StringID: 'Players may not be listed.'-->
+		<Localisation ID="7040" StringID="27342"/>
+		<!--StringID: 'The room is full.'-->
+		<Localisation ID="7041" StringID="27343"/>
+		<!--StringID: 'You may only enter this room with an invitation.'-->
+		<Localisation ID="7042" StringID="27344"/>
+		<!--StringID: 'Fire Warrior'-->
+		<Localisation ID="7043" StringID="27358"/>
+		<!--StringID: 'Ranger'-->
+		<Localisation ID="7044" StringID="27359"/>
+		<!--StringID: 'Shadow Mage'-->
+		<Localisation ID="7045" StringID="27360"/>
+		<!--StringID: 'Player exit: Normal'-->
+		<Localisation ID="7049" StringID="27364"/>
+		<!--StringID: 'Player exit: Connection lost'-->
+		<Localisation ID="7050" StringID="27365"/>
+		<!--StringID: 'Player exit: Session ended'-->
+		<Localisation ID="7051" StringID="27366"/>
+		<!--StringID: 'Player exit: Host removed player'-->
+		<Localisation ID="7052" StringID="27367"/>
+		<!--StringID: 'Verbindung nicht mцglich: Host hat andere Synchronisationseinstellungen'-->
+		<Localisation ID="7053" StringID="27371"/>
+		<!--StringID: 'This plan is already scribed'-->
+		<Localisation ID="7054" StringID="27378"/>
+		<!--StringID: 'The game is no longer synchronized among the participants!'-->
+		<Localisation ID="7055" StringID="27388"/>
+		<!--StringID: 'Player has left the game'-->
+		<Localisation ID="7056" StringID="27389"/>
+		<!--StringID: 'Connection lost'-->
+		<Localisation ID="7057" StringID="27390"/>
+		<!--StringID: 'You have been defeated'-->
+		<Localisation ID="7058" StringID="27391"/>
+		<!--StringID: 'A player has been defeated'-->
+		<Localisation ID="7059" StringID="27392"/>
+		<!--StringID: 'You have won'-->
+		<Localisation ID="7060" StringID="27393"/>
+		<!--StringID: 'Your team has been defeated'-->
+		<Localisation ID="7061" StringID="27394"/>
+		<!--StringID: 'A team has been defeated'-->
+		<Localisation ID="7062" StringID="27395"/>
+		<!--StringID: 'Your team has won'-->
+		<Localisation ID="7063" StringID="27396"/>
+		<!--StringID: 'Nightwhisper Dale - Peninsula'-->
+		<Localisation ID="7064" StringID="27479"/>
+		<!--StringID: 'Easy'-->
+		<Localisation ID="7065" StringID="27480"/>
+		<!--StringID: 'Hard'-->
+		<Localisation ID="7067" StringID="27481"/>
+		<!--StringID: 'This rune can't be removed, as long as a Monument of this race is occupied'-->
+		<Localisation ID="7068" StringID="27482"/>
+		<!--StringID: 'This item is not for sale.'-->
+		<Localisation ID="7069" StringID="27484"/>
+		<!--StringID: 'Multiplayer Host'-->
+		<Localisation ID="7070" StringID="27490"/>
+		<!--StringID: 'Another member of your team has already occupied a monument from this race.'-->
+		<Localisation ID="7071" StringID="27503"/>
+		<!--StringID: 'Northern Light Side'-->
+		<Localisation ID="7072" StringID="27516"/>
+		<!--StringID: 'Northern Dark Side'-->
+		<Localisation ID="7073" StringID="27517"/>
+		<!--StringID: 'Southern Dark Side'-->
+		<Localisation ID="7074" StringID="27518"/>
+		<!--StringID: 'Southern Light Side'-->
+		<Localisation ID="7075" StringID="27519"/>
+		<!--StringID: 'Invalid serial number'-->
+		<Localisation ID="7076" StringID="27579"/>
+		<!--StringID: 'Please enter the serial number'-->
+		<Localisation ID="7077" StringID="27580"/>
+		<!--StringID: '<No String-Id>'-->
+		<Localisation ID="7078" StringID="27585"/>
+		<!--StringID: 'Fallen Hero'-->
+		<Localisation ID="7079" StringID="27596"/>
+		<!--StringID: 'The Host is running a different version of the game'-->
+		<Localisation ID="7080" StringID="27604"/>
+		<!--StringID: 'Sou. Windwalls - Eastern Peak'-->
+		<Localisation ID="7081" StringID="27611"/>
+		<!--StringID: 'This hero is still alive'-->
+		<Localisation ID="7082" StringID="27616"/>
+		<!--StringID: 'This serial key has already been assigned'-->
+		<Localisation ID="7083" StringID="27622"/>
+		<!--StringID: 'Dwarves/Trolls'-->
+		<Localisation ID="7084" StringID="27712"/>
+		<!--StringID: 'Enemies are somewhere close.'-->
+		<Localisation ID="7085" StringID="27761"/>
+		<!--StringID: 'Test1'-->
+		<Localisation ID="7086" StringID="27763"/>
+		<!--StringID: 'Three curious magicians are imprisoned by the Kithars in the Stormcleaver Rocks. All three seem to have something in common - most of all their mutual hostility towards one other.'-->
+		<Localisation ID="7087" StringID="27764"/>
+		<!--StringID: 'WIP'-->
+		<Localisation ID="7088" StringID="27765"/>
+		<!--StringID: 'Tutorial'-->
+		<Localisation ID="7089" StringID="27766"/>
+		<!--StringID: 'Host Exe has an abnormal checksum'-->
+		<Localisation ID="7090" StringID="27772"/>
+		<!--StringID: 'Host Gamedata has an abnormal checksum'-->
+		<Localisation ID="7091" StringID="27773"/>
+		<!--StringID: 'Host jobdata has differing checksum'-->
+		<Localisation ID="7092" StringID="27774"/>
+		<!--StringID: 'Host is running abnormal game version or is not reporting correctly'-->
+		<Localisation ID="7093" StringID="27775"/>
+		<!--StringID: 'Column - East'-->
+		<Localisation ID="7094" StringID="27842"/>
+		<!--StringID: 'Map could not be found on local computer'-->
+		<Localisation ID="7095" StringID="28043"/>
+		<!--StringID: 'Load game?'-->
+		<Localisation ID="7096" StringID="28093"/>
+		<!--StringID: 'Collect 900 more food units for the refugees'-->
+		<Localisation ID="7098" StringID="28205"/>
+		<!--StringID: 'Collect 800 more food units for the refugees'-->
+		<Localisation ID="7099" StringID="28206"/>
+		<!--StringID: 'Level of difficulty'-->
+		<Localisation ID="7102" StringID="26955"/>
+		<!--StringID: 'Aryn Campaign'-->
+		<Localisation ID="7103" StringID="28330"/>
+		<!--StringID: 'Free game mode'-->
+		<Localisation ID="7104" StringID="28331"/>
+		<!--StringID: 'Load selected character'-->
+		<Localisation ID="7105" StringID="28356"/>
+		<!--StringID: 'Load character'-->
+		<Localisation ID="7106" StringID="28344"/>
+		<!--StringID: 'Free game mode - Client'-->
+		<Localisation ID="7107" StringID="28532"/>
+		<!--StringID: 'Free game mode - Host'-->
+		<Localisation ID="7108" StringID="28534"/>
+		<!--StringID: 'Level of difficulty'-->
+		<Localisation ID="7109" StringID="26955"/>
+		<!--StringID: 'Enemies - less'-->
+		<Localisation ID="7110" StringID="28535"/>
+		<!--StringID: 'Enemies - normal'-->
+		<Localisation ID="7111" StringID="28536"/>
+		<!--StringID: 'Enemies - more'-->
+		<Localisation ID="7112" StringID="28538"/>
+		<!--StringID: 'Level of difficulty for this game'-->
+		<Localisation ID="7113" StringID="36815"/>
+		<!--StringID: 'Singleplayer'-->
+		<Localisation ID="7114" StringID="28560"/>
+		<!--StringID: 'Play the free game mode by yourself'-->
+		<Localisation ID="7115" StringID="36814"/>
+		<!--StringID: 'Max. number of starting points'-->
+		<Localisation ID="7116" StringID="28601"/>
+		<!--StringID: 'Greyfell - Monument'-->
+		<Localisation ID="7117" StringID="28639"/>
+		<!--StringID: 'Eloni - Dryad Lake'-->
+		<Localisation ID="7118" StringID="28640"/>
+		<!--StringID: 'Eloni - Northern Cape'-->
+		<Localisation ID="7119" StringID="28641"/>
+		<!--StringID: 'Leafshade - Stone Circle'-->
+		<Localisation ID="7120" StringID="28642"/>
+		<!--StringID: 'Shiel - Dryad Cove'-->
+		<Localisation ID="7121" StringID="28643"/>
+		<!--StringID: 'Wildland Pass - Forest Valley'-->
+		<Localisation ID="7122" StringID="28644"/>
+		<!--StringID: 'Wildland Pass - Ledge'-->
+		<Localisation ID="7123" StringID="28645"/>
+		<!--StringID: 'Frost Marshes - Troll Monument'-->
+		<Localisation ID="7124" StringID="28646"/>
+		<!--StringID: 'Frost Marshes - Road to Tirganach'-->
+		<Localisation ID="7125" StringID="28648"/>
+		<!--StringID: 'Nor. Windwall Mountains - Pass'-->
+		<Localisation ID="7126" StringID="28650"/>
+		<!--StringID: 'Sou. Windwall Mountains - Windholme'-->
+		<Localisation ID="7127" StringID="28651"/>
+		<!--StringID: 'Sou. Windwall Mountains - Gate to Stoneblade'-->
+		<Localisation ID="7128" StringID="28653"/>
+		<!--StringID: 'Sou. Windwall Mountains - Ruins'-->
+		<Localisation ID="7129" StringID="28654"/>
+		<!--StringID: 'Sou. Windwall Mountains - Eastern Portal'-->
+		<Localisation ID="7130" StringID="28655"/>
+		<!--StringID: 'Stoneblade Mountain - Chasm'-->
+		<Localisation ID="7131" StringID="28656"/>
+		<!--StringID: 'Stoneblade Mountain - North'-->
+		<Localisation ID="7132" StringID="28657"/>
+		<!--StringID: 'Greydusk Vale - Snake Pass'-->
+		<Localisation ID="7133" StringID="28658"/>
+		<!--StringID: 'Howling Mounds - Fortress'-->
+		<Localisation ID="7134" StringID="28659"/>
+		<!--StringID: 'Howling Mounds - Fortress'-->
+		<Localisation ID="7135" StringID="28660"/>
+		<!--StringID: 'Whisper - Hokanґs Grave'-->
+		<Localisation ID="7136" StringID="28661"/>
+		<!--StringID: 'Godwall - Tamiraґs Land'-->
+		<Localisation ID="7137" StringID="28662"/>
+		<!--StringID: 'Godwall - Peak'-->
+		<Localisation ID="7138" StringID="28663"/>
+		<!--StringID: 'Godwall - On the Wall'-->
+		<Localisation ID="7139" StringID="28664"/>
+		<!--StringID: 'Mulandir - Portal to the Rift'-->
+		<Localisation ID="7140" StringID="28666"/>
+		<!--StringID: 'Mulandir - Old University'-->
+		<Localisation ID="7141" StringID="28668"/>
+		<!--StringID: 'Mulandir - Palace of the Circle'-->
+		<Localisation ID="7142" StringID="28670"/>
+		<!--StringID: 'Farlornґs Hope - Red Legion Camp'-->
+		<Localisation ID="7143" StringID="28671"/>
+		<!--StringID: 'Farlornґs Hope - Briar Wolves Camp'-->
+		<Localisation ID="7144" StringID="28673"/>
+		<!--StringID: 'Farlornґs Hope - Southern Fort'-->
+		<Localisation ID="7145" StringID="28674"/>
+		<!--StringID: 'Sou. Godmark - Orc Monument'-->
+		<Localisation ID="7146" StringID="28675"/>
+		<!--StringID: 'Sou. Godmark - Glacier'-->
+		<Localisation ID="7147" StringID="28676"/>
+		<!--StringID: 'Nightwhisper Dale - Shal'-->
+		<Localisation ID="7148" StringID="28677"/>
+		<!--StringID: 'Nightwhisper Dale - Troll Monument'-->
+		<Localisation ID="7149" StringID="28678"/>
+		<!--StringID: 'Breathing Forest - Monument'-->
+		<Localisation ID="7150" StringID="28679"/>
+		<!--StringID: 'Sharrow - Blade Fortress'-->
+		<Localisation ID="7151" StringID="28680"/>
+		<!--StringID: 'Free game mode - game preps'-->
+		<Localisation ID="7152" StringID="28767"/>
+		<!--StringID: 'Sort'-->
+		<Localisation ID="7153" StringID="28856"/>
+		<!--StringID: '<No String-Id>'-->
+		<Localisation ID="7154" StringID="28906"/>
+		<!--StringID: 'Speakers'-->
+		<Localisation ID="7155" StringID="28944"/>
+		<!--StringID: '2 speakers'-->
+		<Localisation ID="7157" StringID="28954"/>
+		<!--StringID: 'Headphones'-->
+		<Localisation ID="7158" StringID="28955"/>
+		<!--StringID: 'Surround'-->
+		<Localisation ID="7159" StringID="28956"/>
+		<!--StringID: '4 speakers'-->
+		<Localisation ID="7160" StringID="28957"/>
+		<!--StringID: '5.1 Speaker system'-->
+		<Localisation ID="7161" StringID="28962"/>
+		<!--StringID: '7.1 Speaker system'-->
+		<Localisation ID="7162" StringID="28963"/>
+		<!--StringID: 'Race, level area'-->
+		<Localisation ID="7163" StringID="29207"/>
+		<!--StringID: 'Player data is invalid'-->
+		<Localisation ID="7164" StringID="30727"/>
+		<!--StringID: 'and'-->
+		<Localisation ID="7165" StringID="4482"/>
+		<!--StringID: 'Error loading'-->
+		<Localisation ID="7167" StringID="31437"/>
+		<!--StringID: 'Code'-->
+		<Localisation ID="7168" StringID="31438"/>
+		<!--StringID: 'Error reading'-->
+		<Localisation ID="7169" StringID="31439"/>
+		<!--StringID: 'Savegame date is newer than game date'-->
+		<Localisation ID="7170" StringID="31440"/>
+		<!--StringID: 'Error'-->
+		<Localisation ID="7171" StringID="31441"/>
+		<!--StringID: '<No String-Id>'-->
+		<Localisation ID="7172" StringID="31739"/>
+		<!--StringID: 'Booties for you'-->
+		<Localisation ID="7173" StringID="31740"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7174" StringID="0"/>
+		<!--StringID: 'Portal to Stormcleaver'-->
+		<Localisation ID="7175" StringID="31823"/>
+		<!--StringID: 'Refugee camp'-->
+		<Localisation ID="7176" StringID="31824"/>
+		<!--StringID: 'Portal to the Echo Swamps'-->
+		<Localisation ID="7177" StringID="31825"/>
+		<!--StringID: 'Western camp'-->
+		<Localisation ID="7178" StringID="31826"/>
+		<!--StringID: 'Troll headquarters'-->
+		<Localisation ID="7179" StringID="31827"/>
+		<!--StringID: 'Starting monument'-->
+		<Localisation ID="7180" StringID="31828"/>
+		<!--StringID: 'Battlefield'-->
+		<Localisation ID="7181" StringID="31829"/>
+		<!--StringID: 'Setrius village'-->
+		<Localisation ID="7182" StringID="31830"/>
+		<!--StringID: 'Swamp Well'-->
+		<Localisation ID="7183" StringID="31831"/>
+		<!--StringID: 'Skerg village'-->
+		<Localisation ID="7184" StringID="31832"/>
+		<!--StringID: 'Portal to Mirraw Thur'-->
+		<Localisation ID="7185" StringID="29179"/>
+		<!--StringID: 'Stronghold of the elves'-->
+		<Localisation ID="7186" StringID="31833"/>
+		<!--StringID: 'Frostfall Treewraith county'-->
+		<Localisation ID="7187" StringID="31834"/>
+		<!--StringID: 'Frostfall Stronghold of the elves'-->
+		<Localisation ID="7188" StringID="31835"/>
+		<!--StringID: 'Frostfall Portal to the Echo Swamps'-->
+		<Localisation ID="7189" StringID="31836"/>
+		<!--StringID: 'Frostfall The last bastion'-->
+		<Localisation ID="7190" StringID="31837"/>
+		<!--StringID: 'Tirganach: Portal nach Nevershade'-->
+		<Localisation ID="7191" StringID="31838"/>
+		<!--StringID: 'Tirganach: Portal nach Frostfall'-->
+		<Localisation ID="7192" StringID="31839"/>
+		<!--StringID: 'Tirganach: Portal nach Winterdeep'-->
+		<Localisation ID="7193" StringID="31840"/>
+		<!--StringID: 'Winterdeep: Gruft'-->
+		<Localisation ID="7194" StringID="31841"/>
+		<!--StringID: 'Winterdeep: Zwergen Aufbau'-->
+		<Localisation ID="7195" StringID="31842"/>
+		<!--StringID: 'Winterdeep: Portal nach Tirganach'-->
+		<Localisation ID="7196" StringID="31843"/>
+		<!--StringID: 'Shal'Dun - The burning rock'-->
+		<Localisation ID="7197" StringID="36776"/>
+		<!--StringID: 'Shal'Dun - Troll Monument'-->
+		<Localisation ID="7198" StringID="36777"/>
+		<!--StringID: 'Shal'Dun - Orc Monument'-->
+		<Localisation ID="7199" StringID="36780"/>
+		<!--StringID: 'Shaldun: Portal nach Fastholme'-->
+		<Localisation ID="7200" StringID="31847"/>
+		<!--StringID: 'Shal'Dun - Portal to the Nevershade Frontier'-->
+		<Localisation ID="7201" StringID="36779"/>
+		<!--StringID: 'Shal'Dun - The burning rock'-->
+		<Localisation ID="7202" StringID="36776"/>
+		<!--StringID: 'Abyyss: Portal nach Shaldun'-->
+		<Localisation ID="7203" StringID="31850"/>
+		<!--StringID: 'Abyss: Elfenaufbau'-->
+		<Localisation ID="7204" StringID="31851"/>
+		<!--StringID: 'Abyss'-->
+		<Localisation ID="7205" StringID="31852"/>
+		<!--StringID: 'Abyss: Orkaufbau'-->
+		<Localisation ID="7206" StringID="31853"/>
+		<!--StringID: 'Frostweaver Rift: Zwergenaufbau'-->
+		<Localisation ID="7207" StringID="31854"/>
+		<!--StringID: 'Frostweaver Rift: Portal nach Tirganach'-->
+		<Localisation ID="7208" StringID="31855"/>
+		<!--StringID: 'This item has already been sold'-->
+		<Localisation ID="7209" StringID="31859"/>
+		<!--StringID: 'Are you sure you want to quit the current game?'-->
+		<Localisation ID="7210" StringID="31860"/>
+		<!--StringID: 'Do you want to quit the game?'-->
+		<Localisation ID="7211" StringID="31861"/>
+		<!--StringID: 'This option is only available in the AddOn'-->
+		<Localisation ID="7212" StringID="36027"/>
+		<!--StringID: 'A character with this name already exists'-->
+		<Localisation ID="7213" StringID="36170"/>
+		<!--StringID: '<No String>'-->
+		<Localisation ID="7214" StringID="36500"/>
+		<!--StringID: 'Frostfall: In the Orc camp'-->
+		<Localisation ID="7215" StringID="36501"/>
+		<!--StringID: 'Player'-->
+		<Localisation ID="7216" StringID="18308"/>
+		<!--StringID: 'Status'-->
+		<Localisation ID="7217" StringID="18312"/>
+		<!--StringID: 'Version'-->
+		<Localisation ID="7218" StringID="36549"/>
+		<!--StringID: 'Shadowborder Elf monument'-->
+		<Localisation ID="7219" StringID="36552"/>
+		<!--StringID: 'Are you sure you want to delete this Avatar's previously saved games?'-->
+		<Localisation ID="7220" StringID="36578"/>
+		<!--StringID: '<No String>'-->
+		<Localisation ID="7221" StringID="36703"/>
+		<!--StringID: 'Mirraw Thur - Ancient hero monument'-->
+		<Localisation ID="7222" StringID="36744"/>
+		<!--StringID: 'Mirraw Thur - Western refugee camp'-->
+		<Localisation ID="7223" StringID="36745"/>
+		<!--StringID: 'Mirraw Thur - Portal to Stormcleaver Rocks'-->
+		<Localisation ID="7224" StringID="36746"/>
+		<!--StringID: 'Mirraw Thur - Portal to Frostfall'-->
+		<Localisation ID="7225" StringID="36747"/>
+		<!--StringID: 'Mirraw Thur - Prison'-->
+		<Localisation ID="7226" StringID="36748"/>
+		<!--StringID: 'Mirraw Thur - Orc camp'-->
+		<Localisation ID="7227" StringID="36749"/>
+		<!--StringID: 'Mirraw Thur - Portal to the Echo Swamps'-->
+		<Localisation ID="7228" StringID="36750"/>
+		<!--StringID: 'Stormcleaver Rocks - Portal to Mirraw Thur'-->
+		<Localisation ID="7229" StringID="36751"/>
+		<!--StringID: 'Stormcleaver Rocks - Battlefield'-->
+		<Localisation ID="7230" StringID="36752"/>
+		<!--StringID: 'Stormcleaver Rocks - Skerg village'-->
+		<Localisation ID="7231" StringID="36753"/>
+		<!--StringID: 'Stormcleaver Rocks - Setrius camp'-->
+		<Localisation ID="7232" StringID="36754"/>
+		<!--StringID: 'Stormcleaver Rocks - Gate of the Kithar'-->
+		<Localisation ID="7233" StringID="36755"/>
+		<!--StringID: 'Echo Swamps - The gate to River valley'-->
+		<Localisation ID="7234" StringID="36756"/>
+		<!--StringID: 'Echo Swamps - Portal to Mirraw Thur'-->
+		<Localisation ID="7235" StringID="36757"/>
+		<!--StringID: 'Echo Swamps - Whorims camp'-->
+		<Localisation ID="7236" StringID="36758"/>
+		<!--StringID: 'Frostfall - Treewraith county'-->
+		<Localisation ID="7237" StringID="36759"/>
+		<!--StringID: 'Frostfall - Portal to Mirraw Thur'-->
+		<Localisation ID="7238" StringID="36760"/>
+		<!--StringID: 'Frostfall - The last bastion'-->
+		<Localisation ID="7239" StringID="36761"/>
+		<!--StringID: 'Frostfall - Border stronghold Winterkeep'-->
+		<Localisation ID="7240" StringID="36762"/>
+		<!--StringID: 'Frostfall - The Gultark's camp'-->
+		<Localisation ID="7241" StringID="36763"/>
+		<!--StringID: 'Frostfall - Bloodswamps'-->
+		<Localisation ID="7242" StringID="36764"/>
+		<!--StringID: 'Tirganach - Portal to Nevershade Frontier'-->
+		<Localisation ID="7243" StringID="36765"/>
+		<!--StringID: 'Tirganach - Portal to Winterdeep'-->
+		<Localisation ID="7244" StringID="36766"/>
+		<!--StringID: 'Tirganach - Portal to Mirraw Thur'-->
+		<Localisation ID="7245" StringID="36767"/>
+		<!--StringID: 'Tirganach - Elf City'-->
+		<Localisation ID="7246" StringID="36768"/>
+		<!--StringID: 'Winterdeep - Portal to Tirganach'-->
+		<Localisation ID="7247" StringID="36769"/>
+		<!--StringID: 'Winterdeep - Dwarf Monument'-->
+		<Localisation ID="7248" StringID="36770"/>
+		<!--StringID: 'Fastholme - Dwarf village'-->
+		<Localisation ID="7249" StringID="36771"/>
+		<!--StringID: 'Fastholme - Holy Field'-->
+		<Localisation ID="7250" StringID="36772"/>
+		<!--StringID: 'Nevershade Frontier - Elf Monument'-->
+		<Localisation ID="7251" StringID="36773"/>
+		<!--StringID: 'Nevershade Frontier - Western Portal'-->
+		<Localisation ID="7252" StringID="36774"/>
+		<!--StringID: 'Nevershade Frontier - Dwarf Enclave'-->
+		<Localisation ID="7253" StringID="36775"/>
+		<!--StringID: 'Shal'Dun - The burning rock'-->
+		<Localisation ID="7254" StringID="36776"/>
+		<!--StringID: 'Shal'Dun - Troll Monument'-->
+		<Localisation ID="7255" StringID="36777"/>
+		<!--StringID: 'Shal'Dun - Portal to the Nevershade Frontier'-->
+		<Localisation ID="7256" StringID="36778"/>
+		<!--StringID: 'Shal'Dun - Portal to the Nevershade Frontier'-->
+		<Localisation ID="7257" StringID="36779"/>
+		<!--StringID: 'Shal'Dun - Orc Monument'-->
+		<Localisation ID="7258" StringID="36780"/>
+		<!--StringID: 'Firefangs - Portal to Shal'Dun'-->
+		<Localisation ID="7259" StringID="36781"/>
+		<!--StringID: 'Firefangs - Portal to Shal'Dun'-->
+		<Localisation ID="7260" StringID="36782"/>
+		<!--StringID: 'Firefangs - Shrine of the Sword'-->
+		<Localisation ID="7261" StringID="36783"/>
+		<!--StringID: 'Firefangs - Hermit camp'-->
+		<Localisation ID="7262" StringID="36784"/>
+		<!--StringID: 'The Abyss - Portal to Shal'Dun'-->
+		<Localisation ID="7263" StringID="36785"/>
+		<!--StringID: 'The Abyss - Godstone'-->
+		<Localisation ID="7264" StringID="36786"/>
+		<!--StringID: 'The Abyss - Elf Monument'-->
+		<Localisation ID="7265" StringID="36787"/>
+		<!--StringID: 'The Abyss - Orc Monument'-->
+		<Localisation ID="7266" StringID="36788"/>
+		<!--StringID: 'Frostweaver Rift - Southern Portal'-->
+		<Localisation ID="7267" StringID="36789"/>
+		<!--StringID: 'Frostweaver Rift - Dwarf Camp'-->
+		<Localisation ID="7268" StringID="36790"/>
+		<!--StringID: 'This Titan has already been summoned'-->
+		<Localisation ID="7269" StringID="36819"/>
+		<!--StringID: 'All of your units receive bonus {[0]}%%% fire resistance for {[1]/60:3,1} minutes. This spell can be applied even over long distances.'-->
+		<Localisation ID="7270" StringID="30671"/>
+		<!--StringID: 'Inflicts {[0]} damage, applied to {[1]}%%% of your own life energy. The target loses {[2]}%%% agility and is {[3]}%%% slower in combat for {[4]:3,1} seconds.'-->
+		<Localisation ID="7271" StringID="30672"/>
+		<!--StringID: 'Inflicts {[0]} damage, applied to {[1]}%%% of your own life energy. The target loses {[2]}%%% agility and is {[3]}%%% slower in combat for {[4]:3,1} seconds.'-->
+		<Localisation ID="7272" StringID="30673"/>
+		<!--StringID: '#SPELLREF(1)Target unit recovers {[0]} health, receives a thorn shield for {[4]:3,1} seconds as well as {[2]}%%% increased dexterity and {[3]}%%% increased speed in combat.'-->
+		<Localisation ID="7273" StringID="30674"/>
+		<!--StringID: '#SPELLREF(1)Target unit recovers {[0]} health, receives a thorn shield for {[4]:3,1} seconds as well as {[2]}%%% increased dexterity and {[3]}%%% increased speed in combat.'-->
+		<Localisation ID="7274" StringID="30675"/>
+		<!--StringID: '#SPELLREF(0)This spell serves as a fire attack, ice attack and as a missile with a low damage effect.'-->
+		<Localisation ID="7275" StringID="30676"/>
+		<!--StringID: '#SPELLREF(0)This spell serves as a fire attack, ice attack and as a missile.'-->
+		<Localisation ID="7276" StringID="30677"/>
+		<!--StringID: 'This spell serves as shock, calming and manaheist of {[4]} mana, all at once, with a low damage effect. Minimum damage: {[0]}, maximum damage: {[1]}.'-->
+		<Localisation ID="7277" StringID="30678"/>
+		<!--StringID: 'This spell serves as shock, calming and manaheist of {[4]} mana, all at once, with a high damage effect. Minimum damage: {[0]}, maximum damage: {[1]}'-->
+		<Localisation ID="7278" StringID="30679"/>
+		<!--StringID: 'Echo Swamps - Merchants camp'-->
+		<Localisation ID="7279" StringID="36842"/>
+		<!--StringID: 'Echo Swamps - Merchants camp'-->
+		<Localisation ID="7280" StringID="36843"/>
+		<!--StringID: 'Missions'-->
+		<Localisation ID="7281" StringID="36844"/>
+		<!--StringID: '<No String>'-->
+		<Localisation ID="7283" StringID="36878"/>
+		<!--StringID: 'Available missions'-->
+		<Localisation ID="7284" StringID="36887"/>
+		<!--StringID: 'Map selection'-->
+		<Localisation ID="7285" StringID="36888"/>
+		<!--StringID: 'Test, Test. Please delete me'-->
+		<Localisation ID="7287" StringID="36914"/>
+		<!--StringID: 'You are not allowed to save in this mode'-->
+		<Localisation ID="7288" StringID="36927"/>
+		<!--StringID: 'Tumble'-->
+		<Localisation ID="7289" StringID="36971"/>
+		<!--StringID: 'Survive as long as you can, you weener!'-->
+		<Localisation ID="7290" StringID="36972"/>
+		<!--StringID: 'You are not allowed to load in this mode.'-->
+		<Localisation ID="7291" StringID="36973"/>
+		<!--StringID: 'Overview'-->
+		<Localisation ID="7292" StringID="36974"/>
+		<!--StringID: 'Units'-->
+		<Localisation ID="7293" StringID="4420"/>
+		<!--StringID: 'Avatar'-->
+		<Localisation ID="7294" StringID="26965"/>
+		<!--StringID: 'Resources'-->
+		<Localisation ID="7295" StringID="36975"/>
+		<!--StringID: 'Frostfall Ice elf garrison'-->
+		<Localisation ID="7296" StringID="36978"/>
+		<!--StringID: 'Echo Swamps - Shore'-->
+		<Localisation ID="7297" StringID="37005"/>
+		<!--StringID: 'Echo Swamps - Near the Goblin Camp'-->
+		<Localisation ID="7298" StringID="37006"/>
+		<!--StringID: 'Mirraw Thur - Western Swamps'-->
+		<Localisation ID="7299" StringID="37007"/>
+		<!--StringID: 'Part of the sentence:'-->
+		<Localisation ID="7300" StringID="37011"/>
+		<!--StringID: 'Wood'-->
+		<Localisation ID="7301" StringID="174"/>
+		<!--StringID: 'Stone'-->
+		<Localisation ID="7302" StringID="175"/>
+		<!--StringID: 'Iron'-->
+		<Localisation ID="7303" StringID="371"/>
+		<!--StringID: 'Moonsilver'-->
+		<Localisation ID="7304" StringID="177"/>
+		<!--StringID: 'Aria'-->
+		<Localisation ID="7305" StringID="1266"/>
+		<!--StringID: 'Lenya'-->
+		<Localisation ID="7306" StringID="1267"/>
+		<!--StringID: 'Food'-->
+		<Localisation ID="7307" StringID="37032"/>
+		<!--StringID: 'Created E.'-->
+		<Localisation ID="7308" StringID="37033"/>
+		<!--StringID: 'Defeated E.'-->
+		<Localisation ID="7309" StringID="37034"/>
+		<!--StringID: 'Produced G.'-->
+		<Localisation ID="7310" StringID="37035"/>
+		<!--StringID: 'Destroyed G.'-->
+		<Localisation ID="7311" StringID="37036"/>
+		<!--StringID: 'Largest A.'-->
+		<Localisation ID="7312" StringID="37037"/>
+		<!--StringID: 'Bonus Points'-->
+		<Localisation ID="7313" StringID="37038"/>
+		<!--StringID: 'Effeciency'-->
+		<Localisation ID="7314" StringID="37039"/>
+		<!--StringID: 'Score'-->
+		<Localisation ID="7315" StringID="37040"/>
+		<!--StringID: 'Winner'-->
+		<Localisation ID="7316" StringID="37045"/>
+		<!--StringID: 'Playing time elapsed'-->
+		<Localisation ID="7317" StringID="37047"/>
+		<!--StringID: 'Nevershade Frontier'-->
+		<Localisation ID="7318" StringID="37077"/>
+		<!--StringID: 'Unknown'-->
+		<Localisation ID="7319" StringID="37080"/>
+		<!--StringID: '<No String>'-->
+		<Localisation ID="7320" StringID="37088"/>
+		<!--StringID: 'Players were not able to connect. Are you behind a firewall? (view options)'-->
+		<Localisation ID="7321" StringID="37178"/>
+		<!--StringID: 'Player was not able to connect to host. Perhaps host is behind a firewall.'-->
+		<Localisation ID="7322" StringID="37179"/>
+		<!--StringID: '(Main Game)'-->
+		<Localisation ID="7323" StringID="37185"/>
+		<!--StringID: 'Defeated'-->
+		<Localisation ID="7324" StringID="28407"/>
+		<!--StringID: 'List of players participating'-->
+		<Localisation ID="7325" StringID="37242"/>
+		<!--StringID: 'The Abyss - Darkelf Camp'-->
+		<Localisation ID="7326" StringID="37198"/>
+		<!--StringID: 'Frostfall - Iceelf Garrison'-->
+		<Localisation ID="7327" StringID="37199"/>
+		<!--StringID: 'The Abyss - Darkelf Camp'-->
+		<Localisation ID="7328" StringID="37209"/>
+		<!--StringID: 'Statistics'-->
+		<Localisation ID="7329" StringID="37290"/>
+		<!--StringID: 'Created Units'-->
+		<Localisation ID="7330" StringID="37333"/>
+		<!--StringID: 'Defeated Units'-->
+		<Localisation ID="7331" StringID="37334"/>
+		<!--StringID: 'Produced Buildings'-->
+		<Localisation ID="7332" StringID="37335"/>
+		<!--StringID: 'Destructed Buildings'-->
+		<Localisation ID="7333" StringID="37336"/>
+		<!--StringID: 'Greatest Army'-->
+		<Localisation ID="7334" StringID="37710"/>
+		<!--StringID: 'Bonus Points'-->
+		<Localisation ID="7335" StringID="37038"/>
+		<!--StringID: 'Effeciency'-->
+		<Localisation ID="7336" StringID="37039"/>
+		<!--StringID: 'Score'-->
+		<Localisation ID="7337" StringID="37040"/>
+		<!--StringID: 'Winner'-->
+		<Localisation ID="7338" StringID="37045"/>
+		<!--StringID: 'Playing time elapsed'-->
+		<Localisation ID="7339" StringID="37047"/>
+		<!--StringID: 'Phoenix Campaign'-->
+		<Localisation ID="7352" StringID="41251"/>
+		<!--StringID: 'Import Character'-->
+		<Localisation ID="7353" StringID="41301"/>
+		<!--StringID: 'Import Existing Character'-->
+		<Localisation ID="7354" StringID="41302"/>
+		<!--StringID: 'Blackmage'-->
+		<Localisation ID="7355" StringID="41370"/>
+		<!--StringID: 'Whitemage'-->
+		<Localisation ID="7356" StringID="41371"/>
+		<!--StringID: 'Light Fighter'-->
+		<Localisation ID="7357" StringID="41372"/>
+		<!--StringID: 'Heavy Fighter'-->
+		<Localisation ID="7358" StringID="41373"/>
+		<!--StringID: 'Archer'-->
+		<Localisation ID="7359" StringID="41374"/>
+		<!--StringID: 'Mindmage'-->
+		<Localisation ID="7360" StringID="41375"/>
+		<!--StringID: 'Mage of Elements'-->
+		<Localisation ID="7361" StringID="41376"/>
+		<!--StringID: 'Unable to find characters to import.'-->
+		<Localisation ID="7362" StringID="41473"/>
+		<!--StringID: 'Level'-->
+		<Localisation ID="7363" StringID="41474"/>
+		<!--StringID: 'Avatar from Rohen Campaign'-->
+		<Localisation ID="7364" StringID="41475"/>
+		<!--StringID: 'Avatar from Aryn Campaign'-->
+		<Localisation ID="7365" StringID="41476"/>
+		<!--StringID: 'Note: With an Avatar from this level, the'-->
+		<Localisation ID="7366" StringID="41741"/>
+		<!--StringID: 'Note: With an Avatar from this level, the'-->
+		<Localisation ID="7367" StringID="41742"/>
+		<!--StringID: 'Note: This Avatars level is for the'-->
+		<Localisation ID="7368" StringID="41743"/>
+		<!--StringID: 'Begin Phoenix Campaign very difficult'-->
+		<Localisation ID="7369" StringID="41757"/>
+		<!--StringID: 'Begin Phoenix Campaign difficult'-->
+		<Localisation ID="7370" StringID="41758"/>
+		<!--StringID: 'Phoenix Campaign adequate'-->
+		<Localisation ID="7371" StringID="41759"/>
+		<!--StringID: 'Questgiver Map'-->
+		<Localisation ID="7372" StringID="41888"/>
+		<!--StringID: '<No String>'-->
+		<Localisation ID="7373" StringID="41995"/>
+		<!--StringID: 'Beginning'-->
+		<Localisation ID="7374" StringID="42081"/>
+		<!--StringID: 'Fourth Fortress'-->
+		<Localisation ID="7375" StringID="42082"/>
+		<!--StringID: 'Portal to the Red Wastes'-->
+		<Localisation ID="7376" StringID="40941"/>
+		<!--StringID: 'Troll Monument'-->
+		<Localisation ID="7377" StringID="42083"/>
+		<!--StringID: 'First Fortress'-->
+		<Localisation ID="7378" StringID="42084"/>
+		<!--StringID: 'Second Fortress'-->
+		<Localisation ID="7379" StringID="42085"/>
+		<!--StringID: 'Third Fortress'-->
+		<Localisation ID="7380" StringID="42086"/>
+		<!--StringID: 'Portal to the Third Fortress'-->
+		<Localisation ID="7381" StringID="42087"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7382" StringID="0"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7383" StringID="0"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7384" StringID="0"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7385" StringID="0"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7386" StringID="0"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7387" StringID="0"/>
+		<!--StringID: '<No String ID>'-->
+		<Localisation ID="7388" StringID="0"/>
+		<!--StringID: 'Findet den Giftstacheling'-->
+		<Localisation ID="7389" StringID="23005"/>
+		<!--StringID: ''-->
+		<Localisation ID="7390" StringID="14348"/>
+		<!--StringID: 'Raven Pass: Portal in dritte Festung'-->
+		<Localisation ID="7391" StringID="42360"/>
+		<!--StringID: 'Raven Pass: Portal nach Red Waste'-->
+		<Localisation ID="7392" StringID="42361"/>
+		<!--StringID: 'Raven Pass: Erste Festung'-->
+		<Localisation ID="7393" StringID="42362"/>
+		<!--StringID: 'Raven Pass: Zweite Festung'-->
+		<Localisation ID="7394" StringID="42363"/>
+		<!--StringID: 'Raven Pass: Trollmonument'-->
+		<Localisation ID="7395" StringID="42364"/>
+		<!--StringID: 'Raven Pass: Dritte Festung'-->
+		<Localisation ID="7396" StringID="42365"/>
+		<!--StringID: 'Raven Pass: Vierte Festung'-->
+		<Localisation ID="7397" StringID="42366"/>
+		<!--StringID: 'Phoenix Features'-->
+		<Localisation ID="7398" StringID="42399"/>
+		<!--StringID: 'Avatar'-->
+		<Localisation ID="7399" StringID="26965"/>
+		<!--StringID: 'Imported'-->
+		<Localisation ID="7400" StringID="42401"/>
+		<!--StringID: 'Ready-made'-->
+		<Localisation ID="7401" StringID="42402"/>
+		<!--StringID: 'Import Avatar'-->
+		<Localisation ID="7402" StringID="48207"/>
+		<!--StringID: 'Import an Avatar from an older savegame here'-->
+		<Localisation ID="7403" StringID="48208"/>
+		<!--StringID: 'Trolls'-->
+		<Localisation ID="7404" StringID="42424"/>
+		<!--StringID: 'Raven Pass: Portal to Blazing Stones'-->
+		<Localisation ID="7405" StringID="42580"/>
+		<!--StringID: 'Beginning Portal'-->
+		<Localisation ID="7406" StringID="42885"/>
+		<!--StringID: 'P211 Portal nach Kathai'-->
+		<Localisation ID="7407" StringID="42886"/>
+		<!--StringID: 'P211 Anfangsportal'-->
+		<Localisation ID="7408" StringID="42887"/>
+		<!--StringID: 'P211 Zwergenmonument'-->
+		<Localisation ID="7409" StringID="42888"/>
+		<!--StringID: 'P211 alternativer Aufbauplatz Elfenmonument'-->
+		<Localisation ID="7410" StringID="42889"/>
+		<!--StringID: 'P211 - Gefдngnis in Ebene'-->
+		<Localisation ID="7411" StringID="42890"/>
+		<!--StringID: 'P211 - Portal nach Gorge'-->
+		<Localisation ID="7412" StringID="42891"/>
+		<!--StringID: 'P202 Hдndler Sьden'-->
+		<Localisation ID="7413" StringID="42913"/>
+		<!--StringID: 'P202 Kreuzung Sьden (Maskierter/ Grдber)'-->
+		<Localisation ID="7414" StringID="42914"/>
+		<!--StringID: 'P202 -Anfang'-->
+		<Localisation ID="7415" StringID="42915"/>
+		<!--StringID: 'P202 - erster Vorort Stadt'-->
+		<Localisation ID="7416" StringID="42916"/>
+		<!--StringID: 'P202 - Ausgang Sьd Stadt'-->
+		<Localisation ID="7417" StringID="42917"/>
+		<!--StringID: 'P202 - Heldenmonument'-->
+		<Localisation ID="7418" StringID="42918"/>
+		<!--StringID: 'P202b Eingang Gargoyle'-->
+		<Localisation ID="7419" StringID="42919"/>
+		<!--StringID: 'P202a - Ausgang Sьd Stadt'-->
+		<Localisation ID="7420" StringID="42920"/>
+		<!--StringID: 'P202b - Heldenmonument_oben'-->
+		<Localisation ID="7421" StringID="42921"/>
+		<!--StringID: 'P202a - erster Vorort Stadt'-->
+		<Localisation ID="7422" StringID="42922"/>
+		<!--StringID: 'P202a Hдndler Sьden'-->
+		<Localisation ID="7423" StringID="42923"/>
+		<!--StringID: 'P202a Anfang'-->
+		<Localisation ID="7424" StringID="42924"/>
+		<!--StringID: 'P202b Eingang Tьrme'-->
+		<Localisation ID="7425" StringID="42925"/>
+		<!--StringID: 'P202a Kreuzung Sьden (Maskierter/ Grдber)'-->
+		<Localisation ID="7426" StringID="42926"/>
+		<!--StringID: 'P202b - Anfang'-->
+		<Localisation ID="7427" StringID="42927"/>
+		<!--StringID: 'P202b - Anfang Portal'-->
+		<Localisation ID="7428" StringID="42928"/>
+		<!--StringID: 'P202a - Heldenmonument'-->
+		<Localisation ID="7429" StringID="42929"/>
+		<!--StringID: 'Portal to the Colosseum'-->
+		<Localisation ID="7430" StringID="42932"/>
+		<!--StringID: 'Bone Temple - Blade Camp'-->
+		<Localisation ID="7431" StringID="42944"/>
+		<!--StringID: 'Damage done to that target will be equally distributed among up to {[1]} surrounding allied units for {[2]:3,1} seconds.'-->
+		<Localisation ID="7432" StringID="42972"/>
+		<!--StringID: 'Completely heals an allied unit using very little mana, however the person applying the spell must be standing right next to the target.'-->
+		<Localisation ID="7433" StringID="42973"/>
+		<!--StringID: 'All of your own units receive {[2]} health and {[3]} mana per corpse, depending on the number of corpses from your own units in the area. Only works once per corpse. Cannot affect more than {[1]} corpses at once.'-->
+		<Localisation ID="7434" StringID="42974"/>
+		<!--StringID: 'Target becomes rooted to the ground and is incapable of moving for {[0]*[5]:3,1} seconds, additional {[1]*[5]} damage over duration.'-->
+		<Localisation ID="7435" StringID="42975"/>
+		<!--StringID: 'Summons a Treewraith to protect the magician. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="7436" StringID="47550"/>
+		<!--StringID: 'Targets in a certain region become rooted to the ground and are incapable of moving for {[0]*[5]:3,1} seconds, additional {[1]*[5]} damage over duration.'-->
+		<Localisation ID="7437" StringID="42977"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Hallow', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7438" StringID="42978"/>
+		<!--StringID: '#SPELLREF(6)Aura with a very high strengthening effect. Consumes {[8]} mana every {[0]:3,1} seconds.'-->
+		<Localisation ID="7439" StringID="42979"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Pain', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7440" StringID="42980"/>
+		<!--StringID: 'Can only be applied to yourself, turns {[0]} of your own health into {[1]} mana.'-->
+		<Localisation ID="7441" StringID="42981"/>
+		<!--StringID: 'All of enemy units lose {[2]} health and {[3]} mana per corpse, depending on the number of corpses from enemy units in the area. Only works once per corpse.'-->
+		<Localisation ID="7442" StringID="42982"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Lifetap', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7443" StringID="42983"/>
+		<!--StringID: 'The magician can force an undead creature under his control. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="7444" StringID="42984"/>
+		<!--StringID: 'The magician summons a Blade to support him. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="7445" StringID="42985"/>
+		<!--StringID: 'The target's attributes are randomly changed between {[1]}%%% and {[2]}%%% of the original value. Can result in high damage, is coincidental, though. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="7446" StringID="42986"/>
+		<!--StringID: 'All respective units in a certain zone become {[1]}%%% more vulnerable to Black Magic for {[0]:3,1} seconds.'-->
+		<Localisation ID="7447" StringID="42987"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Mutation', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7448" StringID="42988"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Fireburst', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7449" StringID="47470"/>
+		<!--StringID: 'Summons a Fire Golem to protect the magician. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="7450" StringID="47471"/>
+		<!--StringID: '#SPELLREF(3)A variant of the spell 'Fireball', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7451" StringID="47472"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Iceburst', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7452" StringID="47473"/>
+		<!--StringID: 'Summons an Ice Golem to protect the magician. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="7453" StringID="47474"/>
+		<!--StringID: 'Freezes enemies standing in a certain area, thus not allowing them to move. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="7454" StringID="47475"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Rock Bullet', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7455" StringID="47476"/>
+		<!--StringID: 'Summons a Rock Golem to protect the magician. Consumes {[1]} mana per {[0]:3,1} seconds.'-->
+		<Localisation ID="7456" StringID="47477"/>
+		<!--StringID: 'Enemies in the target area are incapable of moving for {[0]*[5]:3,1} seconds and fight and use magic {[1]}%%% slower.'-->
+		<Localisation ID="7457" StringID="47478"/>
+		<!--StringID: 'Creates an illusion of the magician, which can fight and cause damage. This illusion has {[0]}%%% of caster's health and consumes {[2]} mana per {[1]:3,1} seconds.'-->
+		<Localisation ID="7458" StringID="47479"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Charm', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7459" StringID="47480"/>
+		<!--StringID: '{[0]}%%% of damage from spells is reflected back onto the enemy when the target is protected by this spell. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="7460" StringID="47481"/>
+		<!--StringID: 'Targets in a certain area are hypnotized and are unable to fight for {[1]*[0]:3,1} seconds.'-->
+		<Localisation ID="7461" StringID="47482"/>
+		<!--StringID: 'Targets in a certain area are confused and are unable to fight for {[0]:3,1} seconds.'-->
+		<Localisation ID="7462" StringID="47483"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Manatap', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7463" StringID="47484"/>
+		<!--StringID: 'Damage done to the magician reduces mana instead of health. Lasts {[0]:3,1} seconds.'-->
+		<Localisation ID="7464" StringID="47485"/>
+		<!--StringID: 'The magician collects up to {[1]} mana from allied units.'-->
+		<Localisation ID="7465" StringID="47486"/>
+		<!--StringID: 'The caster collects health from allied units.'-->
+		<Localisation ID="7466" StringID="47488"/>
+		<!--StringID: '{[0]}%%% of damage done to the fighter is partially transferred to the attacker. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="7467" StringID="47489"/>
+		<!--StringID: 'Higher chance of killing weakened enemies with one hit. Lasts {[1]:3,1} seconds.'-->
+		<Localisation ID="7468" StringID="47490"/>
+		<!--StringID: 'Stronger Titans are produced for this folk. The Titans are larger, stronger in battle and can be reproduced as often as desired (although you may still only produce one Titan at a time).'-->
+		<Localisation ID="7469" StringID="47499"/>
+		<!--StringID: 'A magician with a special Starlight spell, which damages buildings.'-->
+		<Localisation ID="7470" StringID="47496"/>
+		<!--StringID: 'A magician, who can summon the forces of Nature to destroy buildings.'-->
+		<Localisation ID="7471" StringID="47497"/>
+		<!--StringID: 'A magician, who can combine the forces of Chaos and catapult them against buildings.'-->
+		<Localisation ID="7472" StringID="47498"/>
+		<!--StringID: 'A Giant Troll with a siege tower buckled on to his body.'-->
+		<Localisation ID="7473" StringID="47493"/>
+		<!--StringID: 'A warrior with a heavy shield and strong armor, who causes high damage to buildings.'-->
+		<Localisation ID="7474" StringID="47494"/>
+		<!--StringID: 'A Fire Mage, who can catapult a special fire attack against buildings.'-->
+		<Localisation ID="7475" StringID="47495"/>
+		<!--StringID: 'Produces a pack of 10 bloodhounds. If some of the members of the pack have survived an attack, the missing numbers of hounds are reproduced so there are 10 in the pack again.'-->
+		<Localisation ID="7476" StringID="47501"/>
+		<!--StringID: 'Produces a swarm of 10 Pixies. If some of the members of the swarm have survived an attack, the missing numbers of Pixies are reproduced so there are 10 in the swarm again.'-->
+		<Localisation ID="7477" StringID="47502"/>
+		<!--StringID: 'Produces a swarm of 10 Darkwings. If some of the members of the swarm have survived an attack, the missing numbers of Darkwings are reproduced so there are 10 in the swarm again.'-->
+		<Localisation ID="7478" StringID="47503"/>
+		<!--StringID: 'Produces a swarm of 10 Ironbeaks. If some of the members of the swarm have survived an attack, the missing numbers of Ironbeaks are reproduced so there are 10 in the swarm again.'-->
+		<Localisation ID="7479" StringID="47504"/>
+		<!--StringID: 'Produces a herd of 10 Stonerams. If some of the members of the swarm have survived an attack, the missing numbers of Stonerams are reproduced so there are 10 in the swarm again.'-->
+		<Localisation ID="7480" StringID="47505"/>
+		<!--StringID: 'Produces a horde of 10 Wildboars. If some of the members of the horde have survived an attack, the missing numbers of Wildboars are reproduced so there are 10 in the horde again.'-->
+		<Localisation ID="7481" StringID="47506"/>
+		<!--StringID: 'All units in the surrounding area are teleported to one of the Avatar's Monuments.'-->
+		<Localisation ID="7482" StringID="47551"/>
+		<!--StringID: '#SPELLREF(3)Another variant of the spell 'Shock', which has the chance to jump from one target to another (up to {[4]} times).'-->
+		<Localisation ID="7483" StringID="47552"/>
+		<!--StringID: 'Bone Temple - Northeast'-->
+		<Localisation ID="7484" StringID="47556"/>
+		<!--StringID: 'Bone Temple - Northwest'-->
+		<Localisation ID="7485" StringID="47557"/>
+		<!--StringID: 'Bone Temple - Northwest Portal'-->
+		<Localisation ID="7486" StringID="47558"/>
+		<!--StringID: 'Bone Temple - Monument Isle'-->
+		<Localisation ID="7487" StringID="47559"/>
+		<!--StringID: 'Bone temple - Blade Fortress'-->
+		<Localisation ID="7488" StringID="47560"/>
+		<!--StringID: 'Bone Temple - Zarach's Halls'-->
+		<Localisation ID="7489" StringID="47561"/>
+		<!--StringID: 'Bone Temple - Inside'-->
+		<Localisation ID="7490" StringID="47562"/>
+		<!--StringID: 'The Gorge - Center'-->
+		<Localisation ID="7491" StringID="47563"/>
+		<!--StringID: 'The Gorge - East'-->
+		<Localisation ID="7492" StringID="47564"/>
+		<!--StringID: 'The Gorge - North portal'-->
+		<Localisation ID="7493" StringID="47565"/>
+		<!--StringID: 'The Gorge - Southern Hiding Place'-->
+		<Localisation ID="7494" StringID="47566"/>
+		<!--StringID: 'The Gorge - West'-->
+		<Localisation ID="7495" StringID="47567"/>
+		<!--StringID: 'Darkwind Keep - Portal to the Clockwork Crypts'-->
+		<Localisation ID="7496" StringID="47568"/>
+		<!--StringID: 'Darkwind Keep - Portal to the Gorge'-->
+		<Localisation ID="7497" StringID="47569"/>
+		<!--StringID: 'Darkwind Keep - Southern Peninsula'-->
+		<Localisation ID="7498" StringID="47570"/>
+		<!--StringID: 'Darkwind Keep - Portal to Kathai'-->
+		<Localisation ID="7499" StringID="47571"/>
+		<!--StringID: 'Darkwind Keep - Higher Bastion'-->
+		<Localisation ID="7500" StringID="47572"/>
+		<!--StringID: 'Darkwind Keep - Prison'-->
+		<Localisation ID="7501" StringID="47573"/>
+		<!--StringID: 'Darkwind Keep - Outpost'-->
+		<Localisation ID="7502" StringID="47574"/>
+		<!--StringID: 'Clockwork Crypts - Stone Heads'-->
+		<Localisation ID="7503" StringID="47575"/>
+		<!--StringID: 'Clockwork Crypts - Labyrinth in the East'-->
+		<Localisation ID="7504" StringID="47576"/>
+		<!--StringID: 'Clockwork Crypts - Portal to Kathai'-->
+		<Localisation ID="7505" StringID="47577"/>
+		<!--StringID: 'Clockwork Crypts - Spider Pit'-->
+		<Localisation ID="7506" StringID="47578"/>
+		<!--StringID: 'Clockwork Crypts - Checkers Room'-->
+		<Localisation ID="7507" StringID="47579"/>
+		<!--StringID: 'Clockwork Crypts - Northern Hero Monument'-->
+		<Localisation ID="7508" StringID="47580"/>
+		<!--StringID: 'Kathai - Center District'-->
+		<Localisation ID="7509" StringID="47581"/>
+		<!--StringID: 'Kathai - Northwestern Monument'-->
+		<Localisation ID="7510" StringID="47582"/>
+		<!--StringID: 'Kathai - Old Dwarf Mine'-->
+		<Localisation ID="7511" StringID="47583"/>
+		<!--StringID: 'Kathai - Portal to Raven Pass'-->
+		<Localisation ID="7512" StringID="47584"/>
+		<!--StringID: 'Blazing Stones - Portal to the Colosseum'-->
+		<Localisation ID="7513" StringID="47585"/>
+		<!--StringID: 'Blazing Stones - Surts Empire'-->
+		<Localisation ID="7514" StringID="47586"/>
+		<!--StringID: 'Blazing Stones - Portal to Raven Pass'-->
+		<Localisation ID="7515" StringID="47587"/>
+		<!--StringID: 'Blazing Stones - Land of the Goblins'-->
+		<Localisation ID="7516" StringID="47588"/>
+		<!--StringID: 'Raven Pass - Third Fortress'-->
+		<Localisation ID="7517" StringID="47589"/>
+		<!--StringID: 'Raven Pass - Portal to the Red Wastes'-->
+		<Localisation ID="7518" StringID="47590"/>
+		<!--StringID: 'Raven Pass - Portal to the Blazing Stones'-->
+		<Localisation ID="7519" StringID="47591"/>
+		<!--StringID: 'Raven Pass - Secluded Ruins'-->
+		<Localisation ID="7520" StringID="47592"/>
+		<!--StringID: 'Raven Pass - Second Fortress'-->
+		<Localisation ID="7521" StringID="47593"/>
+		<!--StringID: 'Raven Pass - Portal into Third Fortress'-->
+		<Localisation ID="7522" StringID="47594"/>
+		<!--StringID: 'Raven Pass - Portal into the Third Fortress'-->
+		<Localisation ID="7523" StringID="47595"/>
+		<!--StringID: 'Raven Pass - Portal to the Third Fortress'-->
+		<Localisation ID="7524" StringID="47596"/>
+		<!--StringID: 'Raven Pass - First Fortress'-->
+		<Localisation ID="7525" StringID="47597"/>
+		<!--StringID: 'Raven Pass - Troll Monument'-->
+		<Localisation ID="7526" StringID="47598"/>
+		<!--StringID: 'Raven Pass - Fourth Fortress'-->
+		<Localisation ID="7527" StringID="47599"/>
+		<!--StringID: 'Red Wastes - Portal to Empyria'-->
+		<Localisation ID="7528" StringID="47600"/>
+		<!--StringID: 'Empyria - Lower District'-->
+		<Localisation ID="7529" StringID="47601"/>
+		<!--StringID: 'Empyria - Palace Garden'-->
+		<Localisation ID="7530" StringID="47602"/>
+		<!--StringID: 'Empyria - Palace'-->
+		<Localisation ID="7531" StringID="47603"/>
+		<!--StringID: 'Empyria - District of the Poor'-->
+		<Localisation ID="7532" StringID="47604"/>
+		<!--StringID: 'Empyria - Bazaar'-->
+		<Localisation ID="7533" StringID="47605"/>
+		<!--StringID: 'Empyria - Circus District'-->
+		<Localisation ID="7534" StringID="47606"/>
+		<!--StringID: 'Onyx Shores - Western Hazim Camp'-->
+		<Localisation ID="7535" StringID="47607"/>
+		<!--StringID: 'Onyx Shores - North Cap'-->
+		<Localisation ID="7536" StringID="47608"/>
+		<!--StringID: 'Onyx Shores - Village'-->
+		<Localisation ID="7537" StringID="47609"/>
+		<!--StringID: 'City of Souls - Southern Exit'-->
+		<Localisation ID="7538" StringID="47610"/>
+		<!--StringID: 'City of Souls - Western Hero Monument'-->
+		<Localisation ID="7539" StringID="47611"/>
+		<!--StringID: 'City of Souls - Northeastern Suburb'-->
+		<Localisation ID="7540" StringID="47612"/>
+		<!--StringID: 'City of Souls - Black Towers'-->
+		<Localisation ID="7541" StringID="47613"/>
+		<!--StringID: 'City of Souls - Rise to the Eastern Town'-->
+		<Localisation ID="7542" StringID="47614"/>
+		<!--StringID: 'City of Souls - Rise to the Eastern Town'-->
+		<Localisation ID="7543" StringID="47615"/>
+		<!--StringID: 'City of Souls - Eastern Merchant Camp'-->
+		<Localisation ID="7544" StringID="47616"/>
+		<!--StringID: 'City of Souls - Stone Guardians'-->
+		<Localisation ID="7545" StringID="47617"/>
+		<!--StringID: 'City of Souls - Entry to the Western District'-->
+		<Localisation ID="7546" StringID="47618"/>
+		<!--StringID: 'City of Souls - Eastern Hero Monument'-->
+		<Localisation ID="7547" StringID="47619"/>
+		<!--StringID: 'City of Souls - Northern Merchant camp'-->
+		<Localisation ID="7548" StringID="47620"/>
+		<!--StringID: 'Blackwater Coast - Dawn Knights Camp'-->
+		<Localisation ID="7549" StringID="47621"/>
+		<!--StringID: 'Blackwater Coast - Portal to Onyx Shores'-->
+		<Localisation ID="7550" StringID="47622"/>
+		<!--StringID: 'Blackwater Coast - Crossing'-->
+		<Localisation ID="7551" StringID="47623"/>
+		<!--StringID: 'Blackwater Coast - Northern Ruins'-->
+		<Localisation ID="7552" StringID="47624"/>
+		<!--StringID: 'Blackwater Coast - Southeast'-->
+		<Localisation ID="7553" StringID="47625"/>
+		<!--StringID: 'Colosseum - Tribune'-->
+		<Localisation ID="7554" StringID="47626"/>
+		<!--StringID: 'Red Wastes - Djinni Gate'-->
+		<Localisation ID="7555" StringID="47655"/>
+		<!--StringID: 'Red Wastes - Portal to Raven Pass'-->
+		<Localisation ID="7556" StringID="47656"/>
+		<!--StringID: 'Red Wastes - Portal to the City of Souls'-->
+		<Localisation ID="7557" StringID="47657"/>
+		<!--StringID: 'Dryad Grove - Portal to the Palace'-->
+		<Localisation ID="7558" StringID="47659"/>
+		<!--StringID: 'Dryad Grove - Spidernest'-->
+		<Localisation ID="7559" StringID="47660"/>
+		<!--StringID: 'Dryad Grove - Heart of the Grove'-->
+		<Localisation ID="7560" StringID="47661"/>
+		<!--StringID: 'Dryad Grove - Portal to the Palace Garden'-->
+		<Localisation ID="7561" StringID="47662"/>
+		<!--StringID: 'Unit limit reached'-->
+		<Localisation ID="7562" StringID="48151"/>
+		<!--StringID: 'You start as the carrier of the Shadowblade.'-->
+		<Localisation ID="7563" StringID="42937"/>
+		<!--StringID: 'You start as the Phoenix Guard.'-->
+		<Localisation ID="7564" StringID="42936"/>
+		<!--StringID: 'To play the Aryn Campaign you require the addon 'The Breath of Winter' or the SpellForce Gold Edition.'-->
+		<Localisation ID="7565" StringID="48251"/>
+		<!--StringID: 'Find the Poisonous Spike'-->
+		<Localisation ID="7566" StringID="23004"/>
+		<!--StringID: 'Windowed'-->
+		<Localisation ID="7567" StringID="48283"/>
+		<!--StringID: 'Borderless'-->
+		<Localisation ID="7568" StringID="48284"/>
+		<!--StringID: 'Fullscreen'-->
+		<Localisation ID="7569" StringID="48285"/>
+		<!--StringID: 'Window mode'-->
+		<Localisation ID="7570" StringID="48286"/>
+		<!--StringID: 'Some of the options require game restart to take effect.'-->
+		<Localisation ID="7571" StringID="48288"/>
+		<!--StringID: 'You still have active monuments. Are you sure that you want to teleport to this bindstone?'-->
+		<Localisation ID="7572" StringID="48289"/>
+	</Localisations>
+</XMLChunk>

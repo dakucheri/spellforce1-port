@@ -2,3 +2,6 @@ assets_out/
 __pycache__/
 *.pyc
 build/
+
+# kb knowledge base index
+/.pi\dashboard\kb\index.db

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2049" SubType="0" Flags="0" Version="1">
+	<Heads>
+		<!--There is no data defined. For SQL-exporter (LUA-export) only.-->
+		<Head ID="1"/>
+		<Head ID="2"/>
+		<Head ID="3"/>
+		<Head ID="4"/>
+		<Head ID="5"/>
+		<Head ID="6"/>
+		<Head ID="7"/>
+		<Head ID="8"/>
+		<Head ID="9"/>
+		<Head ID="10"/>
+		<Head ID="11"/>
+		<Head ID="12"/>
+		<Head ID="13"/>
+		<Head ID="14"/>
+		<Head ID="15"/>
+		<Head ID="16"/>
+		<Head ID="17"/>
+		<Head ID="18"/>
+		<Head ID="19"/>
+		<Head ID="20"/>
+		<Head ID="21"/>
+		<Head ID="22"/>
+		<Head ID="23"/>
+		<Head ID="24"/>
+		<Head ID="25"/>
+		<Head ID="26"/>
+		<Head ID="27"/>
+		<Head ID="28"/>
+		<Head ID="29"/>
+		<Head ID="30"/>
+		<Head ID="31"/>
+		<Head ID="32"/>
+	</Heads>
+</XMLChunk>

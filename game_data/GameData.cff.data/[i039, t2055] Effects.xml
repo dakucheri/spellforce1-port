@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2055" SubType="0" Flags="0" Version="1">
+	<Effects>
+		<Effect Effect="1" Flags="1"/>
+		<Effect Effect="2" Flags="2"/>
+	</Effects>
+</XMLChunk>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2048" SubType="0" Flags="0" Version="3">
+	<XPTable>
+		<XP Level="1" XP="0" BaseStatMax="40" AbilityMax="1" HealthFactor="100" ManaFactor="100" WeaponFactor="50" ArmorFactor="20"/>
+		<XP Level="2" XP="30" BaseStatMax="42" AbilityMax="2" HealthFactor="128" ManaFactor="108" WeaponFactor="53" ArmorFactor="24"/>
+		<XP Level="3" XP="165" BaseStatMax="44" AbilityMax="2" HealthFactor="154" ManaFactor="114" WeaponFactor="55" ArmorFactor="27"/>
+		<XP Level="4" XP="400" BaseStatMax="46" AbilityMax="2" HealthFactor="180" ManaFactor="120" WeaponFactor="60" ArmorFactor="35"/>
+		<XP Level="5" XP="800" BaseStatMax="48" AbilityMax="3" HealthFactor="207" ManaFactor="125" WeaponFactor="63" ArmorFactor="40"/>
+		<XP Level="6" XP="1500" BaseStatMax="50" AbilityMax="3" HealthFactor="234" ManaFactor="130" WeaponFactor="65" ArmorFactor="48"/>
+		<XP Level="7" XP="2500" BaseStatMax="52" AbilityMax="4" HealthFactor="263" ManaFactor="135" WeaponFactor="70" ArmorFactor="55"/>
+		<XP Level="8" XP="4000" BaseStatMax="54" AbilityMax="4" HealthFactor="293" ManaFactor="140" WeaponFactor="74" ArmorFactor="60"/>
+		<XP Level="9" XP="6000" BaseStatMax="56" AbilityMax="4" HealthFactor="324" ManaFactor="144" WeaponFactor="78" ArmorFactor="65"/>
+		<XP Level="10" XP="9000" BaseStatMax="58" AbilityMax="5" HealthFactor="356" ManaFactor="148" WeaponFactor="83" ArmorFactor="70"/>
+		<XP Level="11" XP="13000" BaseStatMax="60" AbilityMax="5" HealthFactor="390" ManaFactor="153" WeaponFactor="86" ArmorFactor="75"/>
+		<XP Level="12" XP="18000" BaseStatMax="62" AbilityMax="6" HealthFactor="426" ManaFactor="157" WeaponFactor="90" ArmorFactor="80"/>
+		<XP Level="13" XP="24000" BaseStatMax="64" AbilityMax="6" HealthFactor="463" ManaFactor="161" WeaponFactor="93" ArmorFactor="85"/>
+		<XP Level="14" XP="31000" BaseStatMax="66" AbilityMax="6" HealthFactor="501" ManaFactor="165" WeaponFactor="96" ArmorFactor="90"/>
+		<XP Level="15" XP="39000" BaseStatMax="68" AbilityMax="7" HealthFactor="541" ManaFactor="169" WeaponFactor="100" ArmorFactor="100"/>
+		<XP Level="16" XP="48000" BaseStatMax="70" AbilityMax="7" HealthFactor="583" ManaFactor="173" WeaponFactor="110" ArmorFactor="110"/>
+		<XP Level="17" XP="58000" BaseStatMax="72" AbilityMax="8" HealthFactor="627" ManaFactor="177" WeaponFactor="120" ArmorFactor="114"/>
+		<XP Level="18" XP="69000" BaseStatMax="74" AbilityMax="8" HealthFactor="673" ManaFactor="181" WeaponFactor="130" ArmorFactor="120"/>
+		<XP Level="19" XP="81000" BaseStatMax="76" AbilityMax="8" HealthFactor="720" ManaFactor="184" WeaponFactor="140" ArmorFactor="125"/>
+		<XP Level="20" XP="94000" BaseStatMax="78" AbilityMax="9" HealthFactor="770" ManaFactor="188" WeaponFactor="150" ArmorFactor="135"/>
+		<XP Level="21" XP="108000" BaseStatMax="80" AbilityMax="9" HealthFactor="821" ManaFactor="192" WeaponFactor="155" ArmorFactor="140"/>
+		<XP Level="22" XP="123000" BaseStatMax="82" AbilityMax="10" HealthFactor="875" ManaFactor="196" WeaponFactor="160" ArmorFactor="145"/>
+		<XP Level="23" XP="139000" BaseStatMax="84" AbilityMax="10" HealthFactor="931" ManaFactor="200" WeaponFactor="165" ArmorFactor="150"/>
+		<XP Level="24" XP="156000" BaseStatMax="86" AbilityMax="10" HealthFactor="989" ManaFactor="204" WeaponFactor="170" ArmorFactor="155"/>
+		<XP Level="25" XP="175000" BaseStatMax="88" AbilityMax="11" HealthFactor="1050" ManaFactor="207" WeaponFactor="175" ArmorFactor="160"/>
+		<XP Level="26" XP="200000" BaseStatMax="90" AbilityMax="11" HealthFactor="1113" ManaFactor="211" WeaponFactor="180" ArmorFactor="165"/>
+		<XP Level="27" XP="230000" BaseStatMax="92" AbilityMax="11" HealthFactor="1178" ManaFactor="215" WeaponFactor="185" ArmorFactor="170"/>
+		<XP Level="28" XP="265000" BaseStatMax="94" AbilityMax="12" HealthFactor="1246" ManaFactor="219" WeaponFactor="190" ArmorFactor="175"/>
+		<XP Level="29" XP="305000" BaseStatMax="96" AbilityMax="12" HealthFactor="1316" ManaFactor="222" WeaponFactor="195" ArmorFactor="180"/>
+		<XP Level="30" XP="350000" BaseStatMax="98" AbilityMax="12" HealthFactor="1390" ManaFactor="226" WeaponFactor="200" ArmorFactor="185"/>
+		<XP Level="31" XP="400000" BaseStatMax="100" AbilityMax="13" HealthFactor="1467" ManaFactor="230" WeaponFactor="204" ArmorFactor="190"/>
+		<XP Level="32" XP="455000" BaseStatMax="102" AbilityMax="13" HealthFactor="1547" ManaFactor="234" WeaponFactor="210" ArmorFactor="195"/>
+		<XP Level="33" XP="515000" BaseStatMax="104" AbilityMax="14" HealthFactor="1630" ManaFactor="238" WeaponFactor="215" ArmorFactor="200"/>
+		<XP Level="34" XP="580000" BaseStatMax="106" AbilityMax="14" HealthFactor="1716" ManaFactor="242" WeaponFactor="220" ArmorFactor="204"/>
+		<XP Level="35" XP="650000" BaseStatMax="108" AbilityMax="14" HealthFactor="1805" ManaFactor="246" WeaponFactor="225" ArmorFactor="210"/>
+		<XP Level="36" XP="725000" BaseStatMax="110" AbilityMax="15" HealthFactor="1897" ManaFactor="250" WeaponFactor="229" ArmorFactor="215"/>
+		<XP Level="37" XP="805000" BaseStatMax="112" AbilityMax="15" HealthFactor="1992" ManaFactor="254" WeaponFactor="240" ArmorFactor="220"/>
+		<XP Level="38" XP="890000" BaseStatMax="114" AbilityMax="16" HealthFactor="2090" ManaFactor="258" WeaponFactor="250" ArmorFactor="225"/>
+		<XP Level="39" XP="980000" BaseStatMax="116" AbilityMax="16" HealthFactor="2191" ManaFactor="262" WeaponFactor="260" ArmorFactor="229"/>
+		<XP Level="40" XP="1075000" BaseStatMax="118" AbilityMax="16" HealthFactor="2295" ManaFactor="266" WeaponFactor="270" ArmorFactor="235"/>
+		<XP Level="41" XP="1175000" BaseStatMax="120" AbilityMax="17" HealthFactor="2402" ManaFactor="270" WeaponFactor="280" ArmorFactor="240"/>
+		<XP Level="42" XP="1280000" BaseStatMax="122" AbilityMax="17" HealthFactor="2512" ManaFactor="274" WeaponFactor="290" ArmorFactor="245"/>
+		<XP Level="43" XP="1390000" BaseStatMax="124" AbilityMax="18" HealthFactor="2625" ManaFactor="278" WeaponFactor="300" ArmorFactor="250"/>
+		<XP Level="44" XP="1505000" BaseStatMax="126" AbilityMax="18" HealthFactor="2741" ManaFactor="292" WeaponFactor="310" ArmorFactor="254"/>
+		<XP Level="45" XP="1625000" BaseStatMax="128" AbilityMax="18" HealthFactor="2860" ManaFactor="296" WeaponFactor="315" ArmorFactor="300"/>
+		<XP Level="46" XP="1880000" BaseStatMax="130" AbilityMax="19" HealthFactor="2982" ManaFactor="300" WeaponFactor="320" ArmorFactor="310"/>
+		<XP Level="47" XP="2155000" BaseStatMax="132" AbilityMax="19" HealthFactor="3107" ManaFactor="304" WeaponFactor="325" ArmorFactor="320"/>
+		<XP Level="48" XP="2450000" BaseStatMax="134" AbilityMax="20" HealthFactor="3235" ManaFactor="308" WeaponFactor="330" ArmorFactor="330"/>
+		<XP Level="49" XP="2755000" BaseStatMax="136" AbilityMax="20" HealthFactor="3366" ManaFactor="312" WeaponFactor="340" ArmorFactor="340"/>
+		<XP Level="50" XP="3070000" BaseStatMax="138" AbilityMax="20" HealthFactor="3500" ManaFactor="316" WeaponFactor="350" ArmorFactor="350"/>
+		<XP Level="51" XP="9999999" BaseStatMax="138" AbilityMax="20" HealthFactor="3500" ManaFactor="316" WeaponFactor="350" ArmorFactor="350"/>
+	</XPTable>
+</XMLChunk>

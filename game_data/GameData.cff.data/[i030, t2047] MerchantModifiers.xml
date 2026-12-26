@@ -1,0 +1,1017 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2047" SubType="0" Flags="0" Version="1">
+	<MerchantModifiers>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="2" ItemCategory="1" PriceModifier="90"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="2" ItemCategory="4" PriceModifier="90"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="2" ItemCategory="6" PriceModifier="90"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="2" ItemCategory="7" PriceModifier="90"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="2" ItemCategory="10" PriceModifier="90"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="3" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="3" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="3" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="3" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="3" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="4" ItemCategory="1" PriceModifier="98"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="4" ItemCategory="4" PriceModifier="98"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="4" ItemCategory="6" PriceModifier="98"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="4" ItemCategory="7" PriceModifier="98"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="4" ItemCategory="10" PriceModifier="98"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="5" ItemCategory="1" PriceModifier="98"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="5" ItemCategory="4" PriceModifier="98"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="5" ItemCategory="6" PriceModifier="98"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="5" ItemCategory="7" PriceModifier="98"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="5" ItemCategory="10" PriceModifier="98"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="6" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="6" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="6" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="6" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="6" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="7" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="7" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="7" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="7" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="7" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="8" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="8" ItemCategory="4" PriceModifier="118"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="8" ItemCategory="6" PriceModifier="105"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="8" ItemCategory="7" PriceModifier="105"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="8" ItemCategory="10" PriceModifier="105"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="9" ItemCategory="1" PriceModifier="98"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="9" ItemCategory="4" PriceModifier="98"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="9" ItemCategory="6" PriceModifier="98"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="9" ItemCategory="7" PriceModifier="98"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="9" ItemCategory="10" PriceModifier="98"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="10" ItemCategory="1" PriceModifier="112"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="10" ItemCategory="4" PriceModifier="112"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="10" ItemCategory="6" PriceModifier="112"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="10" ItemCategory="7" PriceModifier="112"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="10" ItemCategory="10" PriceModifier="112"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="11" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="11" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="11" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="11" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="11" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="12" ItemCategory="1" PriceModifier="102"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="12" ItemCategory="4" PriceModifier="102"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="12" ItemCategory="6" PriceModifier="102"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="12" ItemCategory="7" PriceModifier="102"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="12" ItemCategory="10" PriceModifier="102"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="13" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="13" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="13" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="13" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="13" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="14" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="14" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="14" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="14" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="14" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="15" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="15" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="15" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="15" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="15" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="16" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="16" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="16" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="16" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="16" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="17" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="17" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="17" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="17" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="17" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="18" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="18" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="18" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="18" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="18" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="19" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="19" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="19" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="19" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="19" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="20" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="20" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="20" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="20" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="20" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="21" ItemCategory="1" PriceModifier="102"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="21" ItemCategory="4" PriceModifier="102"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="21" ItemCategory="6" PriceModifier="102"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="21" ItemCategory="7" PriceModifier="102"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="21" ItemCategory="10" PriceModifier="102"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="22" ItemCategory="1" PriceModifier="103"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="22" ItemCategory="4" PriceModifier="103"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="22" ItemCategory="6" PriceModifier="103"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="22" ItemCategory="7" PriceModifier="103"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="22" ItemCategory="10" PriceModifier="103"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="23" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="23" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="23" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="23" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="23" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="24" ItemCategory="1" PriceModifier="108"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="24" ItemCategory="4" PriceModifier="105"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="24" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="24" ItemCategory="7" PriceModifier="105"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="24" ItemCategory="10" PriceModifier="109"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="25" ItemCategory="1" PriceModifier="114"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="25" ItemCategory="4" PriceModifier="118"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="25" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="25" ItemCategory="7" PriceModifier="112"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="25" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="26" ItemCategory="1" PriceModifier="85"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="26" ItemCategory="4" PriceModifier="85"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="26" ItemCategory="6" PriceModifier="85"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="26" ItemCategory="7" PriceModifier="85"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="26" ItemCategory="10" PriceModifier="85"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="27" ItemCategory="1" PriceModifier="85"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="27" ItemCategory="4" PriceModifier="85"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="27" ItemCategory="6" PriceModifier="85"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="27" ItemCategory="7" PriceModifier="85"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="27" ItemCategory="10" PriceModifier="85"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="28" ItemCategory="1" PriceModifier="120"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="28" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="28" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="28" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="28" ItemCategory="10" PriceModifier="120"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="29" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="29" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="29" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="29" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="29" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="30" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="30" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="30" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="30" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="30" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="31" ItemCategory="1" PriceModifier="105"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="31" ItemCategory="4" PriceModifier="105"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="31" ItemCategory="6" PriceModifier="105"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="31" ItemCategory="7" PriceModifier="105"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="31" ItemCategory="10" PriceModifier="105"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="32" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="32" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="32" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="32" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="32" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="33" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="33" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="33" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="33" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="33" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="34" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="34" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="34" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="34" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="34" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="35" ItemCategory="1" PriceModifier="102"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="35" ItemCategory="4" PriceModifier="102"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="35" ItemCategory="6" PriceModifier="102"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="35" ItemCategory="7" PriceModifier="102"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="35" ItemCategory="10" PriceModifier="102"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="36" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="36" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="36" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="36" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="36" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="37" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="37" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="37" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="37" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="37" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="38" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="38" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="38" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="38" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="38" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="39" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="39" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="39" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="39" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="39" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="40" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="40" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="40" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="40" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="40" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="41" ItemCategory="1" PriceModifier="90"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="41" ItemCategory="4" PriceModifier="90"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="41" ItemCategory="6" PriceModifier="90"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="41" ItemCategory="7" PriceModifier="90"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="41" ItemCategory="10" PriceModifier="90"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="42" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="42" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="42" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="42" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="42" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="43" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="43" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="43" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="43" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="43" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="44" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="44" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="44" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="44" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="44" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="45" ItemCategory="1" PriceModifier="103"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="45" ItemCategory="4" PriceModifier="103"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="45" ItemCategory="6" PriceModifier="103"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="45" ItemCategory="7" PriceModifier="103"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="45" ItemCategory="10" PriceModifier="103"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="46" ItemCategory="1" PriceModifier="103"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="46" ItemCategory="4" PriceModifier="103"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="46" ItemCategory="6" PriceModifier="103"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="46" ItemCategory="7" PriceModifier="103"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="46" ItemCategory="10" PriceModifier="103"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="47" ItemCategory="1" PriceModifier="125"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="47" ItemCategory="4" PriceModifier="125"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="47" ItemCategory="6" PriceModifier="125"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="47" ItemCategory="7" PriceModifier="125"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="47" ItemCategory="10" PriceModifier="125"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="48" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="48" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="48" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="48" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="48" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="49" ItemCategory="1" PriceModifier="120"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="49" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="49" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="49" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="49" ItemCategory="10" PriceModifier="120"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="50" ItemCategory="1" PriceModifier="120"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="50" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="50" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="50" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="50" ItemCategory="10" PriceModifier="120"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="51" ItemCategory="1" PriceModifier="120"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="51" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="51" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="51" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="51" ItemCategory="10" PriceModifier="120"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="52" ItemCategory="1" PriceModifier="107"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="52" ItemCategory="4" PriceModifier="107"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="52" ItemCategory="6" PriceModifier="107"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="52" ItemCategory="7" PriceModifier="107"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="52" ItemCategory="10" PriceModifier="107"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="53" ItemCategory="1" PriceModifier="90"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="53" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="53" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="53" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="53" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="54" ItemCategory="1" PriceModifier="90"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="54" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="54" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="54" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="54" ItemCategory="10" PriceModifier="90"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="55" ItemCategory="1" PriceModifier="90"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="55" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="55" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="55" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="55" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="56" ItemCategory="1" PriceModifier="105"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="56" ItemCategory="4" PriceModifier="105"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="56" ItemCategory="6" PriceModifier="105"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="56" ItemCategory="7" PriceModifier="105"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="56" ItemCategory="10" PriceModifier="105"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="57" ItemCategory="1" PriceModifier="103"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="57" ItemCategory="4" PriceModifier="103"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="57" ItemCategory="6" PriceModifier="103"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="57" ItemCategory="7" PriceModifier="103"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="57" ItemCategory="10" PriceModifier="103"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="58" ItemCategory="1" PriceModifier="104"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="58" ItemCategory="4" PriceModifier="104"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="58" ItemCategory="6" PriceModifier="104"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="58" ItemCategory="7" PriceModifier="104"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="58" ItemCategory="10" PriceModifier="104"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="59" ItemCategory="1" PriceModifier="85"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="59" ItemCategory="4" PriceModifier="85"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="59" ItemCategory="6" PriceModifier="85"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="59" ItemCategory="7" PriceModifier="85"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="59" ItemCategory="10" PriceModifier="85"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="60" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="60" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="60" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="60" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="60" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="61" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="61" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="61" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="61" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="61" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="62" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="62" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="62" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="62" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="62" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="63" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="63" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="63" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="63" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="63" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="64" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="64" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="64" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="64" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="64" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="65" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="65" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="65" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="65" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="65" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="66" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="66" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="66" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="66" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="66" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="67" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="67" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="67" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="67" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="67" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="68" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="68" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="68" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="68" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="68" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="69" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="69" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="69" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="69" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="69" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="70" ItemCategory="1" PriceModifier="107"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="70" ItemCategory="4" PriceModifier="107"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="70" ItemCategory="6" PriceModifier="107"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="70" ItemCategory="7" PriceModifier="107"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="70" ItemCategory="10" PriceModifier="107"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="71" ItemCategory="1" PriceModifier="107"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="71" ItemCategory="4" PriceModifier="107"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="71" ItemCategory="6" PriceModifier="107"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="71" ItemCategory="7" PriceModifier="107"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="71" ItemCategory="10" PriceModifier="107"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="72" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="72" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="72" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="72" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="72" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="73" ItemCategory="1" PriceModifier="105"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="73" ItemCategory="4" PriceModifier="105"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="73" ItemCategory="6" PriceModifier="105"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="73" ItemCategory="7" PriceModifier="105"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="73" ItemCategory="10" PriceModifier="105"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="76" ItemCategory="1" PriceModifier="110"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="76" ItemCategory="4" PriceModifier="110"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="76" ItemCategory="6" PriceModifier="110"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="76" ItemCategory="7" PriceModifier="110"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="76" ItemCategory="10" PriceModifier="110"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="77" ItemCategory="1" PriceModifier="100"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="77" ItemCategory="4" PriceModifier="100"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="77" ItemCategory="6" PriceModifier="100"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="77" ItemCategory="7" PriceModifier="100"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="77" ItemCategory="10" PriceModifier="100"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="81" ItemCategory="1" PriceModifier="105"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="81" ItemCategory="4" PriceModifier="105"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="81" ItemCategory="6" PriceModifier="105"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="81" ItemCategory="7" PriceModifier="105"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="81" ItemCategory="10" PriceModifier="105"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="82" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="82" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="82" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="82" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="82" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="83" ItemCategory="1" PriceModifier="85"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="83" ItemCategory="4" PriceModifier="85"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="83" ItemCategory="6" PriceModifier="85"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="83" ItemCategory="7" PriceModifier="85"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="83" ItemCategory="10" PriceModifier="85"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="85" ItemCategory="1" PriceModifier="107"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="85" ItemCategory="4" PriceModifier="107"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="85" ItemCategory="6" PriceModifier="107"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="85" ItemCategory="7" PriceModifier="107"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="85" ItemCategory="10" PriceModifier="107"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="86" ItemCategory="1" PriceModifier="115"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="86" ItemCategory="4" PriceModifier="115"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="86" ItemCategory="6" PriceModifier="115"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="86" ItemCategory="7" PriceModifier="115"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="86" ItemCategory="10" PriceModifier="115"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="110" ItemCategory="1" PriceModifier="118"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="110" ItemCategory="4" PriceModifier="118"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="110" ItemCategory="6" PriceModifier="118"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="110" ItemCategory="7" PriceModifier="118"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="110" ItemCategory="10" PriceModifier="118"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="111" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="111" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="111" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="111" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="111" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="112" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="112" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="112" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="112" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="112" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="113" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="113" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="113" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="113" ItemCategory="7" PriceModifier="136"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="113" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="114" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="114" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="114" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="114" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="114" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="115" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="115" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="115" ItemCategory="6" PriceModifier="125"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="115" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="115" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="116" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="116" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="116" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="116" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="116" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="117" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="117" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="117" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="117" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="117" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="118" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="118" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="118" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="118" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="118" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="119" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="119" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="119" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="119" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="119" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="120" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="120" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="120" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="120" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="120" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="121" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="121" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="121" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="121" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="121" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="122" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="122" ItemCategory="4" PriceModifier="135"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="122" ItemCategory="6" PriceModifier="135"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="122" ItemCategory="7" PriceModifier="135"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="122" ItemCategory="10" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="123" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="124" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="125" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="126" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="127" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="128" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="129" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="130" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="131" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="132" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="133" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="134" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="135" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="136" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="137" ItemCategory="1" PriceModifier="135"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="183" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="183" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="183" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="183" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="183" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="184" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="184" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="184" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="184" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="184" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="185" ItemCategory="1" PriceModifier="95"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="185" ItemCategory="4" PriceModifier="95"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="185" ItemCategory="6" PriceModifier="95"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="185" ItemCategory="7" PriceModifier="95"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="185" ItemCategory="10" PriceModifier="95"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="186" ItemCategory="1" PriceModifier="82"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="186" ItemCategory="4" PriceModifier="82"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="186" ItemCategory="6" PriceModifier="82"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="186" ItemCategory="7" PriceModifier="82"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="186" ItemCategory="10" PriceModifier="82"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="187" ItemCategory="1" PriceModifier="82"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="187" ItemCategory="4" PriceModifier="82"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="187" ItemCategory="6" PriceModifier="82"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="187" ItemCategory="7" PriceModifier="82"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="187" ItemCategory="10" PriceModifier="82"/>
+		<!--Item category: Equipment-->
+		<MerchantModifier MerchantID="193" ItemCategory="1" PriceModifier="120"/>
+		<!--Item category: Scroll-->
+		<MerchantModifier MerchantID="193" ItemCategory="4" PriceModifier="120"/>
+		<!--Item category: UnitPlan-->
+		<MerchantModifier MerchantID="193" ItemCategory="6" PriceModifier="120"/>
+		<!--Item category: BuildingPlan-->
+		<MerchantModifier MerchantID="193" ItemCategory="7" PriceModifier="120"/>
+		<!--Item category: Misc-->
+		<MerchantModifier MerchantID="193" ItemCategory="10" PriceModifier="120"/>
+	</MerchantModifiers>
+</XMLChunk>

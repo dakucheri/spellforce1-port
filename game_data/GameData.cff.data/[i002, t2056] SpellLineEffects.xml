@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2056" SubType="0" Flags="0" Version="1">
+	<SpellLineEffects>
+		<!--Count is needed for the for the SQL DB (to establish 1:n relationship). Not used in the game.-->
+		<!--SpellLine: FireBurst-->
+		<SpellLineEffect SpellLine="1" Type="1" Count="1" Effect="1"/>
+		<!--SpellLine: FireBurst-->
+		<SpellLineEffect SpellLine="1" Type="1" Count="2" Effect="2"/>
+	</SpellLineEffects>
+</XMLChunk>

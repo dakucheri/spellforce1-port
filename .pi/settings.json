@@ -1,0 +1,9 @@
+{
+  "worktreeInit": {
+    "gate": "false",
+    "run": {
+      "type": "script",
+      "command": "true"
+    }
+  }
+}

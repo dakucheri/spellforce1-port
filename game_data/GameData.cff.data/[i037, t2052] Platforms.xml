@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2052" SubType="0" Flags="0" Version="2">
+	<Platforms>
+		<!--The length of the File name is fixed at 64!-->
+		<!--StringID: The dragon stones feed on Aryn's power and draw the dragon's blood like moths to a light.-->
+		<Platform PlatformID="1" Type="1" StringID="18345" Filename="Campaign\001_liannon"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="2" Type="1" StringID="0" Filename="Campaign\002_eloni"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="3" Type="0" StringID="0" Filename="gestrichen\002NP_stormcleaver_rocks"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="4" Type="1" StringID="0" Filename="Campaign\003_leafshade"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="5" Type="1" StringID="0" Filename="Campaign\004_the_shiel"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="6" Type="1" StringID="0" Filename="Campaign\005_wildland_pass"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="7" Type="1" StringID="0" Filename="Campaign\006_icegate_marsh"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="9" Type="1" StringID="0" Filename="Campaign\007_northern_windwalls"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="10" Type="1" StringID="0" Filename="Campaign\008_southern_windwalls"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="11" Type="1" StringID="0" Filename="Campaign\008NP_stoneblade_mountain"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="12" Type="1" StringID="0" Filename="Campaign\009_greydusk_vale"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="13" Type="1" StringID="0" Filename="gestrichen\010_circle_of_fate"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="15" Type="1" StringID="0" Filename="Campaign\012_howling_mounds"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="16" Type="1" StringID="0" Filename="Campaign\013_whisper"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="17" Type="1" StringID="0" Filename="Campaign\014_the_godwall"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="19" Type="1" StringID="0" Filename="Campaign\016_mulandir"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="21" Type="1" StringID="0" Filename="Campaign\018_farlorns_hope"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="22" Type="0" StringID="0" Filename="gestrichen\018NP_wildfire_hills"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="23" Type="1" StringID="0" Filename="Campaign\019_the_rift"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="24" Type="1" StringID="0" Filename="gestrichen\020_blazing_stones"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="25" Type="1" StringID="0" Filename="Campaign\021_southern_godmark"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="26" Type="1" StringID="0" Filename="gestrichen\022_fastholme_south"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="27" Type="1" StringID="0" Filename="Campaign\023_nightwhisper_dale"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="29" Type="1" StringID="0" Filename="gestrichen\024_iron_fields"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="30" Type="1" StringID="0" Filename="Campaign\025_breathing_forest"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="32" Type="1" StringID="0" Filename="Campaign\027_sharrowdale"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="33" Type="1" StringID="0" Filename="gestrichen\028_obsidian_mountain"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="34" Type="1" StringID="0" Filename="test\testwithgoods"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="59" Type="0" StringID="0" Filename="test\!!!!0000 Klaus_Monument"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="60" Type="0" StringID="0" Filename="test\_cebit_002_eloni"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="61" Type="0" StringID="0" Filename="test\_greydusk_vale_presse_special"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="62" Type="0" StringID="0" Filename="test\_test_aiscript"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="63" Type="1" StringID="0" Filename="Campaign\000_Greyfell"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="64" Type="0" StringID="0" Filename="DEMONLORD_TESTMAP"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="65" Type="0" StringID="0" Filename="Lan\High_Frontier"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="66" Type="0" StringID="0" Filename="Lan\Ashvale"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="67" Type="0" StringID="0" Filename="Lan\Dunhan_Glades"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="68" Type="0" StringID="0" Filename="Lan\Whisperling_Swamps"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="69" Type="0" StringID="0" Filename="Lan\Winddancer_Hills"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="70" Type="0" StringID="0" Filename="Lan\Iron_Fields"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="71" Type="0" StringID="0" Filename="Lan\Circle_Of_Fate"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="72" Type="0" StringID="0" Filename="Lan\Glitter_Pass"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="73" Type="0" StringID="0" Filename="Lan\The_Green_Sea"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="74" Type="0" StringID="0" Filename="Lan\The_Pit"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="75" Type="0" StringID="0" Filename="Lan\Winterlight_Peak"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="76" Type="0" StringID="0" Filename="test\!goodguys"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="77" Type="1" StringID="0" Filename="test\!scripttest"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="78" Type="0" StringID="0" Filename="Campaign\tutorial"/>
+		<!--StringID: <No String ID>-->
+		<Platform PlatformID="79" Type="0" StringID="0" Filename="test\!scripttest2"/>
+		<!--StringID: benchmark-->
+		<Platform PlatformID="80" Type="0" StringID="25912" Filename="test\benchmark"/>
+		<!--StringID: Winterlight Peak Special-->
+		<Platform PlatformID="81" Type="0" StringID="27185" Filename="Lan\Winterlight_Peak_Special"/>
+		<!--StringID: CoOp-Test-->
+		<Platform PlatformID="83" Type="0" StringID="28067" Filename="Lan\ashvale_test.map"/>
+		<!--StringID: cutscenetest-->
+		<Platform PlatformID="84" Type="0" StringID="37181" Filename="test\cutscenetest"/>
+		<!--StringID: festungtest-->
+		<Platform PlatformID="85" Type="0" StringID="37241" Filename="test\Festung"/>
+		<!--StringID: Karawane-->
+		<Platform PlatformID="86" Type="0" StringID="41739" Filename="test\Karawane"/>
+		<!--StringID: -->
+		<Platform PlatformID="87" Type="0" StringID="32115" Filename="test\Special_Capture_And_Hold_Uni"/>
+		<!--StringID: -->
+		<Platform PlatformID="88" Type="0" StringID="32115" Filename="test\Special_Capture_And_Hold_Res"/>
+		<!--StringID: Add-On Map00-->
+		<Platform PlatformID="100" Type="1" StringID="27713" Filename="nix"/>
+		<!--StringID: Add-On Map01-->
+		<Platform PlatformID="101" Type="1" StringID="27714" Filename="Campaign2\P101_Mirraw_Thur"/>
+		<!--StringID: Add-On Map02-->
+		<Platform PlatformID="102" Type="1" StringID="27715" Filename="Campaign2\P102_Stormcleaver_Rocks"/>
+		<!--StringID: Add-On Map03-->
+		<Platform PlatformID="103" Type="1" StringID="27716" Filename="Campaign2\P103_Echo_Swamps"/>
+		<!--StringID: Add-On Map04-->
+		<Platform PlatformID="104" Type="1" StringID="27717" Filename="Campaign2\P104_Frostfall"/>
+		<!--StringID: Add-On Map05-->
+		<Platform PlatformID="105" Type="1" StringID="27718" Filename="Campaign2\P105_Tirganach"/>
+		<!--StringID: Add-On Map07-->
+		<Platform PlatformID="107" Type="1" StringID="27720" Filename="Campaign2\P107_Winterdeep"/>
+		<!--StringID: Add-On Map08-->
+		<Platform PlatformID="108" Type="1" StringID="27721" Filename="Campaign2\P108_Fastholme"/>
+		<!--StringID: Add-On Map09-->
+		<Platform PlatformID="109" Type="1" StringID="27722" Filename="Campaign2\P109_Nevershade_Frontier"/>
+		<!--StringID: Add-On Map10-->
+		<Platform PlatformID="110" Type="1" StringID="27723" Filename="Campaign2\P110_Shaldun"/>
+		<!--StringID: Add-On Map11-->
+		<Platform PlatformID="111" Type="1" StringID="27724" Filename="Campaign2\P111_Firefangs"/>
+		<!--StringID: Add-On Map13-->
+		<Platform PlatformID="113" Type="1" StringID="27726" Filename="Campaign2\P113_The_Abyss"/>
+		<!--StringID: Add-On Map15-->
+		<Platform PlatformID="115" Type="1" StringID="27728" Filename="Campaign2\P115_Frostweaver_Rift"/>
+		<!--StringID: Add-On Map16-->
+		<Platform PlatformID="116" Type="0" StringID="27729" Filename="test\Arena"/>
+		<!--StringID: Add-On Map17-->
+		<Platform PlatformID="117" Type="0" StringID="27730" Filename="mission\From_1_to_30"/>
+		<!--StringID: Add-On Map18-->
+		<Platform PlatformID="118" Type="0" StringID="27731" Filename="mission\Survival"/>
+		<!--StringID: Add-On Map19-->
+		<Platform PlatformID="119" Type="0" StringID="27732" Filename="mission\Race_of_the_Titans"/>
+		<!--StringID: Add-On Map20-->
+		<Platform PlatformID="120" Type="0" StringID="27733" Filename="Add-On Map20"/>
+		<!--StringID: Add-On Map21-->
+		<Platform PlatformID="121" Type="0" StringID="27734" Filename="Add-On Map21"/>
+		<!--StringID: Add-On Map22-->
+		<Platform PlatformID="122" Type="0" StringID="27735" Filename="Add-On Map22"/>
+		<!--StringID: Add-On Map23-->
+		<Platform PlatformID="123" Type="0" StringID="27736" Filename="Add-On Map23"/>
+		<!--StringID: Add-On Map24-->
+		<Platform PlatformID="124" Type="0" StringID="27737" Filename="Add-On Map24"/>
+		<!--StringID: Add-On Map25-->
+		<Platform PlatformID="125" Type="0" StringID="27738" Filename="Add-On Map25"/>
+		<!--StringID: Add-On Map26-->
+		<Platform PlatformID="126" Type="0" StringID="27739" Filename="Add-On Map26"/>
+		<!--StringID: Add-On Map27-->
+		<Platform PlatformID="127" Type="0" StringID="27740" Filename="Add-On Map27"/>
+		<!--StringID: Add-On Map28-->
+		<Platform PlatformID="128" Type="0" StringID="27741" Filename="Add-On Map28"/>
+		<!--StringID: Add-On Map29-->
+		<Platform PlatformID="129" Type="0" StringID="27742" Filename="Add-On Map29"/>
+		<!--StringID: -->
+		<Platform PlatformID="200" Type="1" StringID="37291" Filename="Campaign3\P200_Colosseum"/>
+		<!--StringID: -->
+		<Platform PlatformID="201" Type="1" StringID="37291" Filename="Campaign3\P201_Blackwater_Coast"/>
+		<!--StringID: -->
+		<Platform PlatformID="202" Type="1" StringID="37291" Filename="Campaign3\P202_City_Of_Souls"/>
+		<!--StringID: -->
+		<Platform PlatformID="203" Type="1" StringID="37291" Filename="Campaign3\P203_Onyx_Shores"/>
+		<!--StringID: -->
+		<Platform PlatformID="204" Type="1" StringID="37291" Filename="Campaign3\P204_Empyria"/>
+		<!--StringID: -->
+		<Platform PlatformID="205" Type="1" StringID="37291" Filename="Campaign3\P205_Dryad_Cove"/>
+		<!--StringID: -->
+		<Platform PlatformID="206" Type="1" StringID="37291" Filename="Campaign3\P206_Red_Wastes"/>
+		<!--StringID: -->
+		<Platform PlatformID="207" Type="1" StringID="37291" Filename="Campaign3\P207_Raven_Pass"/>
+		<!--StringID: -->
+		<Platform PlatformID="208" Type="1" StringID="37291" Filename="Campaign3\P208_Blazing_Stones"/>
+		<!--StringID: -->
+		<Platform PlatformID="209" Type="1" StringID="37291" Filename="Campaign3\P209_Kathai"/>
+		<!--StringID: -->
+		<Platform PlatformID="210" Type="1" StringID="37291" Filename="Campaign3\P210_The_Clockwork_Crypts"/>
+		<!--StringID: -->
+		<Platform PlatformID="211" Type="1" StringID="37291" Filename="Campaign3\P211_Darkwind_Keep"/>
+		<!--StringID: -->
+		<Platform PlatformID="212" Type="1" StringID="37291" Filename="Campaign3\P212_The_Gorge"/>
+		<!--StringID: -->
+		<Platform PlatformID="213" Type="1" StringID="37291" Filename="Campaign3\P213_The_Bone_Temple"/>
+		<!--StringID: Add-On Coop Map09-->
+		<Platform PlatformID="309" Type="0" StringID="27754" Filename="LanFreeGame\Marketplace"/>
+		<!--StringID: Questgiver Map-->
+		<Platform PlatformID="310" Type="0" StringID="41445" Filename="LanFreeGame\Questplace"/>
+		<!--StringID: letzte reservierte Map ab hier wieder freie ID Ver-->
+		<Platform PlatformID="499" Type="0" StringID="27759" Filename="letzte reservierte Map ab hier wieder freie ID Vergabe"/>
+		<Platform PlatformID="500" Type="0" StringID="18242" Filename="Lan\CoopTest"/>
+		<!--StringID: FGExit-->
+		<Platform PlatformID="501" Type="0" StringID="31776" Filename="FGExit"/>
+		<!--StringID: Jarim the blind monk-->
+		<Platform PlatformID="502" Type="1" StringID="32112" Filename="test\!sf2_speedtest"/>
+	</Platforms>
+</XMLChunk>

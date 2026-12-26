@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2063" SubType="0" Flags="0" Version="1">
+	<WeaponTypes>
+		<!--StringID: defaultweapontype-->
+		<WeaponType ID="1" StringID="2209" Sharpness="50"/>
+		<!--StringID: WeaponType Hand-->
+		<WeaponType ID="2" StringID="2317" Sharpness="0"/>
+		<!--StringID: WeaponType 1HDagger-->
+		<WeaponType ID="3" StringID="2318" Sharpness="100"/>
+		<!--StringID: WeaponType 1HSword-->
+		<WeaponType ID="4" StringID="2319" Sharpness="80"/>
+		<!--StringID: WeaponType 1HAxe-->
+		<WeaponType ID="5" StringID="2320" Sharpness="50"/>
+		<!--StringID: WeaponType 1HMaceSpiky-->
+		<WeaponType ID="6" StringID="2321" Sharpness="20"/>
+		<!--StringID: WeaponType 1HHammer-->
+		<WeaponType ID="7" StringID="2322" Sharpness="0"/>
+		<!--StringID: WeaponType 1HStaff-->
+		<WeaponType ID="8" StringID="2323" Sharpness="15"/>
+		<!--StringID: WeaponType 2HSword-->
+		<WeaponType ID="9" StringID="2324" Sharpness="70"/>
+		<!--StringID: WeaponType 2HAxe-->
+		<WeaponType ID="10" StringID="2325" Sharpness="40"/>
+		<!--StringID: WeaponType 2HMace-->
+		<WeaponType ID="11" StringID="2326" Sharpness="10"/>
+		<!--StringID: WeaponType 2HHammer-->
+		<WeaponType ID="12" StringID="2327" Sharpness="0"/>
+		<!--StringID: WeaponType 2HStaff-->
+		<WeaponType ID="13" StringID="2328" Sharpness="15"/>
+		<!--StringID: WeaponType 2HSpear-->
+		<WeaponType ID="14" StringID="2329" Sharpness="90"/>
+		<!--StringID: WeaponType 2HHalberd-->
+		<WeaponType ID="15" StringID="2330" Sharpness="70"/>
+		<!--StringID: WeaponType 2HBow-->
+		<WeaponType ID="16" StringID="2331" Sharpness="100"/>
+		<!--StringID: WeaponType 2HCrossbow-->
+		<WeaponType ID="17" StringID="2332" Sharpness="80"/>
+		<!--StringID: WeaponType 1HMaceBlunt-->
+		<WeaponType ID="18" StringID="2333" Sharpness="0"/>
+		<!--StringID: WeaponType Claw-->
+		<WeaponType ID="19" StringID="8928" Sharpness="50"/>
+		<!--StringID: WeaponType Mouth-->
+		<WeaponType ID="20" StringID="12623" Sharpness="50"/>
+		<!--StringID: WeaponType StoneThrower-->
+		<WeaponType ID="21" StringID="13332" Sharpness="50"/>
+	</WeaponTypes>
+</XMLChunk>

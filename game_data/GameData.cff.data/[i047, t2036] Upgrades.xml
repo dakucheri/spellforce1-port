@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2036" SubType="0" Flags="0" Version="1">
+	<Upgrades>
+		<!--StringID: Human Titan-->
+		<Upgrade UpgradeID="1" BuildingID="3" StringID="21398" UIExtTTId="6767" ResFood="0" ResWood="0" ResStone="0" ResIron="500" ResLenya="0" ResAria="300" ResMithril="0" ProductionTime="120000" MeshName="ui_btn_unit_human_titan"/>
+		<!--StringID: Double Crossbow-->
+		<Upgrade UpgradeID="2" BuildingID="136" StringID="24159" UIExtTTId="6737" ResFood="0" ResWood="300" ResStone="0" ResIron="100" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_human_upgrade_doublecrossbow"/>
+		<!--StringID: Shockwave-->
+		<Upgrade UpgradeID="3" BuildingID="18" StringID="24160" UIExtTTId="6738" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="600" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_human_upgrade_shockwave"/>
+		<!--StringID: Clarity-->
+		<Upgrade UpgradeID="4" BuildingID="18" StringID="24161" UIExtTTId="6739" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="400" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_human_upgrade_clarity"/>
+		<!--StringID: Fire Blessing-->
+		<Upgrade UpgradeID="5" BuildingID="19" StringID="24162" UIExtTTId="6740" ResFood="0" ResWood="0" ResStone="0" ResIron="250" ResLenya="0" ResAria="250" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_human_upgrade_blessing_of_fire"/>
+		<!--StringID: Path of Light-->
+		<Upgrade UpgradeID="6" BuildingID="17" StringID="24163" UIExtTTId="6741" ResFood="0" ResWood="0" ResStone="0" ResIron="200" ResLenya="0" ResAria="100" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_human_upgrade_way_of_light"/>
+		<!--StringID: Elf Titan-->
+		<Upgrade UpgradeID="7" BuildingID="22" StringID="21406" UIExtTTId="6768" ResFood="0" ResWood="700" ResStone="0" ResIron="0" ResLenya="300" ResAria="0" ResMithril="0" ProductionTime="120000" MeshName="ui_btn_unit_elf_titan"/>
+		<!--StringID: Icestrike-->
+		<Upgrade UpgradeID="8" BuildingID="40" StringID="24164" UIExtTTId="6742" ResFood="0" ResWood="100" ResStone="0" ResIron="0" ResLenya="200" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_elf_upgrade_icestrike"/>
+		<!--StringID: Shield-->
+		<Upgrade UpgradeID="9" BuildingID="34" StringID="24165" UIExtTTId="6743" ResFood="0" ResWood="300" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_elf_upgrade_shield"/>
+		<!--StringID: Elen's Gift-->
+		<Upgrade UpgradeID="10" BuildingID="25" StringID="24166" UIExtTTId="6744" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="500" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_elf_upgrade_elens_gift"/>
+		<!--StringID: Frostshield-->
+		<Upgrade UpgradeID="11" BuildingID="30" StringID="24167" UIExtTTId="6745" ResFood="0" ResWood="0" ResStone="0" ResIron="100" ResLenya="300" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_elf_upgrade_frostguard"/>
+		<!--StringID: Aryn's Wrath-->
+		<Upgrade UpgradeID="12" BuildingID="30" StringID="24168" UIExtTTId="6746" ResFood="0" ResWood="0" ResStone="0" ResIron="100" ResLenya="300" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_elf_upgrade_aryns_wrath"/>
+		<!--StringID: Dwarf Titan-->
+		<Upgrade UpgradeID="13" BuildingID="43" StringID="21413" UIExtTTId="6769" ResFood="0" ResWood="0" ResStone="0" ResIron="500" ResLenya="0" ResAria="0" ResMithril="300" ProductionTime="120000" MeshName="ui_btn_unit_dwarf_titan"/>
+		<!--StringID: Willpower-->
+		<Upgrade UpgradeID="14" BuildingID="134" StringID="24169" UIExtTTId="6747" ResFood="0" ResWood="0" ResStone="0" ResIron="200" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_dwarf_upgrade_willpower"/>
+		<!--StringID: Throwing Hammer-->
+		<Upgrade UpgradeID="15" BuildingID="45" StringID="24170" UIExtTTId="6748" ResFood="0" ResWood="0" ResStone="0" ResIron="200" ResLenya="0" ResAria="0" ResMithril="200" ProductionTime="1000" MeshName="ui_btn_unit_dwarf_upgrade_throwing_hammer"/>
+		<!--StringID: Lightsilver-->
+		<Upgrade UpgradeID="16" BuildingID="135" StringID="24171" UIExtTTId="6749" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="400" ProductionTime="1000" MeshName="ui_btn_unit_dwarf_upgrade_truesilver"/>
+		<!--StringID: Whirlaxe-->
+		<Upgrade UpgradeID="17" BuildingID="53" StringID="24172" UIExtTTId="6750" ResFood="0" ResWood="0" ResStone="0" ResIron="100" ResLenya="0" ResAria="0" ResMithril="100" ProductionTime="1000" MeshName="ui_btn_unit_dwarf_upgrade_whirlaxe"/>
+		<!--StringID: Art of Construction-->
+		<Upgrade UpgradeID="18" BuildingID="46" StringID="24173" UIExtTTId="6751" ResFood="0" ResWood="0" ResStone="300" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_dwarf_upgrade_construction_mastery"/>
+		<!--StringID: Orc Titan-->
+		<Upgrade UpgradeID="19" BuildingID="60" StringID="24157" UIExtTTId="6770" ResFood="0" ResWood="0" ResStone="0" ResIron="400" ResLenya="400" ResAria="0" ResMithril="0" ProductionTime="120000" MeshName="ui_btn_unit_orc_titan"/>
+		<!--StringID: Glory of the Horde-->
+		<Upgrade UpgradeID="20" BuildingID="57" StringID="24174" UIExtTTId="6752" ResFood="0" ResWood="50" ResStone="0" ResIron="0" ResLenya="100" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_orc_upgrade_glory_horde"/>
+		<!--StringID: Scythspear-->
+		<Upgrade UpgradeID="21" BuildingID="68" StringID="24175" UIExtTTId="6753" ResFood="0" ResWood="0" ResStone="0" ResIron="200" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_orc_upgrade_scythespear"/>
+		<!--StringID: Firestorm-->
+		<Upgrade UpgradeID="22" BuildingID="72" StringID="24176" UIExtTTId="6754" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="300" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_orc_upgrade_firestorm"/>
+		<!--StringID: Viper Shield-->
+		<Upgrade UpgradeID="23" BuildingID="70" StringID="24177" UIExtTTId="6755" ResFood="0" ResWood="100" ResStone="0" ResIron="0" ResLenya="250" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_orc_upgrade_vipershield"/>
+		<!--StringID: Tunderstrike-->
+		<Upgrade UpgradeID="24" BuildingID="138" StringID="9267" UIExtTTId="6756" ResFood="0" ResWood="0" ResStone="0" ResIron="400" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_orc_upgrade_thunderstrike"/>
+		<!--StringID: Troll Titan-->
+		<Upgrade UpgradeID="25" BuildingID="76" StringID="21687" UIExtTTId="6772" ResFood="0" ResWood="700" ResStone="300" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="120000" MeshName="ui_btn_unit_troll_titan"/>
+		<!--StringID: Heavy Clubs-->
+		<Upgrade UpgradeID="26" BuildingID="83" StringID="24178" UIExtTTId="6757" ResFood="0" ResWood="300" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_troll_upgrade_heavy_clubs"/>
+		<!--StringID: Hail of Fire-->
+		<Upgrade UpgradeID="27" BuildingID="81" StringID="24179" UIExtTTId="6758" ResFood="0" ResWood="0" ResStone="400" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_troll_upgrade_hail_of_fire"/>
+		<!--StringID: Tunderstrike-->
+		<Upgrade UpgradeID="28" BuildingID="81" StringID="9267" UIExtTTId="6759" ResFood="0" ResWood="200" ResStone="300" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_troll_upgrade_thunderstrike"/>
+		<!--StringID: Chaos Weapons-->
+		<Upgrade UpgradeID="29" BuildingID="140" StringID="24180" UIExtTTId="6760" ResFood="0" ResWood="0" ResStone="0" ResIron="500" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_troll_upgrade_chaos_weapons"/>
+		<!--StringID: Way of the North-->
+		<Upgrade UpgradeID="30" BuildingID="139" StringID="24181" UIExtTTId="6761" ResFood="0" ResWood="0" ResStone="300" ResIron="400" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_troll_upgrade_way_of_north"/>
+		<!--StringID: Dark Elf Titan-->
+		<Upgrade UpgradeID="31" BuildingID="87" StringID="21693" UIExtTTId="6771" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="300" ResMithril="300" ProductionTime="120000" MeshName="ui_btn_unit_darkelf_titan"/>
+		<!--StringID: Dance of Death-->
+		<Upgrade UpgradeID="32" BuildingID="96" StringID="24182" UIExtTTId="6762" ResFood="0" ResWood="0" ResStone="0" ResIron="300" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_darkelf_upgrade_dance_of_death"/>
+		<!--StringID: Sinister Blessings-->
+		<Upgrade UpgradeID="33" BuildingID="56" StringID="24183" UIExtTTId="6763" ResFood="0" ResWood="0" ResStone="0" ResIron="100" ResLenya="0" ResAria="0" ResMithril="300" ProductionTime="1000" MeshName="ui_btn_unit_darkelf_upgrade_sinister_blessings"/>
+		<!--StringID: Nor's Calling-->
+		<Upgrade UpgradeID="34" BuildingID="98" StringID="24184" UIExtTTId="6764" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="500" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_darkelf_upgrade_nors_calling"/>
+		<!--StringID: Dark Bond-->
+		<Upgrade UpgradeID="35" BuildingID="133" StringID="24185" UIExtTTId="6765" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="200" ResMithril="400" ProductionTime="1000" MeshName="ui_btn_unit_darkelf_upgrade_dark_bond"/>
+		<!--StringID: Redemption-->
+		<Upgrade UpgradeID="36" BuildingID="104" StringID="24186" UIExtTTId="6766" ResFood="0" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="500" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_darkelf_upgrade_redemption"/>
+		<!--StringID: Darkwing Swarm-->
+		<Upgrade UpgradeID="37" BuildingID="197" StringID="47508" UIExtTTId="7478" ResFood="60" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="20000" MeshName="ui_btn_unit_darkelf_swarm_bat"/>
+		<!--StringID: Stone Rams-->
+		<Upgrade UpgradeID="38" BuildingID="198" StringID="38284" UIExtTTId="7480" ResFood="60" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="20000" MeshName="ui_btn_unit_dwarf_swarm_ram"/>
+		<!--StringID: Pixie Swarm-->
+		<Upgrade UpgradeID="39" BuildingID="199" StringID="47509" UIExtTTId="7477" ResFood="60" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="20000" MeshName="ui_btn_unit_elf_swarm_pixie"/>
+		<!--StringID: Bloodhound Group-->
+		<Upgrade UpgradeID="40" BuildingID="200" StringID="47513" UIExtTTId="7476" ResFood="60" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="20000" MeshName="ui_btn_unit_human_swarm_dog"/>
+		<!--StringID: War Boar Horde-->
+		<Upgrade UpgradeID="41" BuildingID="201" StringID="38287" UIExtTTId="7481" ResFood="60" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="20000" MeshName="ui_btn_unit_orc_swarm_wildboar"/>
+		<!--StringID: Ironbeak Swarm-->
+		<Upgrade UpgradeID="42" BuildingID="202" StringID="47512" UIExtTTId="7479" ResFood="60" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="20000" MeshName="ui_btn_unit_troll_swarm_vulture"/>
+		<!--StringID: Titan Upgrade for Humans-->
+		<Upgrade UpgradeID="43" BuildingID="3" StringID="38404" UIExtTTId="7469" ResFood="200" ResWood="0" ResStone="0" ResIron="500" ResLenya="0" ResAria="300" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_human_titan_upgrade"/>
+		<!--StringID: Titan Upgrade for Elves-->
+		<Upgrade UpgradeID="44" BuildingID="22" StringID="38405" UIExtTTId="7469" ResFood="200" ResWood="700" ResStone="0" ResIron="0" ResLenya="300" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_elf_titan_upgrade"/>
+		<!--StringID: Titan Upgrade for Dwarves-->
+		<Upgrade UpgradeID="45" BuildingID="43" StringID="38406" UIExtTTId="7469" ResFood="200" ResWood="0" ResStone="0" ResIron="500" ResLenya="0" ResAria="0" ResMithril="300" ProductionTime="1000" MeshName="ui_btn_unit_dwarf_titan_upgrade"/>
+		<!--StringID: Titan Upgrade for Orcs-->
+		<Upgrade UpgradeID="46" BuildingID="60" StringID="38407" UIExtTTId="7469" ResFood="200" ResWood="0" ResStone="0" ResIron="400" ResLenya="400" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_orc_titan_upgrade"/>
+		<!--StringID: Titan Upgrade for Trolls-->
+		<Upgrade UpgradeID="47" BuildingID="76" StringID="38408" UIExtTTId="7469" ResFood="200" ResWood="700" ResStone="300" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="1000" MeshName="ui_btn_unit_troll_titan_upgrade"/>
+		<!--StringID: Titan Upgrade for Darkelves-->
+		<Upgrade UpgradeID="48" BuildingID="87" StringID="38409" UIExtTTId="7469" ResFood="200" ResWood="0" ResStone="0" ResIron="0" ResLenya="0" ResAria="300" ResMithril="300" ProductionTime="1000" MeshName="ui_btn_unit_darkelf_titan_upgrade"/>
+		<!--StringID: Star Mage-->
+		<Upgrade UpgradeID="49" BuildingID="203" StringID="38612" UIExtTTId="7470" ResFood="0" ResWood="0" ResStone="0" ResIron="140" ResLenya="0" ResAria="120" ResMithril="0" ProductionTime="30000" MeshName="ui_btn_unit_human_siege"/>
+		<!--StringID: Stormbringer-->
+		<Upgrade UpgradeID="50" BuildingID="204" StringID="38611" UIExtTTId="7471" ResFood="0" ResWood="140" ResStone="0" ResIron="0" ResLenya="120" ResAria="0" ResMithril="0" ProductionTime="30000" MeshName="ui_btn_unit_elf_siege"/>
+		<!--StringID: Inferno-->
+		<Upgrade UpgradeID="51" BuildingID="206" StringID="38609" UIExtTTId="7475" ResFood="0" ResWood="0" ResStone="0" ResIron="120" ResLenya="140" ResAria="0" ResMithril="0" ProductionTime="30000" MeshName="ui_btn_unit_orc_siege"/>
+		<!--StringID: Siege Warrior-->
+		<Upgrade UpgradeID="52" BuildingID="205" StringID="38610" UIExtTTId="7474" ResFood="0" ResWood="0" ResStone="0" ResIron="120" ResLenya="0" ResAria="0" ResMithril="120" ProductionTime="30000" MeshName="ui_btn_unit_dwarf_siege"/>
+		<!--StringID: Walking Fortress-->
+		<Upgrade UpgradeID="53" BuildingID="207" StringID="38608" UIExtTTId="7473" ResFood="0" ResWood="140" ResStone="140" ResIron="0" ResLenya="0" ResAria="0" ResMithril="0" ProductionTime="30000" MeshName="ui_btn_unit_troll_siege"/>
+		<!--StringID: Harbinger of Chaos-->
+		<Upgrade UpgradeID="54" BuildingID="208" StringID="47507" UIExtTTId="7472" ResFood="0" ResWood="0" ResStone="0" ResIron="140" ResLenya="0" ResAria="140" ResMithril="0" ProductionTime="30000" MeshName="ui_btn_unit_darkelf_siege"/>
+	</Upgrades>
+</XMLChunk>

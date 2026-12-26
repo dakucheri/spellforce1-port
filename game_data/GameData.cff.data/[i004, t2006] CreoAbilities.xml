@@ -1,0 +1,5503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2006" SubType="0" Flags="0" Version="1">
+	<CreoAbilities>
+		<CreoAbility CreoID="114">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="114">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="114">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="114">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="114">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="130">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="130">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="131">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="131">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="131">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="131">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="132">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="132">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="132">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="132">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="132">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="132">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="133">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="133">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="133">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="134">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="134">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="134">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="134">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="134">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="134">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="135">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="135">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="135">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="135">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="135">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="135">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="136">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="136">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="136">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="136">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="137">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="137">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="137">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="137">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="138">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="138">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="138">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="138">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="139">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="139">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="139">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="139">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="140">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="140">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="140">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="140">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="141">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="141">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="141">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="141">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="142">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="142">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="142">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="142">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="143">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="143">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="143">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="143">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="144">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="144">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="144">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="144">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="145">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="145">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="145">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="145">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="146">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="146">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="146">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="146">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="147">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="147">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="147">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="147">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="148">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="148">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="148">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="148">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="149">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="149">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="149">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="149">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="150">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="150">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="150">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="150">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="151">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="151">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="151">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="151">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="152">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="152">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="152">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="152">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="152">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="152">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="153">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="153">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="153">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="153">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="153">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="154">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="154">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="154">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="154">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="154">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="165">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="165">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="165">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="165">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="165">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="166">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="166">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="166">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="166">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="166">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="166">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="167">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="168">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="168">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="168">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="168">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="168">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="168">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="169">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="170">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="170">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="170">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="170">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="170">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="171">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="171">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="171">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="171">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="171">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="171">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="172">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="172">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="172">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="172">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="172">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="173">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="173">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="173">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="173">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="174">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="174">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="174">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="174">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="174">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="174">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="175">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="175">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="175">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="176">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="176">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="176">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="177">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="177">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="177">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="178">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="178">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="178">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="179">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="179">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="179">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="180">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="180">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="180">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="181">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="181">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="181">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="182">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="182">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="182">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="182">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="183">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="183">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="183">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="183">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="184">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="184">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="184">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="184">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="185">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="185">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="185">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="185">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="186">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="186">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="186">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="186">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="187">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="187">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="187">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="187">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="188">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="188">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="188">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="188">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="189">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="189">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="189">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="189">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="190">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="190">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="190">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="190">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="191">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="191">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="191">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="192">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="192">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="192">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="193">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="193">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="193">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="194">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="194">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="194">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="195">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="195">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="195">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="196">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="196">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="196">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="197">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="197">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="197">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="198">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="198">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="198">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="199">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="199">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="199">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="210">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="210">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="210">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="210">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="210">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="212">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="212">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="212">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="212">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="212">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="213">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="213">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="213">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="213">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="214">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="214">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="214">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="214">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="214">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="215">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="215">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="215">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="215">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="215">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="216">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="216">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="216">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="216">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="216">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="216">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="217">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="217">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="217">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="218">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="218">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="218">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="219">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="219">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="219">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="220">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="220">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="220">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="221">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="221">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="221">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="222">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="222">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="222">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="223">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="223">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="223">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="224">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="224">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="224">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="225">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="225">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="225">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="226">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="226">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="226">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="227">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="227">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="227">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="228">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="228">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="228">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="229">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="229">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="229">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="230">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="230">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="230">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="231">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="231">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="231">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="232">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="232">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="232">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="233">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="233">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="233">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="234">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="234">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="234">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="235">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="235">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="235">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="236">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="236">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="236">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="237">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="237">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="237">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="238">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="238">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="238">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="239">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="239">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="239">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="240">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="240">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="240">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="300">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="300">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="300">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="300">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="301">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="301">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="301">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="301">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="302">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="302">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="302">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="303">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="303">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="303">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="359">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="359">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="360">
+			<!--Ability: WhiteMagic-->
+			<Ability ID="4" Specialisation="4" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="360">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="360">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="360">
+			<!--Ability: MentalMagic-->
+			<Ability ID="6" Specialisation="4" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="743">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="743">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="743">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="743">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="743">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1113">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1113">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1113">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1113">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1244">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1244">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1244">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1244">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1356">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1356">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1356">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1356">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1356">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1356">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1363">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1363">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1363">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1363">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1366">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1366">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1366">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1366">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1366">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1367">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1367">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1367">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1368">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1368">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1368">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1368">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1368">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1370">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1372">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1374">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1374">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1374">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1374">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1374">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1375">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1376">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1376">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1376">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1376">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1376">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1377">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1377">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1377">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1377">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1377">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1377">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1378">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1378">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1378">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1379">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1379">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1379">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1380">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1380">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1380">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1380">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1381">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1381">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1381">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1381">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1381">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1382">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1382">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1382">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1382">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1383">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1383">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1383">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1383">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1383">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1383">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1384">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1384">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1384">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1384">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1384">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1384">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1385">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1386">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1386">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1386">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1386">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1386">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1386">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1387">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1387">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1387">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1387">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1469">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1469">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1469">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1469">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1472">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1472">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1472">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1472">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1472">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1473">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1473">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1473">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1473">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1473">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1473">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1488">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1488">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1488">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1488">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1488">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1488">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1556">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1556">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1556">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1557">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1557">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1557">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1558">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1558">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1558">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1559">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1559">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1559">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1559">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1559">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1560">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1560">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1560">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1560">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1560">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1561">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1561">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1561">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1561">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1561">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1561">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1562">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1562">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1562">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1562">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1562">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1562">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1572">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1572">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1572">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1572">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1572">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1577">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1577">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1577">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1578">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1578">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1578">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1579">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1579">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1579">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1580">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1580">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1580">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1580">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1580">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1581">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1581">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1581">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1581">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1581">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1606">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1606">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1606">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1607">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1607">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1607">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1608">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1608">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1608">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1609">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1609">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1609">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1609">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1620">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1620">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1620">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1620">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1620">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1620">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1621">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1621">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1621">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1621">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1621">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1654">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1654">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1654">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1655">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1655">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1655">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1656">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1656">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1656">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1657">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1657">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1657">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1658">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1658">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1658">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1659">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1659">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1659">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1660">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1660">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1660">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1661">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1661">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1661">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1662">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1662">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1662">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1663">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1663">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1663">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1663">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1664">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1664">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1664">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1664">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1665">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1665">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1665">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1665">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1666">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1666">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1666">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1666">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1667">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1667">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1667">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1667">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1672">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1672">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1672">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1672">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1709">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1709">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1729">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1729">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1729">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1729">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1729">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1730">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1730">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1730">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1730">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1731">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1731">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1731">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1731">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1746">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1746">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1746">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1746">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1746">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1747">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1747">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1747">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1747">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1751">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1751">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1751">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1751">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1751">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1752">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1752">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1752">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1752">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1752">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1752">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1753">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1753">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1753">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1753">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1753">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1754">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1754">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1754">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1754">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1754">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1755">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1755">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1755">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1755">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1755">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1755">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1756">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1756">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1756">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1756">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1757">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1757">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1757">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1757">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1757">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1758">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1758">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1758">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1758">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1758">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1758">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1772">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1772">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1772">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1772">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1773">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1773">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1773">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1773">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1773">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1774">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1774">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1774">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1774">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1774">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1787">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1787">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="2"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1787">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1787">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1787">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1788">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1788">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1788">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1788">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1788">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1789">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1789">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1789">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1789">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1789">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1808">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1808">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1808">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1808">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1808">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1808">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1809">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1809">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1809">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1809">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1809">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1895">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1895">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1895">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1895">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1895">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1895">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1928">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1928">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1928">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1934">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1934">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1934">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1934">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1961">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1961">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1961">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1963">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1963">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1963">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1964">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1964">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1964">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1965">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1965">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1965">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="4"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1966">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1966">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1966">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1967">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1967">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1967">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1968">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1968">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1968">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1969">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1969">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1969">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1970">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1970">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1970">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1971">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1971">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1971">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1974">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1974">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1974">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1975">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1975">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1975">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1976">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1976">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1976">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1977">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1977">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1977">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1978">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1978">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1978">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1979">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1979">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1979">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1980">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1980">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1980">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1981">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1981">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1981">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1982">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1982">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1982">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1983">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1983">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1983">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1984">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1984">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1984">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1985">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1985">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1985">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1986">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1986">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1986">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1987">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1987">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1987">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1988">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1988">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1988">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1989">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1989">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1989">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1990">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1990">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1990">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1991">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1991">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1991">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1992">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1992">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1992">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1993">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1993">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1993">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1994">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1994">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1994">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1994">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1995">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1995">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1995">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1995">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1996">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1996">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1996">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1996">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1997">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1997">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1997">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1997">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1998">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1998">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1998">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1998">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1999">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1999">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1999">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="1999">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2000">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2000">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2000">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2000">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2001">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2001">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2001">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2001">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2002">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2002">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2002">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2002">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2003">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2003">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2003">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2003">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2004">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2004">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2004">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2005">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2005">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2005">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2006">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2006">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2006">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2007">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2007">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2007">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2008">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2008">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2008">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2009">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2009">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2009">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2010">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2010">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2010">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2011">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2011">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2011">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2012">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2012">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2012">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2013">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2013">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2013">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2014">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2014">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2014">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2014">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2015">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2015">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2015">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2015">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2016">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2016">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2016">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2016">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2017">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2017">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2017">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2017">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2018">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2018">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2018">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2018">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2019">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2019">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2019">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2019">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2020">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2020">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2020">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2020">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2021">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2021">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2021">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2021">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2022">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2022">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2022">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2022">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2023">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2023">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2023">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2023">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="3"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2043">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2166">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2166">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2166">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2166">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2166">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2167">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2167">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2167">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2167">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2167">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2168">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2168">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2168">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2168">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2168">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2169">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2169">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="7"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2169">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2169">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2169">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2169">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2171">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2171">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2171">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2171">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2171">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2171">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2172">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2172">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2172">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2172">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2172">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2173">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2173">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2173">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2173">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2173">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2175">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2175">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2175">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2175">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2175">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2176">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2176">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2176">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2176">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2176">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2178">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2178">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2178">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2178">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2178">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2181">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2181">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2181">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2181">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2181">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2182">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2182">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2182">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2182">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2182">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2183">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2183">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2183">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2183">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2183">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2184">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2184">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2184">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2184">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2184">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2184">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2186">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2186">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2186">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2186">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2186">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2188">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2188">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="8"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2188">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2188">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2188">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2191">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2191">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2191">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2191">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2191">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2192">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2192">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2192">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2192">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2192">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2193">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2193">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2193">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2193">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2193">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2194">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2194">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2194">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2194">
+			<!--Ability: MentalMagic, Specialisation: Enchantment-->
+			<Ability ID="6" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2194">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2195">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2195">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2195">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2195">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2195">
+			<!--Ability: BlackMagic, Specialisation: Curse-->
+			<Ability ID="7" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2196">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2196">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2196">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2196">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2196">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2197">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2197">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2197">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2197">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2197">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2197">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2198">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2198">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2198">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2198">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2198">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2199">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2199">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2199">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2199">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2199">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2200">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2200">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="6"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2200">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2200">
+			<!--Ability: ElementalMagic, Specialisation: Fire-->
+			<Ability ID="5" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2200">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2200">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2201">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2201">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2201">
+			<!--Ability: BlackMagic, Specialisation: BlackMagic-->
+			<Ability ID="7" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2201">
+			<!--Ability: BlackMagic, Specialisation: Death-->
+			<Ability ID="7" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2201">
+			<!--Ability: BlackMagic, Specialisation: Necromancy-->
+			<Ability ID="7" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2202">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2202">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="12"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2202">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2202">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2202">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2203">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2203">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2203">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2203">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2203">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2204">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2204">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2204">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2204">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2204">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2205">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2205">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2205">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2205">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2205">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2206">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2206">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2206">
+			<!--Ability: LightCombat, Specialisation: LightBladeWeapons-->
+			<Ability ID="1" Specialisation="2" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2206">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2206">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2310">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2310">
+			<!--Ability: LightCombat, Specialisation: LightBluntWeapons-->
+			<Ability ID="1" Specialisation="3" Level="5"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2310">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2310">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2310">
+			<!--Ability: WhiteMagic, Specialisation: Nature-->
+			<Ability ID="4" Specialisation="2" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2310">
+			<!--Ability: WhiteMagic, Specialisation: Boons-->
+			<Ability ID="4" Specialisation="3" Level="13"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2319">
+			<!--Ability: MentalMagic, Specialisation: MindMagic-->
+			<Ability ID="6" Specialisation="0" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2319">
+			<!--Ability: MentalMagic, Specialisation: Offensive-->
+			<Ability ID="6" Specialisation="2" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2319">
+			<!--Ability: MentalMagic, Specialisation: Defensive-->
+			<Ability ID="6" Specialisation="3" Level="15"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2320">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2320">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2320">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2320">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2321">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2321">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2321">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2322">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2322">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="9"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2322">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2322">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2372">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2372">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2372">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2373">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2373">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2373">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2374">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2374">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2374">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2375">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2375">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2375">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2376">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2376">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2376">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2377">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2377">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2377">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2378">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2378">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2378">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2379">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2379">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2379">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2380">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2380">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2380">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2381">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2381">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2381">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="14" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2382">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2382">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2382">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2383">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2383">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2383">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2384">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2384">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2384">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2385">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2385">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2385">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2386">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2386">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2386">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2387">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2387">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2387">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2388">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2388">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2388">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2389">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2389">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2389">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2390">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2390">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2390">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2391">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2391">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2391">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="11" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2392">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2392">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2392">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2393">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2393">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2393">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2394">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2394">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2394">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2395">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2395">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2395">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2396">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2396">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2396">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2397">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2397">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2397">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2398">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2398">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2398">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2399">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2399">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2399">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2400">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2400">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2400">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2401">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2401">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2401">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="10" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2402">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2402">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2402">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2402">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2403">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2403">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2403">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2403">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2404">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2404">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2404">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2404">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2405">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2405">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2405">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2405">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2406">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2406">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2406">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2406">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2407">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2407">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2407">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2407">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2408">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2408">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2408">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2408">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2409">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2409">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2409">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2409">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2410">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2410">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2410">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2410">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2411">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2411">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2411">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2411">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="9" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2412">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2412">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2412">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2413">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2413">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2413">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2414">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2414">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2414">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2415">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2415">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2415">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2416">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2416">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2416">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2417">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2417">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2417">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2418">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2418">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2418">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2419">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2419">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2419">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2420">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2420">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2420">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2421">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2421">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2421">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="12" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2422">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2422">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2422">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2422">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2423">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2423">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2423">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2423">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2424">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2424">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2424">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2424">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2425">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2425">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2425">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2425">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2426">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2426">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2426">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2426">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2427">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2427">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2427">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2427">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2428">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2428">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2428">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2428">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2429">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2429">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2429">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2429">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2430">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2430">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2430">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2430">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2431">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="1" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2431">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="3" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2431">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="8" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2431">
+			<!--Ability: Main-->
+			<Ability ID="0" Specialisation="13" Level="1"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2710">
+			<!--Ability: HeavyCombat, Specialisation: HeavyCombatArts-->
+			<Ability ID="2" Specialisation="0" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2710">
+			<!--Ability: HeavyCombat, Specialisation: LargeBladeWeapons-->
+			<Ability ID="2" Specialisation="1" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2710">
+			<!--Ability: HeavyCombat, Specialisation: LargeBluntWeapons-->
+			<Ability ID="2" Specialisation="2" Level="14"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2710">
+			<!--Ability: HeavyCombat, Specialisation: HeavyArmour-->
+			<Ability ID="2" Specialisation="3" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2710">
+			<!--Ability: HeavyCombat, Specialisation: Shields-->
+			<Ability ID="2" Specialisation="4" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2711">
+			<!--Ability: LightCombat, Specialisation: LightCombatArts-->
+			<Ability ID="1" Specialisation="0" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2711">
+			<!--Ability: LightCombat, Specialisation: PiercingWeapons-->
+			<Ability ID="1" Specialisation="1" Level="10"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2711">
+			<!--Ability: LightCombat, Specialisation: LightArmour-->
+			<Ability ID="1" Specialisation="4" Level="11"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2711">
+			<!--Ability: RangedCombat, Specialisation: RangedCombat-->
+			<Ability ID="3" Specialisation="0" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2711">
+			<!--Ability: RangedCombat, Specialisation: Bow-->
+			<Ability ID="3" Specialisation="1" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2711">
+			<!--Ability: RangedCombat, Specialisation: Crossbow-->
+			<Ability ID="3" Specialisation="2" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2712">
+			<!--Ability: WhiteMagic, Specialisation: WhiteMagic-->
+			<Ability ID="4" Specialisation="0" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2712">
+			<!--Ability: WhiteMagic, Specialisation: Life-->
+			<Ability ID="4" Specialisation="1" Level="16"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2712">
+			<!--Ability: ElementalMagic, Specialisation: ElementalMagic-->
+			<Ability ID="5" Specialisation="0" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2712">
+			<!--Ability: ElementalMagic, Specialisation: Ice-->
+			<Ability ID="5" Specialisation="2" Level="18"/>
+		</CreoAbility>
+		<CreoAbility CreoID="2712">
+			<!--Ability: ElementalMagic, Specialisation: Earth-->
+			<Ability ID="5" Specialisation="3" Level="18"/>
+		</CreoAbility>
+	</CreoAbilities>
+</XMLChunk>

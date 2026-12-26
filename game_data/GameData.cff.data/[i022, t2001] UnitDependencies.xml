@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2001" SubType="0" Flags="0" Version="1">
+	<UnitDependencies>
+		<UnitDependency UnitID="537" Count="1" BuildingID="19"/>
+		<UnitDependency UnitID="539" Count="1" BuildingID="18"/>
+		<UnitDependency UnitID="540" Count="1" BuildingID="136"/>
+		<UnitDependency UnitID="541" Count="1" BuildingID="18"/>
+		<UnitDependency UnitID="542" Count="1" BuildingID="19"/>
+		<UnitDependency UnitID="545" Count="1" BuildingID="40"/>
+		<UnitDependency UnitID="546" Count="1" BuildingID="25"/>
+		<UnitDependency UnitID="548" Count="1" BuildingID="25"/>
+		<UnitDependency UnitID="549" Count="1" BuildingID="30"/>
+		<UnitDependency UnitID="551" Count="1" BuildingID="30"/>
+		<UnitDependency UnitID="551" Count="2" BuildingID="40"/>
+		<UnitDependency UnitID="553" Count="1" BuildingID="57"/>
+		<UnitDependency UnitID="555" Count="1" BuildingID="72"/>
+		<UnitDependency UnitID="559" Count="1" BuildingID="138"/>
+		<UnitDependency UnitID="560" Count="1" BuildingID="138"/>
+		<UnitDependency UnitID="560" Count="2" BuildingID="57"/>
+		<UnitDependency UnitID="562" Count="1" BuildingID="56"/>
+		<UnitDependency UnitID="564" Count="1" BuildingID="133"/>
+		<UnitDependency UnitID="565" Count="1" BuildingID="98"/>
+		<UnitDependency UnitID="565" Count="2" BuildingID="133"/>
+		<UnitDependency UnitID="565" Count="3" BuildingID="56"/>
+		<UnitDependency UnitID="566" Count="1" BuildingID="104"/>
+		<UnitDependency UnitID="568" Count="1" BuildingID="98"/>
+		<UnitDependency UnitID="568" Count="2" BuildingID="104"/>
+		<UnitDependency UnitID="569" Count="1" BuildingID="134"/>
+		<UnitDependency UnitID="570" Count="1" BuildingID="135"/>
+		<UnitDependency UnitID="570" Count="2" BuildingID="45"/>
+		<UnitDependency UnitID="571" Count="1" BuildingID="45"/>
+		<UnitDependency UnitID="572" Count="1" BuildingID="135"/>
+		<UnitDependency UnitID="572" Count="2" BuildingID="45"/>
+		<UnitDependency UnitID="572" Count="3" BuildingID="134"/>
+		<UnitDependency UnitID="573" Count="1" BuildingID="135"/>
+		<UnitDependency UnitID="573" Count="2" BuildingID="45"/>
+		<UnitDependency UnitID="575" Count="1" BuildingID="135"/>
+		<UnitDependency UnitID="577" Count="1" BuildingID="139"/>
+		<UnitDependency UnitID="578" Count="1" BuildingID="139"/>
+		<UnitDependency UnitID="578" Count="2" BuildingID="140"/>
+		<UnitDependency UnitID="579" Count="1" BuildingID="139"/>
+		<UnitDependency UnitID="579" Count="2" BuildingID="140"/>
+		<UnitDependency UnitID="580" Count="1" BuildingID="81"/>
+		<UnitDependency UnitID="581" Count="1" BuildingID="81"/>
+		<UnitDependency UnitID="581" Count="2" BuildingID="139"/>
+		<UnitDependency UnitID="584" Count="1" BuildingID="81"/>
+	</UnitDependencies>
+</XMLChunk>

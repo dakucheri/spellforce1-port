@@ -1,0 +1,1350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2059" SubType="0" Flags="0" Version="1">
+	<ExtToolTips>
+		<!--HeaderStringId: Minimap-->
+		<!--TextStringId: Click into the minimap to view another part of the world-->
+		<ExtToolTip ID="1" HeaderStringId="1059" TextStringId="1060"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Equipment Menu - Equip your avatar and heroes.-->
+		<ExtToolTip ID="2" HeaderStringId="0" TextStringId="4202"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Quest Menu - View quest related items, as well as a list of completed and unsolved quests.-->
+		<ExtToolTip ID="3" HeaderStringId="0" TextStringId="4203"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Spellbook - Here you can find your book of spells as well as any scrolls currently in your possession.-->
+		<ExtToolTip ID="4" HeaderStringId="0" TextStringId="4204"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Runeboard - View available hero and worker runes which can be used on monuments.-->
+		<ExtToolTip ID="5" HeaderStringId="0" TextStringId="4205"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Plans Menu - View available unit and building plans that are required to construct a certain type of unit or building.-->
+		<ExtToolTip ID="6" HeaderStringId="0" TextStringId="4206"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Character Menu - Shows all stats and abilities of your avatar and heroes. Also allows you to distribute newly acquired points awarded when you reach a new level.-->
+		<ExtToolTip ID="7" HeaderStringId="0" TextStringId="4207"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is an item that the selected character can wear by placing it in the corresponding equipment slot.-->
+		<ExtToolTip ID="8" HeaderStringId="0" TextStringId="4208"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The currently selected character does not have the abilities required to use this item.-->
+		<ExtToolTip ID="9" HeaderStringId="0" TextStringId="4209"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is where you can store new equipment.-->
+		<ExtToolTip ID="10" HeaderStringId="0" TextStringId="4210"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use the arrows to scroll through your equipment.-->
+		<ExtToolTip ID="11" HeaderStringId="0" TextStringId="4211"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Permanently destroy items that you no longer require.-->
+		<ExtToolTip ID="12" HeaderStringId="0" TextStringId="4212"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for headpiece.-->
+		<ExtToolTip ID="13" HeaderStringId="0" TextStringId="4213"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for right hand.-->
+		<ExtToolTip ID="14" HeaderStringId="0" TextStringId="4214"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for upper body clothing.-->
+		<ExtToolTip ID="15" HeaderStringId="0" TextStringId="4215"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for left hand - If the right hand is carrying a two-handed item, this slot is disabled.-->
+		<ExtToolTip ID="16" HeaderStringId="0" TextStringId="4216"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for right hand ring.-->
+		<ExtToolTip ID="17" HeaderStringId="0" TextStringId="4217"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for leg clothing. - If the upper body clothing slot contains a robe, this slot is disabled.-->
+		<ExtToolTip ID="18" HeaderStringId="0" TextStringId="4218"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Slot for left hand ring.-->
+		<ExtToolTip ID="19" HeaderStringId="0" TextStringId="4219"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Select Avatar - Use this button to open your Avatar's inventory.-->
+		<ExtToolTip ID="20" HeaderStringId="0" TextStringId="4220"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Select Hero - Use this button to open the selected hero's inventory.-->
+		<ExtToolTip ID="21" HeaderStringId="0" TextStringId="4221"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Close this window-->
+		<ExtToolTip ID="22" HeaderStringId="0" TextStringId="4222"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Spell Memory - The selected character has memorized this spell. It is available immediately within the game. Click the spell to forget it and make space for another.-->
+		<ExtToolTip ID="23" HeaderStringId="0" TextStringId="4223"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Spell Memory - The selected character still has free space and can memorize another spell from the Spellbook, making that spell available immediately within the game.-->
+		<ExtToolTip ID="24" HeaderStringId="0" TextStringId="4224"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Disabled memory slots.-->
+		<ExtToolTip ID="25" HeaderStringId="0" TextStringId="4225"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The selected character does not have the necessary abilities to use this spell.-->
+		<ExtToolTip ID="26" HeaderStringId="0" TextStringId="4226"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This spell can be memorized and placed in the Spell Memory. To do this, select the spell and drop it in one of the empty slots above.-->
+		<ExtToolTip ID="27" HeaderStringId="0" TextStringId="4227"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This space in the Spellbook is empty. To insert a spell, click the space with a scroll.-->
+		<ExtToolTip ID="28" HeaderStringId="0" TextStringId="4228"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use these arrows to page through the Spellbook.-->
+		<ExtToolTip ID="29" HeaderStringId="0" TextStringId="4229"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is a magic scroll. To scribe this spell into your Spellbook, drop the scroll into an empty space. The scroll's contents will be absorbed and the spell entered into your book permanently.-->
+		<ExtToolTip ID="30" HeaderStringId="0" TextStringId="4230"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: You can store new scrolls here.-->
+		<ExtToolTip ID="31" HeaderStringId="0" TextStringId="4231"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use the arrows to scroll through the available scrolls.-->
+		<ExtToolTip ID="32" HeaderStringId="0" TextStringId="4232"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This rune can be inserted into the Runeboard, to be used on monuments later.-->
+		<ExtToolTip ID="33" HeaderStringId="0" TextStringId="4233"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: New runes can be stored here.-->
+		<ExtToolTip ID="34" HeaderStringId="0" TextStringId="4234"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This Hero Rune can be used on a Hero Monument to summon a hero. To remove it from the Runeboard, the hero cannot be carrying any equipment.-->
+		<ExtToolTip ID="35" HeaderStringId="0" TextStringId="4235"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use this Worker Rune on a monument of the respective race to summon workers.-->
+		<ExtToolTip ID="36" HeaderStringId="0" TextStringId="4236"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Here, a Hero Rune can be inserted into the Runeboard, to be used with a Hero Monument later. The rune of a specific hero can only be placed once in the runeboard.-->
+		<ExtToolTip ID="37" HeaderStringId="0" TextStringId="4237"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A human Worker Rune can be inserted into the Runeboard here and used with a human monument later.-->
+		<ExtToolTip ID="38" HeaderStringId="0" TextStringId="4238"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A Dwarf Worker Rune can be inserted into the Runeboard here and used with Dwarven monuments later.-->
+		<ExtToolTip ID="39" HeaderStringId="0" TextStringId="4239"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: An Elven Worker Rune can be inserted into the Runeboard here and used with an Elven monument later.-->
+		<ExtToolTip ID="40" HeaderStringId="0" TextStringId="4240"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: An Orc Worker Rune can be inserted into the Runeboard here and used with Orcish monuments later.-->
+		<ExtToolTip ID="41" HeaderStringId="0" TextStringId="4241"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A Troll Worker Rune can be inserted into the Runeboard here and used with a Troll monument later.-->
+		<ExtToolTip ID="42" HeaderStringId="0" TextStringId="4242"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A Dark Elf Worker Rune can be inserted into the Runeboard here and used with Dark Elven monuments later.-->
+		<ExtToolTip ID="43" HeaderStringId="0" TextStringId="4243"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This Worker Rune has been activated. Should it be removed, any units of this race that have been summoned through it will be lost and all monuments will be released.-->
+		<ExtToolTip ID="44" HeaderStringId="0" TextStringId="4244"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This rune cannot be inserted into the Runeboard, you do not have all the abilities required.-->
+		<ExtToolTip ID="45" HeaderStringId="0" TextStringId="4245"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This Hero Rune has been activated. Should you remove it, you will lose the corresponding hero if he has been summoned already.-->
+		<ExtToolTip ID="46" HeaderStringId="0" TextStringId="4246"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This Building Plan can be placed in an empty slot of the corresponding race's Building Board. The plans will then be stored in the board permanently.-->
+		<ExtToolTip ID="47" HeaderStringId="0" TextStringId="4247"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Store new plans here.-->
+		<ExtToolTip ID="48" HeaderStringId="0" TextStringId="4248"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This building can be constructed in the game as long as there are enough resources available.-->
+		<ExtToolTip ID="49" HeaderStringId="0" TextStringId="4249"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use the arrows to scroll through your Building Plans.-->
+		<ExtToolTip ID="50" HeaderStringId="0" TextStringId="4250"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This unit can be summoned at a monument if enough resources are available.-->
+		<ExtToolTip ID="51" HeaderStringId="0" TextStringId="4251"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Human plans are stored here.-->
+		<ExtToolTip ID="52" HeaderStringId="0" TextStringId="4252"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Dwarf plans are stored here.-->
+		<ExtToolTip ID="53" HeaderStringId="0" TextStringId="4253"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Elf plans are stored here.-->
+		<ExtToolTip ID="54" HeaderStringId="0" TextStringId="4254"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Orc plans are stored here.-->
+		<ExtToolTip ID="55" HeaderStringId="0" TextStringId="4255"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Troll plans are stored here.-->
+		<ExtToolTip ID="56" HeaderStringId="0" TextStringId="4256"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Dark Elf plans are stored here.-->
+		<ExtToolTip ID="57" HeaderStringId="0" TextStringId="4257"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This slot in the Building Board is empty. Click the slot with a Building Plan to insert it here.-->
+		<ExtToolTip ID="58" HeaderStringId="0" TextStringId="4258"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This slot in the Unit Board is empty. Click the slot with a Unit Plan to insert it.-->
+		<ExtToolTip ID="59" HeaderStringId="0" TextStringId="4259"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use the arrows to scroll through your plans.-->
+		<ExtToolTip ID="60" HeaderStringId="0" TextStringId="4260"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This Unit Plan can be inserted into an empty slot of the respective race's Unit Board. The plan is stored there permanently and cannot be used again.-->
+		<ExtToolTip ID="61" HeaderStringId="0" TextStringId="4261"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This item does not belong to any of the other categories. It may, however, be useful for a quest or be of interest to a trader.-->
+		<ExtToolTip ID="62" HeaderStringId="0" TextStringId="4262"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: New Quest items or items of value can be stored here.-->
+		<ExtToolTip ID="63" HeaderStringId="0" TextStringId="4263"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Click here to view unsolved quests.-->
+		<ExtToolTip ID="64" HeaderStringId="0" TextStringId="4264"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Click here to view quests you have completed.-->
+		<ExtToolTip ID="65" HeaderStringId="0" TextStringId="4265"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use the arrows to scroll through your items.-->
+		<ExtToolTip ID="68" HeaderStringId="0" TextStringId="4268"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Light Combat Arts deal with light, quick weapons and armor that allows for freedom of movement. To attain higher levels, good dexterity and agility are required.-->
+		<ExtToolTip ID="76" HeaderStringId="0" TextStringId="4276"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Heavy Combat Art is the ability to master large and powerful weapons and wear heavy armor and shields. To attain higher levels, very high levels of strength and stamina are required.-->
+		<ExtToolTip ID="77" HeaderStringId="0" TextStringId="4277"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Ranged Combat allows for mastery of bows and crossbows. To reach higher levels, a high level of dexterity and solid strength are required.-->
+		<ExtToolTip ID="78" HeaderStringId="0" TextStringId="4278"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: White Magic is used to sustain strength. Higher levels can be reached by very high levels of wisdom and a good amount of intelligence.-->
+		<ExtToolTip ID="79" HeaderStringId="0" TextStringId="4279"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Black Magic is used to destroy and weaken. To reach higher levels, a very high level of intelligence and a relatively high level of wisdom are required.-->
+		<ExtToolTip ID="80" HeaderStringId="0" TextStringId="4280"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Elemental Magic is dedicated to controlling the elements fire, ice and earth. High intelligence and wisdom are required to reach higher levels.-->
+		<ExtToolTip ID="81" HeaderStringId="0" TextStringId="4281"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Mind Magic is used to influence the spirit, either positively or negatively. To reach higher skill levels, very high charisma and relatively high intelligence are requisite.-->
+		<ExtToolTip ID="82" HeaderStringId="0" TextStringId="4282"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability allows the use of large bladed weapons which have the highest damage values, such as large one- and two-handed swords and axes.-->
+		<ExtToolTip ID="83" HeaderStringId="0" TextStringId="4283"/>
+		<!--TextStringId: This ability permits the use of blunt weapons with the highest possible destructive power. The weapons include one- and two-handed hammers, clubs or staves.-->
+		<ExtToolTip ID="84" HeaderStringId="7481" TextStringId="4284"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability allows the use of the best shields and thus the best possible protection from melee and ranged attacks.-->
+		<ExtToolTip ID="85" HeaderStringId="0" TextStringId="4285"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability enables the wearing of the heaviest and most durable armor.-->
+		<ExtToolTip ID="86" HeaderStringId="0" TextStringId="4286"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability permits the use of small bladed weapons that give fighters or those skilled in magic solid melee fighting skills. One-handed swords, short swords and axes are some of the available weapons.-->
+		<ExtToolTip ID="87" HeaderStringId="0" TextStringId="4287"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability allows the use of small blunt weapons, including one-handed clubs and maces, but also numerous scepters and staves for those skilled in magic.-->
+		<ExtToolTip ID="88" HeaderStringId="0" TextStringId="4288"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability allows the use of daggers, the quickest close combat weapon, as well as other thrusting weapons. These are particularly suited to dexterous fighters or those skilled in magic.-->
+		<ExtToolTip ID="89" HeaderStringId="0" TextStringId="4289"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This ability permits the bearing of special armour, well-suited for dexterous and agile fighters.-->
+		<ExtToolTip ID="90" HeaderStringId="0" TextStringId="4290"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Bows allow for fast volleys of shots and can have a great range.-->
+		<ExtToolTip ID="91" HeaderStringId="0" TextStringId="4291"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Crossbows offer the best penetration power of all ranged weapons.-->
+		<ExtToolTip ID="92" HeaderStringId="0" TextStringId="4292"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The Magic of Life encompasses numerous ways of healing and strengthening.-->
+		<ExtToolTip ID="93" HeaderStringId="0" TextStringId="4293"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The Magic of Nature permits taking control of animals, as well as curing poison or diseases.-->
+		<ExtToolTip ID="94" HeaderStringId="0" TextStringId="4294"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Blessings strengthen and improve allied units, giving a great advantage in battle. They can also be used against the Undead.-->
+		<ExtToolTip ID="95" HeaderStringId="0" TextStringId="4295"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The Magic of Death has only one goal: The destruction of enemies. It can cause great damage in a short time.-->
+		<ExtToolTip ID="96" HeaderStringId="0" TextStringId="4296"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The wielder of Necromancy can summon creatures from the realm of the Undead and draw his foe's life energy and bestow it upon himself.-->
+		<ExtToolTip ID="97" HeaderStringId="0" TextStringId="4297"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Curses can weaken and influence an enemy in various ways, often turning the course of battle in one's favor.-->
+		<ExtToolTip ID="98" HeaderStringId="0" TextStringId="4298"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Fire Magic is an aggressive magic, mainly used in the destruction of enemies. It encompasses the spells with the highest damage and can also be used to summon the aid of Fire Elementals.-->
+		<ExtToolTip ID="99" HeaderStringId="0" TextStringId="4299"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Ice Magic encompasses spells of reasonably strong damage, including the ability to freeze a foe or summon Ice Elementals.-->
+		<ExtToolTip ID="100" HeaderStringId="0" TextStringId="4300"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Earth Magic encompasses medium strength damage spells, but also offers the ability to turn an enemy to stone or summon an Earth Elemental.-->
+		<ExtToolTip ID="101" HeaderStringId="0" TextStringId="4301"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The Magic of Enchantment is used to trick and confuse enemies with illusions and manipulation. With its help, one can gain control of enemies and use them for one's own purposes.-->
+		<ExtToolTip ID="102" HeaderStringId="0" TextStringId="4302"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Aggressive Mind Magic damages the intellect and spirit of an enemy. It includes  spells to  hypnotize enemies, confuse them so they no longer know friend from foe, or causing damage by shock.-->
+		<ExtToolTip ID="103" HeaderStringId="0" TextStringId="4303"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Defensive Mind Magic can drain an enemy's Mana, transferring it to the caster of the spell or passing mana to allies. It also allows for rapid replenishment of Mana reserves.-->
+		<ExtToolTip ID="104" HeaderStringId="0" TextStringId="4304"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The Armour Class shows the level of protection again melee and ranged weapons. The higher the class, the fewer health points are lost.-->
+		<ExtToolTip ID="105" HeaderStringId="0" TextStringId="4305"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Health points can be lost through battle or enemy spells and regenerate when resting. Living creatures die when their health points are depleted.-->
+		<ExtToolTip ID="106" HeaderStringId="0" TextStringId="4306"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Mana points are depleted when casting spells, but regenerate when resting.-->
+		<ExtToolTip ID="107" HeaderStringId="0" TextStringId="4307"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: More strength causes more damage to enemies in close combat.-->
+		<ExtToolTip ID="108" HeaderStringId="0" TextStringId="4308"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Higher stamina increases the maximum health points.-->
+		<ExtToolTip ID="109" HeaderStringId="0" TextStringId="4309"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Dexterity improves the probability of striking an enemy.-->
+		<ExtToolTip ID="110" HeaderStringId="0" TextStringId="4310"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Agility decreases the probability of being hit by an enemy.-->
+		<ExtToolTip ID="111" HeaderStringId="0" TextStringId="4311"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Intelligence increases the speed at which Mana reserves are replenished.-->
+		<ExtToolTip ID="112" HeaderStringId="0" TextStringId="4312"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Wisdom increases the maximum Mana reserves.-->
+		<ExtToolTip ID="113" HeaderStringId="0" TextStringId="4313"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Charisma improves the probability of successful use of Mind Magic and enhances the effect of positive spells like healing.-->
+		<ExtToolTip ID="114" HeaderStringId="0" TextStringId="4314"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A higher resistance against fire improves the odds of resisting Fire Magic and thus surviving a spell unharmed.-->
+		<ExtToolTip ID="115" HeaderStringId="0" TextStringId="4315"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Higher resistance against ice improves the odds of withstanding Ice Magic and surviving a spell unharmed.-->
+		<ExtToolTip ID="116" HeaderStringId="0" TextStringId="4316"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Higher resistance against Black Magic increases the odds of withstanding Black Magic and surviving the effects of a spell unharmed.-->
+		<ExtToolTip ID="117" HeaderStringId="0" TextStringId="4317"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A higher resistance against Mind Magic increases the odds of withstanding Mind Magic and surviving the effects of a spell unharmed.-->
+		<ExtToolTip ID="118" HeaderStringId="0" TextStringId="4318"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A higher fighting speed results in faster melee and ranged attacks.-->
+		<ExtToolTip ID="119" HeaderStringId="0" TextStringId="4319"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A higher casting speed results in faster spell casting.-->
+		<ExtToolTip ID="120" HeaderStringId="0" TextStringId="4320"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A higher running speed allows for faster movement.-->
+		<ExtToolTip ID="121" HeaderStringId="0" TextStringId="4321"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Stats show various general values for the character.-->
+		<ExtToolTip ID="122" HeaderStringId="0" TextStringId="4322"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Resistances show the ability to withstand certain types of magic.-->
+		<ExtToolTip ID="123" HeaderStringId="0" TextStringId="4323"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Speed shows how fast the character can walk, cast spells or fight.-->
+		<ExtToolTip ID="124" HeaderStringId="0" TextStringId="4324"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Shows the selected character's abilities.-->
+		<ExtToolTip ID="125" HeaderStringId="0" TextStringId="4325"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Shows the current level in that ability.-->
+		<ExtToolTip ID="126" HeaderStringId="0" TextStringId="4326"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: These are the character's base stats (without equipment).-->
+		<ExtToolTip ID="127" HeaderStringId="0" TextStringId="4327"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: These are the character stats with equipment.-->
+		<ExtToolTip ID="128" HeaderStringId="0" TextStringId="4328"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is where you can learn new abilities. However, you will need to acquire Ability Points beforehand.-->
+		<ExtToolTip ID="129" HeaderStringId="0" TextStringId="4329"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is where you can learn new abilities. In total, you can learn up to 10 new abilities.-->
+		<ExtToolTip ID="130" HeaderStringId="0" TextStringId="4330"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is the number of Ability Points you can distribute. Whenever you reach a new level, you are awarded Ability Points.-->
+		<ExtToolTip ID="131" HeaderStringId="0" TextStringId="4331"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is the number of Stats Points you can distribute. You are awarded Stats Points when you reach a new level.-->
+		<ExtToolTip ID="132" HeaderStringId="0" TextStringId="4332"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: If you chose a predefined character when starting the game, you can choose to have Ability and Stats Points automatically distributed in an optimal fashion here.-->
+		<ExtToolTip ID="133" HeaderStringId="0" TextStringId="4333"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This shows your current level and the amount of experience needed to reach the next level.-->
+		<ExtToolTip ID="134" HeaderStringId="0" TextStringId="4334"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use these arrows to assign points to your abilities.-->
+		<ExtToolTip ID="135" HeaderStringId="0" TextStringId="4335"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use these arrows to distribute the newly acquired points to your stats.-->
+		<ExtToolTip ID="136" HeaderStringId="0" TextStringId="4336"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Cancel-->
+		<ExtToolTip ID="137" HeaderStringId="0" TextStringId="4337"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Learn the selected abilities.-->
+		<ExtToolTip ID="138" HeaderStringId="0" TextStringId="4338"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Click here to select your Avatar.-->
+		<ExtToolTip ID="139" HeaderStringId="0" TextStringId="4339"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Click here to select the displayed hero.-->
+		<ExtToolTip ID="140" HeaderStringId="0" TextStringId="4340"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Wood reserves-->
+		<ExtToolTip ID="141" HeaderStringId="0" TextStringId="4341"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Iron reserves-->
+		<ExtToolTip ID="142" HeaderStringId="0" TextStringId="4342"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Stone reserves-->
+		<ExtToolTip ID="143" HeaderStringId="0" TextStringId="4343"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Moonsilver reserves-->
+		<ExtToolTip ID="144" HeaderStringId="0" TextStringId="4344"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Aria reserves-->
+		<ExtToolTip ID="145" HeaderStringId="0" TextStringId="4345"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Lenya reserves-->
+		<ExtToolTip ID="146" HeaderStringId="0" TextStringId="4346"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Food reserves-->
+		<ExtToolTip ID="147" HeaderStringId="0" TextStringId="4347"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Time of day - when the sun is centered over the horizon, it is midday, the moon is centered over the horizon, it denotes midnight.-->
+		<ExtToolTip ID="148" HeaderStringId="0" TextStringId="4348"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Takes you to the Options Menu.-->
+		<ExtToolTip ID="149" HeaderStringId="0" TextStringId="4349"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is the symbol for your avatar. Left-clicking selects, right-clicking centers the view on your character.-->
+		<ExtToolTip ID="150" HeaderStringId="0" TextStringId="4350"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is the symbol for one of your heroes. Left-clicking selects, right-click to center the view on him.-->
+		<ExtToolTip ID="151" HeaderStringId="0" TextStringId="4351"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Cast the displayed spell directly.-->
+		<ExtToolTip ID="152" HeaderStringId="0" TextStringId="4352"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use this to form a group. The currently selected units will be grouped together and assigned a symbol.-->
+		<ExtToolTip ID="153" HeaderStringId="0" TextStringId="4353"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use this to disband a group.-->
+		<ExtToolTip ID="154" HeaderStringId="0" TextStringId="4354"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use this to form a group. The currently selected units will be grouped together and assigned a symbol. A group that already exists in this slot will automatically be disbanded.-->
+		<ExtToolTip ID="155" HeaderStringId="0" TextStringId="4355"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use this to define a group. At least one unit must be selected.-->
+		<ExtToolTip ID="156" HeaderStringId="0" TextStringId="4356"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is a group symbol. The unit shown is the strongest or most common unit in the group. The number shows the number of members. Left-clicking selects the group, right-clicking centers the view on it.-->
+		<ExtToolTip ID="157" HeaderStringId="0" TextStringId="4357"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This enables quick access to workers of a particular race. The number shows the current amount of available workers. You can select the next available worker by left-clicking your mouse. With additional left-clicks, you can select more available workers.-->
+		<ExtToolTip ID="158" HeaderStringId="0" TextStringId="4358"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Shows the unit currently being summoned. Progress is shown by the green bar. Click on the portrait to abort the process.-->
+		<ExtToolTip ID="159" HeaderStringId="0" TextStringId="4359"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: These units are in the queue to be summoned. Left-click on a symbol to remove it from the queue.-->
+		<ExtToolTip ID="160" HeaderStringId="0" TextStringId="4360"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: The green bar shows progress. When it is full, the summoned unit appears.-->
+		<ExtToolTip ID="161" HeaderStringId="0" TextStringId="4361"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Use this to assign units a formation. At least two units must be selected.-->
+		<ExtToolTip ID="162" HeaderStringId="0" TextStringId="4362"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Single selection: Left-click to highlight a unit in the current selection and control it separately.-->
+		<ExtToolTip ID="163" HeaderStringId="0" TextStringId="4363"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Multiple selection: Left-click to highlight units in the current selection and control them separately. The number shows the unit count.-->
+		<ExtToolTip ID="164" HeaderStringId="0" TextStringId="4364"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: When units in the selection are highlighted, your orders are forwarded only to those units.-->
+		<ExtToolTip ID="166" HeaderStringId="0" TextStringId="4366"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is the portrait of the currently selected character.-->
+		<ExtToolTip ID="169" HeaderStringId="0" TextStringId="4369"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is a positive spell or effect that is active on this character.-->
+		<ExtToolTip ID="170" HeaderStringId="0" TextStringId="4370"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This is a negative spell or effect that currently influencing this character.-->
+		<ExtToolTip ID="171" HeaderStringId="0" TextStringId="4371"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Cast the displayed spell on the currently selected target. The smaller the icon, the further you will have to walk to be in range.-->
+		<ExtToolTip ID="172" HeaderStringId="0" TextStringId="4372"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Cannot be activated at the moment, either because the unit does not have enough Mana reserves or the ability is not yet ready for use again.-->
+		<ExtToolTip ID="173" HeaderStringId="0" TextStringId="4373"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This spell is currently active on yourself. Click to end the spell.-->
+		<ExtToolTip ID="174" HeaderStringId="0" TextStringId="4374"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Attack the selected target. The smaller the icon, the further you will have to travel to come in range.-->
+		<ExtToolTip ID="175" HeaderStringId="0" TextStringId="4375"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Here you can have your hero cast the displayed spell.-->
+		<ExtToolTip ID="176" HeaderStringId="0" TextStringId="4376"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Your Hero cannot activate this spell at the moment; perhaps he/she does not have enough Mana reserves or the ability is not yet available again.-->
+		<ExtToolTip ID="177" HeaderStringId="0" TextStringId="4377"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: This spell is currently active on your hero. Click to end the spell.-->
+		<ExtToolTip ID="178" HeaderStringId="0" TextStringId="4378"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Order your hero to cast the displayed spell on the currently selected target. The smaller the icon, the further your Hero will have to move to get in range.-->
+		<ExtToolTip ID="179" HeaderStringId="0" TextStringId="4379"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Order your hero to attack the currently selected target. The smaller the icon, the further your hero will have to move to get in range.-->
+		<ExtToolTip ID="180" HeaderStringId="0" TextStringId="4380"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Order a group to attack the currently selected target.-->
+		<ExtToolTip ID="181" HeaderStringId="0" TextStringId="4381"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Open the Inventory.-->
+		<ExtToolTip ID="182" HeaderStringId="0" TextStringId="4382"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Assign the selected units for a formation. Either select one of the standard formations, or leave the units in their current positions and define that as a free formation.-->
+		<ExtToolTip ID="183" HeaderStringId="0" TextStringId="4383"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Circle Formation: Melee fighters form a protective circle around the strongest unit in the selection.-->
+		<ExtToolTip ID="184" HeaderStringId="0" TextStringId="4384"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Semi-Circle Formation: Melee fighters organize themselves in a protective semi-circle around the strongest selected unit.-->
+		<ExtToolTip ID="185" HeaderStringId="0" TextStringId="4385"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Double Row Formation: All selected units line up to form two rows.-->
+		<ExtToolTip ID="186" HeaderStringId="0" TextStringId="4386"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A value of %i means that you have a %i%% chance to resist a Fire Magic or otherwise fire based attacks form an opponent of the same level.-->
+		<ExtToolTip ID="187" HeaderStringId="0" TextStringId="4686"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A value of %i means that you have a %i%% chance to resist a Ice Magic or other cold based attacks form an opponent of the same level.-->
+		<ExtToolTip ID="188" HeaderStringId="0" TextStringId="4687"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A value of %i means that you have a %i%% chance to resist a Black Magic attack form an opponent of the same level.-->
+		<ExtToolTip ID="189" HeaderStringId="0" TextStringId="4688"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: A value of %i means that you have a %i%% chance to resist a Mind Magic attack form an opponent of the same level.-->
+		<ExtToolTip ID="190" HeaderStringId="0" TextStringId="4689"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Issues command to attack the selected target-->
+		<ExtToolTip ID="191" HeaderStringId="0" TextStringId="4710"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Back to Main Menu-->
+		<ExtToolTip ID="192" HeaderStringId="0" TextStringId="8380"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Accept and enter game-->
+		<ExtToolTip ID="193" HeaderStringId="0" TextStringId="8381"/>
+		<!--HeaderStringId: Browse through Characterlist-->
+		<!--TextStringId: Click here to browse through the existing Characters.-->
+		<ExtToolTip ID="194" HeaderStringId="8382" TextStringId="11676"/>
+		<!--HeaderStringId: Browse through Characterlist-->
+		<!--TextStringId: Click here to select the next character-->
+		<ExtToolTip ID="195" HeaderStringId="8382" TextStringId="8384"/>
+		<!--HeaderStringId: Opens the Character Creation Menu-->
+		<!--TextStringId: Here you can create a new character-->
+		<ExtToolTip ID="196" HeaderStringId="8385" TextStringId="8386"/>
+		<!--HeaderStringId: Opens the Selection Menu for Predefined Characters-->
+		<!--TextStringId: Here you can select a predefined character for playing. These characters have been set up with stats and skills to be optimized for a certain style of play. They can be advanced on that scheme automatically through later levels.-->
+		<ExtToolTip ID="197" HeaderStringId="8387" TextStringId="8388"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Delete this character and all related savegames-->
+		<ExtToolTip ID="198" HeaderStringId="0" TextStringId="8389"/>
+		<!--HeaderStringId: <No String ID>-->
+		<!--TextStringId: Delete this savegame-->
+		<ExtToolTip ID="199" HeaderStringId="0" TextStringId="8391"/>
+		<!--TextStringId: Changes the view to full body-->
+		<ExtToolTip ID="200" HeaderStringId="7481" TextStringId="9023"/>
+		<!--TextStringId: Changes the view to portrait-->
+		<ExtToolTip ID="201" HeaderStringId="7481" TextStringId="9024"/>
+		<!--TextStringId: Sets the sex of the Avatar as female-->
+		<ExtToolTip ID="202" HeaderStringId="7481" TextStringId="9025"/>
+		<!--TextStringId: Sets the sex of the Avatar as male-->
+		<ExtToolTip ID="203" HeaderStringId="7481" TextStringId="9026"/>
+		<!--TextStringId: Resets the character sheet. Your current entries will be lost.-->
+		<ExtToolTip ID="204" HeaderStringId="7481" TextStringId="9027"/>
+		<!--TextStringId: Click here, to load the selected savegame and start the game-->
+		<ExtToolTip ID="205" HeaderStringId="7481" TextStringId="11674"/>
+		<!--TextStringId: Shows all open Games (Servers). The list can be sorted by name.-->
+		<ExtToolTip ID="206" HeaderStringId="7481" TextStringId="12568"/>
+		<!--TextStringId: Shows the map that will be played on the server. The list can be sorted by map name.-->
+		<ExtToolTip ID="207" HeaderStringId="7481" TextStringId="12569"/>
+		<!--TextStringId: Shows current and maximum number of players for the server. The list can be sorted by number of players.-->
+		<ExtToolTip ID="208" HeaderStringId="7481" TextStringId="12570"/>
+		<!--TextStringId: Shows the connection speed to the server. The smaller the value the faster the connection. The list can be sorted by ping time.-->
+		<ExtToolTip ID="209" HeaderStringId="7481" TextStringId="12571"/>
+		<!--TextStringId: The lock symbol shows that the game is password protected. The list can be sorted by password protected games.-->
+		<ExtToolTip ID="210" HeaderStringId="7481" TextStringId="12572"/>
+		<!--TextStringId: Here you can join the selected game. You can then choose your Avatar and Team. If the game is password protected, you will be asked for the password first.-->
+		<ExtToolTip ID="211" HeaderStringId="7481" TextStringId="12573"/>
+		<!--TextStringId: Here you can create your own game. You can then select the map to play and other settings yourself.-->
+		<ExtToolTip ID="212" HeaderStringId="7481" TextStringId="12574"/>
+		<!--TextStringId: Enter your password here if you want to limit access to your game. If you leave this field blank anyone is allowed to join your game.-->
+		<ExtToolTip ID="213" HeaderStringId="7481" TextStringId="12577"/>
+		<!--TextStringId: Here you can limit the maximum number of Teams allowed in your game. The maximum number of teams may affect the maps you can play.-->
+		<ExtToolTip ID="214" HeaderStringId="7481" TextStringId="12578"/>
+		<!--TextStringId: Here you can limit the maximum number of Players allowed in your game. The maximum number of players may affect the maps you can play.-->
+		<ExtToolTip ID="215" HeaderStringId="7481" TextStringId="12579"/>
+		<!--TextStringId: Here you can choose whether unknown territory will be covered in darkness. This encourages players to be more careful but also allows for surprise attacks.-->
+		<ExtToolTip ID="216" HeaderStringId="7481" TextStringId="12580"/>
+		<!--TextStringId: Once you are done adjusting settings, you can start the game here. Other players will then be able to join your game.-->
+		<ExtToolTip ID="217" HeaderStringId="7481" TextStringId="12581"/>
+		<!--TextStringId: Shows the names of all players and their respective avatar. The list can be sorted by player name.-->
+		<ExtToolTip ID="218" HeaderStringId="7481" TextStringId="12589"/>
+		<!--TextStringId: Shows who is with which team, each team has a different color. The list can be sorted by color.-->
+		<ExtToolTip ID="219" HeaderStringId="7481" TextStringId="12590"/>
+		<!--TextStringId: Shows the selected starting position. Also shows with which races you can play because the respective monuments are close to that starting position.-->
+		<ExtToolTip ID="220" HeaderStringId="7481" TextStringId="12591"/>
+		<!--TextStringId: Shows the player status. A player can either be ready or not. All players need to be ready in order to begin the game.-->
+		<ExtToolTip ID="221" HeaderStringId="7481" TextStringId="12592"/>
+		<!--TextStringId: Here you can select your Avatar by choosing from a list of predefined Avatars.-->
+		<ExtToolTip ID="222" HeaderStringId="7481" TextStringId="12593"/>
+		<!--TextStringId: Here you can kick the selected player out of the game. He will be removed from the list of players.-->
+		<ExtToolTip ID="223" HeaderStringId="7481" TextStringId="12594"/>
+		<!--TextStringId: Here you can close the game. It will not show up anymore for other players and other players can no longer join the game.-->
+		<ExtToolTip ID="224" HeaderStringId="7481" TextStringId="12595"/>
+		<!--TextStringId: Loads the selected map and begins the match. All players must be ready before the game can commence.-->
+		<ExtToolTip ID="225" HeaderStringId="7481" TextStringId="12596"/>
+		<!--TextStringId: Aborts creating this multiplayer game and goes back to the previous menu. All other players will be forced to leave the game.-->
+		<ExtToolTip ID="226" HeaderStringId="7481" TextStringId="12597"/>
+		<!--TextStringId: Your avatar is too far away from the bindstone to activate it.-->
+		<ExtToolTip ID="276" HeaderStringId="18242" TextStringId="18243"/>
+		<!--TextStringId: Your avatar can connect with this bindstone, thus making it his/her next resurrection mark. When your avatar dies he/she will reappear again at this bindstone. Your avatar can also travel between activated bindstones.-->
+		<ExtToolTip ID="278" HeaderStringId="18242" TextStringId="18245"/>
+		<!--TextStringId: Use this button to select the next, activated monument. Cycle through all claimed Monuments. The game view will center on each Monument.-->
+		<ExtToolTip ID="279" HeaderStringId="18242" TextStringId="18275"/>
+		<!--TextStringId: The prologue is an introduction into the game and contains story elements. In the prologue you will also get a lot valuable information and it is highly recommended when playing the first time.-->
+		<ExtToolTip ID="280" HeaderStringId="18242" TextStringId="21423"/>
+		<!--TextStringId: The unit limit will increase to %i units. The upgrade costs %i food. The unit limit is globally effective for all 3 races of either the light or the dark side.-->
+		<ExtToolTip ID="281" HeaderStringId="18242" TextStringId="21425"/>
+		<!--TextStringId: Light close combat fighter with sword and leather armor.-->
+		<ExtToolTip ID="282" HeaderStringId="18242" TextStringId="23432"/>
+		<!--TextStringId: Light crossbow shooter with leather armor. Medium firing range.-->
+		<ExtToolTip ID="283" HeaderStringId="18242" TextStringId="23433"/>
+		<!--TextStringId: Priest with a mace and light iron armory. Magic: Healing-->
+		<ExtToolTip ID="284" HeaderStringId="18242" TextStringId="27015"/>
+		<!--TextStringId: Defensive magician with a robe and a two-handed rod. Magic: Hypnosis (hypnotizes enemies)-->
+		<ExtToolTip ID="285" HeaderStringId="18242" TextStringId="27016"/>
+		<!--TextStringId: Steel-plated close combat fighter with halberd and heavy armor.-->
+		<ExtToolTip ID="286" HeaderStringId="18242" TextStringId="23436"/>
+		<!--TextStringId: Crossbow shooter with light iron armor. High range of fire.-->
+		<ExtToolTip ID="287" HeaderStringId="18242" TextStringId="23437"/>
+		<!--TextStringId: Hand-to-hand fighter with a long sword, shield and heavy armor. Magic: Aura of Dexterity ( high hit rate), Hallow (Damage against the undead)-->
+		<ExtToolTip ID="288" HeaderStringId="18242" TextStringId="27017"/>
+		<!--TextStringId: Offensive magician with a robe and a two-handed rod. Magic: Shock (damages enemies)-->
+		<ExtToolTip ID="289" HeaderStringId="18242" TextStringId="27018"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for the production of Mentalists and Enchanters.-->
+		<ExtToolTip ID="290" HeaderStringId="13360" TextStringId="27006"/>
+		<!--HeaderStringId: Resource building (Aria)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for the gathering of Aria. Requires Aria source in range.-->
+		<ExtToolTip ID="291" HeaderStringId="23441" TextStringId="23442"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for food production. Requires fish in range.-->
+		<ExtToolTip ID="292" HeaderStringId="13356" TextStringId="23443"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for enhanced food production. Requires fish in range.-->
+		<ExtToolTip ID="293" HeaderStringId="13356" TextStringId="23444"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with 1 worker. Food production.-->
+		<ExtToolTip ID="294" HeaderStringId="13356" TextStringId="23445"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows production of the titan unit, allows a higher population of workers and gives the ability to increase the number of maximum fighters.-->
+		<ExtToolTip ID="295" HeaderStringId="13354" TextStringId="13335"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for a more productive gathering of wood. Trees in close range are required.-->
+		<ExtToolTip ID="296" HeaderStringId="13355" TextStringId="23447"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for gathering of food. Requires game animals in range.-->
+		<ExtToolTip ID="297" HeaderStringId="13356" TextStringId="23448"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Medium Headquarter.-->
+		<ExtToolTip ID="298" HeaderStringId="13354" TextStringId="23449"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for enhanced mining of iron. Requires iron in range.-->
+		<ExtToolTip ID="299" HeaderStringId="13368" TextStringId="23450"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows increasing of the worker and combat unit limit. Required for construction of Large Headquarter.-->
+		<ExtToolTip ID="300" HeaderStringId="13354" TextStringId="23451"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with 1 worker. Doubles food production from hunters, fishers, farms and breeders in close range. It also allows units to regain health and Mana automatically.-->
+		<ExtToolTip ID="301" HeaderStringId="13356" TextStringId="27007"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with up to 5 workers. Serves production of food.-->
+		<ExtToolTip ID="302" HeaderStringId="13356" TextStringId="27008"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Is necessary for the production of lansquenets and paladins.-->
+		<ExtToolTip ID="303" HeaderStringId="13359" TextStringId="27011"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Is necessary for the production of marksmen.-->
+		<ExtToolTip ID="304" HeaderStringId="13359" TextStringId="27009"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby mines and doubles the yield of iron production.-->
+		<ExtToolTip ID="305" HeaderStringId="13368" TextStringId="27013"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Shoots arrows at enemies in firing range.-->
+		<ExtToolTip ID="306" HeaderStringId="13361" TextStringId="23456"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Assigned with 1 worker. Required for production of military units.-->
+		<ExtToolTip ID="307" HeaderStringId="13359" TextStringId="23457"/>
+		<!--HeaderStringId: Resource Building (Stone)-->
+		<!--TextStringId: Assigned with up to 5 workers. Speeds up gathering of stone. Requires stones in range.-->
+		<ExtToolTip ID="308" HeaderStringId="13363" TextStringId="23458"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Assigned with one worker. Receives deliveries from nearby woodcutters  and doubles the yield of wood production in the area.-->
+		<ExtToolTip ID="309" HeaderStringId="13355" TextStringId="27010"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for production of caster units.-->
+		<ExtToolTip ID="310" HeaderStringId="13360" TextStringId="27012"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Automatically heals woundet units in range.-->
+		<ExtToolTip ID="311" HeaderStringId="13361" TextStringId="27014"/>
+		<!--TextStringId: Formation: Block. This is where all selected members take on a block formation amongst each other.-->
+		<ExtToolTip ID="312" HeaderStringId="18242" TextStringId="25521"/>
+		<!--TextStringId: Borosh is a fighter from the cold nations of the west. He is used to the cold winter days back in his homestead and he faces every enemy with firmness and courage to fight. Men from the west go out into the world to attain fame and honor.-->
+		<ExtToolTip ID="313" HeaderStringId="18242" TextStringId="18561"/>
+		<!--TextStringId: Keshars family is eminently respectable. Long before he was born, it was clear that he would once lead an army in battle. Thus, they have been preparing him for this battle since the days of his short childhood - they  expect much of him.-->
+		<ExtToolTip ID="314" HeaderStringId="18242" TextStringId="18562"/>
+		<!--TextStringId: The Gerask is a hero of the nations, as he is was also one of them. In many cases, a knight of Order has served many years as a lansquenet before his level is promoted to that of a Knight of Order. Gerask fights for his beliefs, which gives him strength.-->
+		<ExtToolTip ID="315" HeaderStringId="18242" TextStringId="18563"/>
+		<!--TextStringId: Many years ago, Malin retreated in to the wildness in order to flee from the community of the humans. In his years of reclusion he has recognized the truth about the power of nature.-->
+		<ExtToolTip ID="316" HeaderStringId="18242" TextStringId="18564"/>
+		<!--TextStringId: The leader of the bandits has fought his way upwards, through the dreary alleyways. He has no mercy for the player, and nobody would expect anything different. The most important thing a bandit can have, is respect. And this is gained in a battle.-->
+		<ExtToolTip ID="317" HeaderStringId="18242" TextStringId="18566"/>
+		<!--TextStringId: Blackblade is the murderer without a conscience, who offers his services to the highest-bidder. Aptness and deceitfulness are his weapons, gold his virtue. Morals, decency or even mercy are only in his way to fortune and power.-->
+		<ExtToolTip ID="318" HeaderStringId="18242" TextStringId="18567"/>
+		<!--TextStringId: To become an acolythe, a human must literally walk through an inferno. Only he, who masters the flames, can serve the Firegod. And it is not uncommon that the ones who have suffered such agony and are chosen by Zarach, loses their minds!-->
+		<ExtToolTip ID="319" HeaderStringId="18242" TextStringId="18569"/>
+		<!--TextStringId: Many years ago, Mirelle committed an offense against the elves, which faded to a legend in the course of time. The elves punished what she had done by letting her soul freeze to ice. Her strong spirit, however, was able to overcome and master that curse.-->
+		<ExtToolTip ID="320" HeaderStringId="18242" TextStringId="18570"/>
+		<!--TextStringId: A human gifted with the power of magic takes a long time to climb to the level of an arch magician. Many years of studies are necessary to master the arcane arts to the extent Cera does. Arch magicians often provide strong forces with her powers.-->
+		<ExtToolTip ID="321" HeaderStringId="18242" TextStringId="26994"/>
+		<!--TextStringId: In order to reign over the undead you must sell your soul to Nor. The Forgotten One enjoys lending the power of death to a willing mortal who is craving for power, more than anything. This is how Ktena became a feared warrior and captain.-->
+		<ExtToolTip ID="322" HeaderStringId="18242" TextStringId="26995"/>
+		<!--TextStringId: Turn the additional tootlips (one of which you are reading right now) on and off.-->
+		<ExtToolTip ID="323" HeaderStringId="18242" TextStringId="26836"/>
+		<!--TextStringId: Settings for screen resolution and color depth. Higher screen resolutions and color depths require a higher level of system performance. In an active game, these options are not available, you must be in the start menu to change the screen resolution.-->
+		<ExtToolTip ID="324" HeaderStringId="18242" TextStringId="26837"/>
+		<!--TextStringId: The filter defines the display-quality of textures in the game. Bilinear is the setting for normal image quality with low system load. Anisotropic uses more system resources, but offers a better image quality.-->
+		<ExtToolTip ID="325" HeaderStringId="18242" TextStringId="26850"/>
+		<!--TextStringId: Settings for the shadow types for objects and characters in the game. Turn shadows of completely (fastest speed), set to point-shadows (simple, round shadows) or activate the real shadows (highest load on system). Shadow types 'high' and 'very high' are only available with Effectlightmap set to on.-->
+		<ExtToolTip ID="326" HeaderStringId="18242" TextStringId="26851"/>
+		<!--TextStringId: The visibility range determines in which range objects remain visible in the ego-perspective (3rd person). A shorter visibility range brings advantages in speed.-->
+		<ExtToolTip ID="327" HeaderStringId="18242" TextStringId="26853"/>
+		<!--TextStringId: Determine the basic quality of applied textures. A lower setting brings advantages in speed though this also leads to a slightly blurry impression of the image.-->
+		<ExtToolTip ID="328" HeaderStringId="18242" TextStringId="26852"/>
+		<!--TextStringId: Decorative objects or additional objects for the landscape such as grass plants and bushes. Turning off the decorative objects brings a slight advantage in speed.-->
+		<ExtToolTip ID="329" HeaderStringId="18242" TextStringId="26854"/>
+		<!--TextStringId: Environment mapping controls the mirroring and reflections in the game environment. This has an effect, particularly on how water is displayed. Without Environment Mapping, the water won't reflect the surroundings, although, at the same time, it does bring an advantage in speed.-->
+		<ExtToolTip ID="330" HeaderStringId="18242" TextStringId="26855"/>
+		<!--TextStringId: Effect Lightmap controls the lighting in the landscape, evoked by effects and fire. Turning off the lightmap brings an advantage in speed.-->
+		<ExtToolTip ID="331" HeaderStringId="18242" TextStringId="26856"/>
+		<!--TextStringId: When you have Flat Shades activated, covered body parts of characters or highlighted with blue or red, and remain visible in spite of being covered. This is helpful for orientation purposes.-->
+		<ExtToolTip ID="332" HeaderStringId="18242" TextStringId="26857"/>
+		<!--TextStringId: Vsync makes sure that the frame rate corresponds to the frame rate of your viewing devices. When you turn off Vsync, it is possible that you will experience a high amount of frame repetitions in the game, when you scroll or rotate the camera, however, image disturbances may occur.-->
+		<ExtToolTip ID="333" HeaderStringId="18242" TextStringId="26858"/>
+		<!--TextStringId: A defective driver or configuration of input devices can lead to delays in the game. You can avoid this by activating Avoid Input lag. Activating this function can lead to slight losses in speed.-->
+		<ExtToolTip ID="334" HeaderStringId="18242" TextStringId="26865"/>
+		<!--TextStringId: In the easy game mode, enemies are easier to defeat.-->
+		<ExtToolTip ID="335" HeaderStringId="18242" TextStringId="26902"/>
+		<!--TextStringId: Turn the display of battle damages in the game on and off. Battle damage will be displayed in numbers above the fighting characters.-->
+		<ExtToolTip ID="336" HeaderStringId="18242" TextStringId="26911"/>
+		<!--TextStringId: This is where you can generally turn the background music of the game on and off.-->
+		<ExtToolTip ID="337" HeaderStringId="18242" TextStringId="26838"/>
+		<!--TextStringId: Move the controller to regulate the volume of the background music.-->
+		<ExtToolTip ID="338" HeaderStringId="18242" TextStringId="26839"/>
+		<!--TextStringId: This is where the sound effects in the game are generally turned on or off.-->
+		<ExtToolTip ID="339" HeaderStringId="18242" TextStringId="26840"/>
+		<!--TextStringId: This is used to adjust the volume of the sound effects.-->
+		<ExtToolTip ID="340" HeaderStringId="18242" TextStringId="26841"/>
+		<!--TextStringId: By clicking this button, you can turn the speech in dialogs and render scenes on and off. The setting Reduced only turns off the responses from your units.-->
+		<ExtToolTip ID="341" HeaderStringId="18242" TextStringId="26842"/>
+		<!--TextStringId: Use this controller to adjust the volume of the voice output in dialogs and render sequences.-->
+		<ExtToolTip ID="342" HeaderStringId="18242" TextStringId="26843"/>
+		<!--TextStringId: This is where you make the settings for 3d-sound. 'Hardware' uses, provided it is installed, your 3d soundcard, 'Software' emulates a 3d-soundcard by utilizing the system resources.-->
+		<ExtToolTip ID="343" HeaderStringId="18242" TextStringId="26860"/>
+		<!--TextStringId: This is where you can adjust the style of audio output, depending on which sound system you use.-->
+		<ExtToolTip ID="344" HeaderStringId="18242" TextStringId="26861"/>
+		<!--TextStringId: As long as this function is activated, the camera will automatically direct itself northwards after every rotation. This is helpful for orientation purposes.-->
+		<ExtToolTip ID="345" HeaderStringId="18242" TextStringId="26844"/>
+		<!--TextStringId: Deactivate the scroll function of your right mouse button.-->
+		<ExtToolTip ID="346" HeaderStringId="18242" TextStringId="26845"/>
+		<!--TextStringId: Activate Border Scrolling. The visible section of the screen  will then automatically be moved when the mouse cursor is moved to the edge of the screen.-->
+		<ExtToolTip ID="347" HeaderStringId="18242" TextStringId="26846"/>
+		<!--TextStringId: Adjust the Border Scrolling speed. The higher the controller is set, the faster the visible screen section moves with the mouse cursor.-->
+		<ExtToolTip ID="348" HeaderStringId="18242" TextStringId="26847"/>
+		<!--TextStringId: Invert the vertical camera movements with the mouse.-->
+		<ExtToolTip ID="349" HeaderStringId="18242" TextStringId="26891"/>
+		<!--TextStringId: Enter your Internet connection speed. The game requires this information in order to select the optimal network settings.-->
+		<ExtToolTip ID="350" HeaderStringId="18242" TextStringId="26892"/>
+		<!--TextStringId: Please specify whether you use a router to connect to the Internet.-->
+		<ExtToolTip ID="351" HeaderStringId="18242" TextStringId="26893"/>
+		<!--TextStringId: When activated, you avatar will go to friendly units on his own to help them, in case they are attacked. This is particularly helpful for fighter-avatars, magicians should deactivate this function.-->
+		<ExtToolTip ID="352" HeaderStringId="18242" TextStringId="26936"/>
+		<!--TextStringId: You are currently not allowed to use this rune shaft. This shaft becomes available when your avatar has climbed a few levels, thus being able to control more heroes simultaneously.-->
+		<ExtToolTip ID="353" HeaderStringId="18242" TextStringId="26937"/>
+		<!--TextStringId: Reverts the function of the keys for horizontal camera rotations.-->
+		<ExtToolTip ID="354" HeaderStringId="18242" TextStringId="26895"/>
+		<!--TextStringId: Reverts the function of the key for Camera-zoom.-->
+		<ExtToolTip ID="355" HeaderStringId="18242" TextStringId="26896"/>
+		<!--TextStringId: This is your rune-power. With every worker or hero you produce, you lose rune power. The less rune power you have, the slower the production progress of additional  workers and heroes. Your rune-power regenerates itself in the course of time.-->
+		<ExtToolTip ID="356" HeaderStringId="18242" TextStringId="26712"/>
+		<!--TextStringId: Use these arrows to scroll through the merchant's goods.-->
+		<ExtToolTip ID="358" HeaderStringId="18242" TextStringId="26773"/>
+		<!--TextStringId: Use these arrows to scroll through your possessions.-->
+		<ExtToolTip ID="359" HeaderStringId="18242" TextStringId="26774"/>
+		<!--TextStringId: This is the current amount of money you possess. Use this money to buy objects from merchants. 100 copper coins equal one silver coin and 100 silver coins equal one gold coin.-->
+		<ExtToolTip ID="360" HeaderStringId="18242" TextStringId="26775"/>
+		<!--TextStringId: This is the selection of armor and equipment the merchant has to offer.-->
+		<ExtToolTip ID="363" HeaderStringId="18242" TextStringId="26789"/>
+		<!--TextStringId: This is the selection of magic spells the merchant has to offer.-->
+		<ExtToolTip ID="364" HeaderStringId="18242" TextStringId="26790"/>
+		<!--TextStringId: This is the selection of runes the merchant has to offer.-->
+		<ExtToolTip ID="365" HeaderStringId="18242" TextStringId="26791"/>
+		<!--TextStringId: This is the selection of unit and building/construction plans the merchant has to offer.-->
+		<ExtToolTip ID="366" HeaderStringId="18242" TextStringId="26792"/>
+		<!--TextStringId: This is the Merchant's selection of quest objects and valuable objects.-->
+		<ExtToolTip ID="367" HeaderStringId="18242" TextStringId="26793"/>
+		<!--TextStringId: Maximum number of workers you may currently produce as well as the currently produced amount.-->
+		<ExtToolTip ID="368" HeaderStringId="18242" TextStringId="26795"/>
+		<!--TextStringId: Maximum number of battle units you may currently produce as well as the currently produced amount.-->
+		<ExtToolTip ID="369" HeaderStringId="18242" TextStringId="26797"/>
+		<!--TextStringId: Activate the monument, upon which you may call for units at this monument.-->
+		<ExtToolTip ID="370" HeaderStringId="18242" TextStringId="26819"/>
+		<!--TextStringId: This button releases the monument. When you release the last monument of a hero or race, you automatically and instantly lose all units of the respective type.-->
+		<ExtToolTip ID="371" HeaderStringId="18242" TextStringId="26820"/>
+		<!--TextStringId: Go to the Main Menu, where you can adjust settings and save the game, load a game or quit the game.-->
+		<ExtToolTip ID="372" HeaderStringId="18242" TextStringId="26821"/>
+		<!--TextStringId: Refresh the information in the server list. This may take a few moments.-->
+		<ExtToolTip ID="373" HeaderStringId="18242" TextStringId="26888"/>
+		<!--TextStringId: Enter a server address in the field to connect to this server address directly, provided the server you have entered exists and is active.-->
+		<ExtToolTip ID="374" HeaderStringId="18242" TextStringId="26897"/>
+		<!--TextStringId: Connect to the server you have chosen. This may take a moment, depending on connection speed and server capacity.-->
+		<ExtToolTip ID="375" HeaderStringId="18242" TextStringId="26899"/>
+		<!--TextStringId: Opens a new network game on your system. Invite other players to join this game.-->
+		<ExtToolTip ID="376" HeaderStringId="18242" TextStringId="26900"/>
+		<!--TextStringId: Accept settings and close this menu.-->
+		<ExtToolTip ID="377" HeaderStringId="18242" TextStringId="26903"/>
+		<!--TextStringId: When you place armor for legs in this field, the robe will be taken out of the field for chest armor.-->
+		<ExtToolTip ID="378" HeaderStringId="18242" TextStringId="26905"/>
+		<!--TextStringId: When you take the one-handed item in one hand, the two-handed item will be removed and placed back into your inventory.-->
+		<ExtToolTip ID="379" HeaderStringId="18242" TextStringId="26912"/>
+		<!--TextStringId: You avatar can travel between activated bindstones. As soon as you have activated this function, a menu with your active bindstones appears. Select the destination of your choice and click on okay to travel to that spot.-->
+		<ExtToolTip ID="380" HeaderStringId="18242" TextStringId="26910"/>
+		<!--TextStringId: When you activate this bindstone, the soul of your avatar is bound to this location. In case your avatar dies, he will be reborn at this bindstone.-->
+		<ExtToolTip ID="381" HeaderStringId="18242" TextStringId="26938"/>
+		<!--TextStringId: Select the level of difficulty in the game. 'Normal' is the default setting and should offer an appealing gaming experience. 'Easy' means elementary enemies, 'Hard' gives your more enemies.-->
+		<ExtToolTip ID="382" HeaderStringId="18242" TextStringId="26953"/>
+		<!--TextStringId: Regulates display of battle damage. ’None' turns off battle damage display, 'Avatar' only shows damage to or caused by the avatar. 'Avatar and heroes' adds the heroes damage, 'All' shows damage-level of all characters.-->
+		<ExtToolTip ID="383" HeaderStringId="18242" TextStringId="26954"/>
+		<!--TextStringId: There are enemies nearby, you may not activate this monument yet.-->
+		<ExtToolTip ID="384" HeaderStringId="18242" TextStringId="27004"/>
+		<!--TextStringId: Simple distance-fighter with an arch and a light leather suit of armor.-->
+		<ExtToolTip ID="385" HeaderStringId="18242" TextStringId="27019"/>
+		<!--TextStringId: Defensive magician with a  robe and a two-handed rod. Magic: Healing-->
+		<ExtToolTip ID="386" HeaderStringId="18242" TextStringId="27020"/>
+		<!--TextStringId: Simple hand-to-hand fighter with a leather suit of armor and a two-handed rod.-->
+		<ExtToolTip ID="387" HeaderStringId="18242" TextStringId="27021"/>
+		<!--TextStringId: Distance-fighter with leather armor and an arch. Battle abilities: Arrows cause more damage-->
+		<ExtToolTip ID="388" HeaderStringId="18242" TextStringId="27022"/>
+		<!--TextStringId: Magician with a robe and a one-handed rod. Magic: Iceburst (defeats enemies)-->
+		<ExtToolTip ID="389" HeaderStringId="18242" TextStringId="27023"/>
+		<!--TextStringId: Armored hand-to-hand fighter with a long sword and a shield.-->
+		<ExtToolTip ID="390" HeaderStringId="18242" TextStringId="27024"/>
+		<!--TextStringId: Armored distance-fighter with a long-bow.-->
+		<ExtToolTip ID="391" HeaderStringId="18242" TextStringId="27025"/>
+		<!--TextStringId: Magician with a robe and a two-handed rod. Magic: Aura of Healing-->
+		<ExtToolTip ID="392" HeaderStringId="18242" TextStringId="27026"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Medium Headquarters.-->
+		<ExtToolTip ID="393" HeaderStringId="13354" TextStringId="27027"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Large Headquarters.-->
+		<ExtToolTip ID="394" HeaderStringId="13354" TextStringId="27028"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows production of the titan unit and allows further upgrades of the worker and combat unti limits..-->
+		<ExtToolTip ID="395" HeaderStringId="13354" TextStringId="27029"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for a more productive gathering of wood. Trees in close range are required.-->
+		<ExtToolTip ID="396" HeaderStringId="13355" TextStringId="23447"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Assigned with up to 5 workers. Even faster wood gathering. Requires trees in range.-->
+		<ExtToolTip ID="397" HeaderStringId="13355" TextStringId="27030"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Assigned with up to 5 workers. Plants new trees in the area.-->
+		<ExtToolTip ID="398" HeaderStringId="13355" TextStringId="27031"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Assigned with 1 worker. Receives deliveries from woodcutters and master woodcutters and doubles the yield of wood production.-->
+		<ExtToolTip ID="399" HeaderStringId="13355" TextStringId="27032"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for gathering of food. Requires game animals in range.-->
+		<ExtToolTip ID="400" HeaderStringId="13356" TextStringId="23448"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with up to 5 workers. Serves the particularly rapid production of food. Requires game animals in range.-->
+		<ExtToolTip ID="401" HeaderStringId="13356" TextStringId="27033"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with up to 5 workers. Serves the production of food. Requires beery bushes in range.-->
+		<ExtToolTip ID="402" HeaderStringId="13356" TextStringId="27034"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from hunters and berry gatherers and doubles the yield of the food production. Gives units the possibility to regenerate Mana and health automatically.-->
+		<ExtToolTip ID="403" HeaderStringId="13356" TextStringId="27035"/>
+		<!--HeaderStringId: Resource Building (Lenya)-->
+		<!--TextStringId: Is assigned with up to 5 workers. Serves gathering of Lenya. Requires Lenya plants in range.-->
+		<ExtToolTip ID="404" HeaderStringId="13357" TextStringId="27036"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Assigned with 1 worker. Required for production of military units.-->
+		<ExtToolTip ID="405" HeaderStringId="13359" TextStringId="23457"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for production of magically-gifted units.-->
+		<ExtToolTip ID="406" HeaderStringId="13360" TextStringId="27037"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Shoots arrows at enemies in firing range.-->
+		<ExtToolTip ID="407" HeaderStringId="13361" TextStringId="23456"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Automatically shoots bolts of ice at enemies in range of fire.-->
+		<ExtToolTip ID="408" HeaderStringId="13361" TextStringId="27038"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for the production of wind riflemen and wanderers.-->
+		<ExtToolTip ID="409" HeaderStringId="13359" TextStringId="27039"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for the production of keepers and wanderers.-->
+		<ExtToolTip ID="410" HeaderStringId="13359" TextStringId="27040"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for the production of druids and ice-magicians.-->
+		<ExtToolTip ID="411" HeaderStringId="13360" TextStringId="27041"/>
+		<!--TextStringId: Hand-to-hand fighter with light iron armor and a one-handed axe.-->
+		<ExtToolTip ID="412" HeaderStringId="18242" TextStringId="27042"/>
+		<!--TextStringId: Hand-to-hand fighter with light iron armor, an iron mace and a shield.-->
+		<ExtToolTip ID="413" HeaderStringId="18242" TextStringId="27043"/>
+		<!--TextStringId: Hand-to-hand fighter with middle-class armor and a two-handed Moonsilver-axe.-->
+		<ExtToolTip ID="414" HeaderStringId="18242" TextStringId="27044"/>
+		<!--TextStringId: Priest with middle-class armor, a battle hammer and a magical rod. Battle abilities: Heals confederate units in the area.-->
+		<ExtToolTip ID="415" HeaderStringId="18242" TextStringId="27045"/>
+		<!--TextStringId: Hand-to-hand fighter with heavy armor, a Moonsilver-hammer and a Moonsilver-shield.-->
+		<ExtToolTip ID="416" HeaderStringId="18242" TextStringId="27046"/>
+		<!--TextStringId: Hand-to-hand fighter with heavy armor and a two-handed ram. Specialty: Destroy buildings.-->
+		<ExtToolTip ID="417" HeaderStringId="18242" TextStringId="27047"/>
+		<!--TextStringId: Hand-to-hand fighter with Moonsilver-armor and two one-handed Moonsilver axes.-->
+		<ExtToolTip ID="418" HeaderStringId="18242" TextStringId="27048"/>
+		<!--TextStringId: Priest with Moonsilver-armor, a Moonsilver-hammer and magestaff or shield. Battle abilities: Supports the melee combat abilities of friendly units in the area.-->
+		<ExtToolTip ID="419" HeaderStringId="18242" TextStringId="27049"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Medium Headquarters.-->
+		<ExtToolTip ID="420" HeaderStringId="13354" TextStringId="27027"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Large Headquarters.-->
+		<ExtToolTip ID="421" HeaderStringId="13354" TextStringId="27028"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows production of the titan unit and allows further upgrades of the worker and combat unti limits..-->
+		<ExtToolTip ID="422" HeaderStringId="13354" TextStringId="27029"/>
+		<!--HeaderStringId: Resource Building (Stone)-->
+		<!--TextStringId: Assigned with up to 5 workers. Speeds up gathering of stone. Requires stones in range.-->
+		<ExtToolTip ID="423" HeaderStringId="13363" TextStringId="23458"/>
+		<!--HeaderStringId: Resource Building (Stone)-->
+		<!--TextStringId: Assigned with one worker. Receives deliveries from nearby quarries and doubles the yield of stone production.-->
+		<ExtToolTip ID="424" HeaderStringId="13363" TextStringId="27050"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with 1 worker. Food production.-->
+		<ExtToolTip ID="425" HeaderStringId="13356" TextStringId="23445"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with 1 worker. Receives deliveries from nearby hog farmers and doubles the yield of food production. Give units the possibility to regenerate their Mana and health automatically.-->
+		<ExtToolTip ID="426" HeaderStringId="13356" TextStringId="27051"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for enhanced mining of iron. Requires iron in range.-->
+		<ExtToolTip ID="427" HeaderStringId="13368" TextStringId="23450"/>
+		<!--HeaderStringId: Resource Building (Moonsilver)-->
+		<!--TextStringId: Assigned with up to 5 workers. Serves mining of Moonsilver. Requires nearby Moonsilver resources.-->
+		<ExtToolTip ID="428" HeaderStringId="13370" TextStringId="27052"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby mines and doubles the yield of iron production.-->
+		<ExtToolTip ID="429" HeaderStringId="13368" TextStringId="27053"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Assigned with 1 worker. Required for production of military units.-->
+		<ExtToolTip ID="430" HeaderStringId="13359" TextStringId="23457"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of warriors, defenders, elite and the eldest.-->
+		<ExtToolTip ID="431" HeaderStringId="13359" TextStringId="27054"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of defenders, demolishers , elite and the eldest.-->
+		<ExtToolTip ID="432" HeaderStringId="13359" TextStringId="27055"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of Priests of war and the eldest.-->
+		<ExtToolTip ID="433" HeaderStringId="13359" TextStringId="27056"/>
+		<!--TextStringId: Simple hand-to-hand fighter with a weak leather suit of armor and a wooden mace.-->
+		<ExtToolTip ID="434" HeaderStringId="18242" TextStringId="27057"/>
+		<!--TextStringId: Simply magician with a simple leather protection and a totem. Magic: Pain (damages enemies)-->
+		<ExtToolTip ID="435" HeaderStringId="18242" TextStringId="27058"/>
+		<!--TextStringId: Simple hand-to-hand fighter with leather armory and iron mounting and a lance.-->
+		<ExtToolTip ID="436" HeaderStringId="18242" TextStringId="27059"/>
+		<!--TextStringId: Wears leather armory with iron mounting, a wooden mace and Orc-drums. Battle abilities: Reinforces his own troop’s battle abilities with the help of his music.-->
+		<ExtToolTip ID="437" HeaderStringId="18242" TextStringId="27060"/>
+		<!--TextStringId: Hand-to-hand fighter with leather armory and iron mounting, a saber and an axe.-->
+		<ExtToolTip ID="438" HeaderStringId="18242" TextStringId="27061"/>
+		<!--TextStringId: A strong magician armory with iron mounting and a magical skull-wand. Magic: Fireblow (damages enemies)-->
+		<ExtToolTip ID="439" HeaderStringId="18242" TextStringId="27062"/>
+		<!--TextStringId: Strong hand-to-hand fighter with heavy iron-armor and a two-handed battle-hammer.-->
+		<ExtToolTip ID="440" HeaderStringId="18242" TextStringId="27063"/>
+		<!--TextStringId: Carries a heavy iron armory, a metal mace and an Orc-horn. Battle abilities: Reinforces the Orc's resistance to magic spells by means of his music.-->
+		<ExtToolTip ID="441" HeaderStringId="18242" TextStringId="27064"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Medium Headquarters.-->
+		<ExtToolTip ID="442" HeaderStringId="13354" TextStringId="27027"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Large Headquarters.-->
+		<ExtToolTip ID="443" HeaderStringId="13354" TextStringId="27028"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows production of the titan unit and allows further upgrades of the worker and combat unti limits..-->
+		<ExtToolTip ID="444" HeaderStringId="13354" TextStringId="27029"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for a more productive gathering of wood. Trees in close range are required.-->
+		<ExtToolTip ID="445" HeaderStringId="13355" TextStringId="23447"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for gathering of food. Requires game animals in range.-->
+		<ExtToolTip ID="446" HeaderStringId="13356" TextStringId="23448"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for food production. Requires fish in range.-->
+		<ExtToolTip ID="447" HeaderStringId="13356" TextStringId="23443"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Assigned with 1 worker. Food production.-->
+		<ExtToolTip ID="448" HeaderStringId="13356" TextStringId="23445"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby hunters, fishers and breeders and doubles the yield of food production. Gives units the possibility to regenerate their Mana-reserves and their health automatically.-->
+		<ExtToolTip ID="449" HeaderStringId="13356" TextStringId="27066"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for enhanced mining of iron. Requires iron in range.-->
+		<ExtToolTip ID="450" HeaderStringId="13368" TextStringId="23450"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby mines and doubles the yield of iron production.-->
+		<ExtToolTip ID="451" HeaderStringId="13368" TextStringId="27013"/>
+		<!--HeaderStringId: Resource Building (Lenya)-->
+		<!--TextStringId: Is assigned with up to 5 workers. Required for winning Lenya. Requires Lenya plants in the range.-->
+		<ExtToolTip ID="452" HeaderStringId="13357" TextStringId="27067"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Is assigned with 1 worker. Required for production of all military units in need of iron.-->
+		<ExtToolTip ID="453" HeaderStringId="13359" TextStringId="27068"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of all military units in need of wood.-->
+		<ExtToolTip ID="454" HeaderStringId="13359" TextStringId="27069"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Is assigned with 1 worker. Required for production of magically-gifted units.-->
+		<ExtToolTip ID="455" HeaderStringId="13360" TextStringId="27070"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Automatically shoots flames at enemy units in range of fire.-->
+		<ExtToolTip ID="456" HeaderStringId="13361" TextStringId="27071"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of drummers and trumpet blowers.-->
+		<ExtToolTip ID="457" HeaderStringId="13359" TextStringId="27072"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for production of branders.-->
+		<ExtToolTip ID="458" HeaderStringId="13360" TextStringId="27073"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of veterans and trumpet blowers.-->
+		<ExtToolTip ID="459" HeaderStringId="13359" TextStringId="27074"/>
+		<!--TextStringId: Simple hand-to-hand fighter with a leather suit of armor and a wooden mace.-->
+		<ExtToolTip ID="460" HeaderStringId="18242" TextStringId="27075"/>
+		<!--TextStringId: Hand-to-hand fighter with leather armor. Armed with two wooden maces.-->
+		<ExtToolTip ID="461" HeaderStringId="18242" TextStringId="27076"/>
+		<!--TextStringId: Carries iron armory and a little bag of stones he throws at enemies.-->
+		<ExtToolTip ID="462" HeaderStringId="18242" TextStringId="27077"/>
+		<!--TextStringId: Carries leather armory and a huge mace of stone and wood, which he particularly uses to cause enormous damage to buildings.-->
+		<ExtToolTip ID="463" HeaderStringId="18242" TextStringId="27078"/>
+		<!--TextStringId: Hand-to-hand fighter with leather armory with iron mounting and a large wooden mace.-->
+		<ExtToolTip ID="464" HeaderStringId="18242" TextStringId="27079"/>
+		<!--TextStringId: Distance-fighter with leather armory with iron mounting. Flings stones at his enemies.-->
+		<ExtToolTip ID="465" HeaderStringId="18242" TextStringId="27080"/>
+		<!--TextStringId: Strong hand-to-hand fighter with heavy iron-armor and two one-handed maces with iron mountings.-->
+		<ExtToolTip ID="466" HeaderStringId="18242" TextStringId="27081"/>
+		<!--TextStringId: Strong hand-to-hand fighter with a two-handed battle-hammer made of iron.-->
+		<ExtToolTip ID="467" HeaderStringId="18242" TextStringId="27082"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Medium Headquarters.-->
+		<ExtToolTip ID="468" HeaderStringId="13354" TextStringId="27027"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Large Headquarters.-->
+		<ExtToolTip ID="469" HeaderStringId="13354" TextStringId="27028"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows production of the titan unit and allows further upgrades of the worker and combat unti limits..-->
+		<ExtToolTip ID="470" HeaderStringId="13354" TextStringId="27029"/>
+		<!--HeaderStringId: Resource Building (Wood)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for a more productive gathering of wood. Trees in close range are required.-->
+		<ExtToolTip ID="471" HeaderStringId="13355" TextStringId="23447"/>
+		<!--HeaderStringId: Resource Building (Stone)-->
+		<!--TextStringId: Assigned with up to 5 workers. Speeds up gathering of stone. Requires stones in range.-->
+		<ExtToolTip ID="472" HeaderStringId="13363" TextStringId="23458"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for gathering of food. Requires game animals in range.-->
+		<ExtToolTip ID="473" HeaderStringId="13356" TextStringId="23448"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with up to 5 workers. Serves production of food. Collects corpses in the area.-->
+		<ExtToolTip ID="474" HeaderStringId="13356" TextStringId="27083"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby corpse collectors and hunters and doubles the yield of food production. Gives units the possibility to regenerate their Mana-reserves and their health automatically.-->
+		<ExtToolTip ID="475" HeaderStringId="13356" TextStringId="27084"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Is assigned with 1 worker. Allows production of military units.-->
+		<ExtToolTip ID="476" HeaderStringId="13359" TextStringId="27085"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Automatically flings stones at enemy units in range.-->
+		<ExtToolTip ID="477" HeaderStringId="13361" TextStringId="27086"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of throwers, crushers and flingers.-->
+		<ExtToolTip ID="478" HeaderStringId="13359" TextStringId="27087"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of berserks, flingers, destroyers and champions.-->
+		<ExtToolTip ID="479" HeaderStringId="13359" TextStringId="27088"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of Destroyer and Champions.-->
+		<ExtToolTip ID="480" HeaderStringId="13359" TextStringId="27089"/>
+		<!--TextStringId: Magician with a robe and a two-handed rod. Magic: Pain (damages the enemy)-->
+		<ExtToolTip ID="481" HeaderStringId="18242" TextStringId="27090"/>
+		<!--TextStringId: Hand-to-hand fighter with light iron armory, shield and sword. Magic: Lifetap (Steals life-energy from the enemy and adds it to your own reserves)-->
+		<ExtToolTip ID="482" HeaderStringId="18242" TextStringId="27091"/>
+		<!--TextStringId: Hand-to-hand fighter with light iron armory and two swords.-->
+		<ExtToolTip ID="483" HeaderStringId="18242" TextStringId="27092"/>
+		<!--TextStringId: Magician with a robe and a scythe. Magic: Summon Undead Goblin-->
+		<ExtToolTip ID="484" HeaderStringId="18242" TextStringId="27093"/>
+		<!--TextStringId: Hand-to-hand fighter with Moonsilver armory, a one-handed Moonsilver sword and a Moonsilver shield. Magic: Aura of Lifetap (Steals life-energy from enemies and adds it to your own reserves)-->
+		<ExtToolTip ID="485" HeaderStringId="18242" TextStringId="27094"/>
+		<!--TextStringId: Hand-to-hand fighter with heavy iron armory and a two-handed Moonsilver battle-hammer.-->
+		<ExtToolTip ID="486" HeaderStringId="18242" TextStringId="27095"/>
+		<!--TextStringId: Offensive magician with a robe and a two-handed magical rod. Magic: Death-->
+		<ExtToolTip ID="487" HeaderStringId="18242" TextStringId="27096"/>
+		<!--TextStringId: Hand-to-hand fighter with Moonsilver-armor and two one-handed Moonsilver hand-swords. Magic: Summon Spectre (creates an undead servant)-->
+		<ExtToolTip ID="488" HeaderStringId="18242" TextStringId="27097"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Medium Headquarters.-->
+		<ExtToolTip ID="489" HeaderStringId="13354" TextStringId="27027"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows upgrading of the worker and combat unit limit. Required for construction of Large Headquarters.-->
+		<ExtToolTip ID="490" HeaderStringId="13354" TextStringId="27028"/>
+		<!--HeaderStringId: Headquarter-->
+		<!--TextStringId: Allows production of the titan unit and allows further upgrades of the worker and combat unti limits..-->
+		<ExtToolTip ID="491" HeaderStringId="13354" TextStringId="27029"/>
+		<!--HeaderStringId: Resource Building (Stone)-->
+		<!--TextStringId: Assigned with up to 5 workers. Speeds up gathering of stone. Requires stones in range.-->
+		<ExtToolTip ID="492" HeaderStringId="13363" TextStringId="23458"/>
+		<!--HeaderStringId: Resource Building (Stone)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby quarries and doubles the yield of stone production.-->
+		<ExtToolTip ID="493" HeaderStringId="13363" TextStringId="27098"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with up to 5 workers. Serves production of food.-->
+		<ExtToolTip ID="494" HeaderStringId="13356" TextStringId="27008"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with 1 worker. Serves production of food.-->
+		<ExtToolTip ID="495" HeaderStringId="13356" TextStringId="27099"/>
+		<!--HeaderStringId: Resource Building (Food)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby fungus farms and breeders and doubles the yield of food production. Gives units the possibility to regenerate their Mana and food reserves automatically.-->
+		<ExtToolTip ID="496" HeaderStringId="13356" TextStringId="27100"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Up to 5 workers can be assigned here for enhanced mining of iron. Requires iron in range.-->
+		<ExtToolTip ID="497" HeaderStringId="13368" TextStringId="23450"/>
+		<!--HeaderStringId: Resource Building (Moonsilver)-->
+		<!--TextStringId: Assigned with up to 5 workers. Serves mining of Moonsilver. Requires nearby Moonsilver resources.-->
+		<ExtToolTip ID="498" HeaderStringId="13370" TextStringId="27052"/>
+		<!--HeaderStringId: Resource Building (Iron)-->
+		<!--TextStringId: Is assigned with 1 worker. Receives deliveries from nearby mines and doubles the yield of iron production.-->
+		<ExtToolTip ID="499" HeaderStringId="13368" TextStringId="27013"/>
+		<!--HeaderStringId: Resource building (Aria)-->
+		<!--TextStringId: Is assigned with up to 5 workers. Serves production of Aria.-->
+		<ExtToolTip ID="500" HeaderStringId="23441" TextStringId="27101"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Assigned with 1 worker. Required for production of military units.-->
+		<ExtToolTip ID="501" HeaderStringId="13359" TextStringId="23457"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Is assigned with 1 worker. Required for production of magically-gifted units.-->
+		<ExtToolTip ID="502" HeaderStringId="13360" TextStringId="27102"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Steals life-energy from attacking enemies.-->
+		<ExtToolTip ID="503" HeaderStringId="13361" TextStringId="27103"/>
+		<!--HeaderStringId: Defense Building-->
+		<!--TextStringId: Hypnotizes attacking enemies.-->
+		<ExtToolTip ID="504" HeaderStringId="13361" TextStringId="27104"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for production of necromancers and warlocks.-->
+		<ExtToolTip ID="505" HeaderStringId="13360" TextStringId="27105"/>
+		<!--HeaderStringId: Army Building (Casters)-->
+		<!--TextStringId: Required for production of warlocks and havocs.-->
+		<ExtToolTip ID="506" HeaderStringId="13360" TextStringId="27106"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of battlemasters and havocs.-->
+		<ExtToolTip ID="507" HeaderStringId="13359" TextStringId="27107"/>
+		<!--HeaderStringId: Army Building (Fighters)-->
+		<!--TextStringId: Required for production of deathknights and havocs.-->
+		<ExtToolTip ID="508" HeaderStringId="13359" TextStringId="27108"/>
+		<!--TextStringId: Determines whether creatures should be placed on the map. These creatures are hostile to all teams.-->
+		<ExtToolTip ID="509" HeaderStringId="18242" TextStringId="27110"/>
+		<!--TextStringId: The fire warrior uses the grevious art of battle to face his enemies with a strong hand. And in case the language of steel does not suffice, the fire warrior is skilled in fire magic.-->
+		<ExtToolTip ID="510" HeaderStringId="18242" TextStringId="27361"/>
+		<!--TextStringId: The ranger is a masterful marksman. His relatedness to nature has opened the paths of white magic to him.-->
+		<ExtToolTip ID="511" HeaderStringId="18242" TextStringId="27362"/>
+		<!--TextStringId: The shadow mage makes use of the dark arts, to fight fire with fire. However, he does not only rely on his magic powers, but instead, he is also fairly skilled in the simple battle art of self-defense.-->
+		<ExtToolTip ID="512" HeaderStringId="18242" TextStringId="27363"/>
+		<!--TextStringId: You cannot use this spell at the moment as it has been applied just recently.-->
+		<ExtToolTip ID="513" HeaderStringId="18242" TextStringId="27376"/>
+		<!--TextStringId: You cannot use this spell at the moment because your target is not in reach or cannot be seen.-->
+		<ExtToolTip ID="514" HeaderStringId="18242" TextStringId="27377"/>
+		<!--TextStringId: Determines the level of difficulty of the game. 'Easy' makes the enemy weaker during battles, 'Normal' is the default setting, 'Hard' increases the number of enemies on each island.-->
+		<ExtToolTip ID="515" HeaderStringId="18242" TextStringId="28311"/>
+		<!--TextStringId: Click here to load the selected character.-->
+		<ExtToolTip ID="516" HeaderStringId="999" TextStringId="28358"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Determines the level of difficulty of the game. 'Easy' makes the enemy weaker during battles, 'Normal' is the default setting, 'Hard' increases the number of enemies on each island.-->
+		<ExtToolTip ID="517" HeaderStringId="37291" TextStringId="28311"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Delete this characters previously saved games.-->
+		<ExtToolTip ID="518" HeaderStringId="37291" TextStringId="36813"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Select the correct settings for the speakers connected to your system.-->
+		<ExtToolTip ID="519" HeaderStringId="37291" TextStringId="28947"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: All of your units receive bonus {[0]}%%% fire resistance for {[1]/60:3,1} minutes. This spell can be applied even over long distances.-->
+		<ExtToolTip ID="520" HeaderStringId="37291" TextStringId="30671"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Inflicts {[0]} damage, applied to {[1]}%%% of your own life energy. The target loses {[2]}%%% agility and is {[3]}%%% slower in combat for {[4]:3,1} seconds.-->
+		<ExtToolTip ID="521" HeaderStringId="37291" TextStringId="30672"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Inflicts {[0]} damage, applied to {[1]}%%% of your own life energy. The target loses {[2]}%%% agility and is {[3]}%%% slower in combat for {[4]:3,1} seconds.-->
+		<ExtToolTip ID="522" HeaderStringId="37291" TextStringId="30673"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: #SPELLREF(1)Target unit recovers {[0]} health, receives a thorn shield for {[4]:3,1} seconds as well as {[2]}%%% increased dexterity and {[3]}%%% increased speed in combat.-->
+		<ExtToolTip ID="523" HeaderStringId="37291" TextStringId="30674"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: #SPELLREF(1)Target unit recovers {[0]} health, receives a thorn shield for {[4]:3,1} seconds as well as {[2]}%%% increased dexterity and {[3]}%%% increased speed in combat.-->
+		<ExtToolTip ID="524" HeaderStringId="37291" TextStringId="30675"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: #SPELLREF(0)This spell serves as a fire attack, ice attack and as a missile with a low damage effect.-->
+		<ExtToolTip ID="525" HeaderStringId="37291" TextStringId="30676"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: #SPELLREF(0)This spell serves as a fire attack, ice attack and as a missile.-->
+		<ExtToolTip ID="526" HeaderStringId="37291" TextStringId="30677"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: This spell serves as shock, calming and manaheist of {[4]} mana, all at once, with a low damage effect. Minimum damage: {[0]}, maximum damage: {[1]}.-->
+		<ExtToolTip ID="527" HeaderStringId="37291" TextStringId="30678"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: This spell serves as shock, calming and manaheist of {[4]} mana, all at once, with a high damage effect. Minimum damage: {[0]}, maximum damage: {[1]}-->
+		<ExtToolTip ID="528" HeaderStringId="37291" TextStringId="30679"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: This field cannot be equipped-->
+		<ExtToolTip ID="529" HeaderStringId="37291" TextStringId="30894"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: High, if you were able to destroy numerous enemy buildings and units without a high number of losses on your side.-->
+		<ExtToolTip ID="530" HeaderStringId="37291" TextStringId="37292"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: High, if you have collected a high amount of raw materials, have constructed a high number of buildings and units and if you were able to destroy a high number of enemy buildings and units.-->
+		<ExtToolTip ID="531" HeaderStringId="37291" TextStringId="37293"/>
+		<!--HeaderStringId: Blackmage-->
+		<!--TextStringId: This character possesses the skills of Black Magic. He injures his enemies with pain and curses or he summons undead servants to help him. He is equally well skilled in all areas of Black Magic.-->
+		<ExtToolTip ID="532" HeaderStringId="41370" TextStringId="42948"/>
+		<!--HeaderStringId: Whitemage-->
+		<!--TextStringId: This character possesses all the skills of White Magic. He can heal himself and his comrades, strengthen them, or summon creatures found in nature to come and support him.-->
+		<ExtToolTip ID="533" HeaderStringId="41371" TextStringId="42949"/>
+		<!--HeaderStringId: Light Fighter-->
+		<!--TextStringId: This character is well-skilled in light weapons and armor. He is quick and agile; however his battle skills do not have a very high damage effect.-->
+		<ExtToolTip ID="534" HeaderStringId="41372" TextStringId="42950"/>
+		<!--HeaderStringId: Heavy Fighter-->
+		<!--TextStringId: This character possesses the skills of battle with two handed weapons in heavy armor. He is very strong and persevering; hardly any other character can hold the front lines of battle as long as he does.-->
+		<ExtToolTip ID="535" HeaderStringId="41373" TextStringId="42951"/>
+		<!--HeaderStringId: Archer-->
+		<!--TextStringId: This character can handle all long-distance weapons with absolute precision. He can cause a tremendous amount of damage over a long distance and can also defend himself in hand-to-hand combat quite well.-->
+		<ExtToolTip ID="536" HeaderStringId="41374" TextStringId="42952"/>
+		<!--HeaderStringId: Mindmage-->
+		<!--TextStringId: This character is well versed in all forms of Mindmagic. He can burn the spirit of his enemies, force his will onto them or rob them of their magical powers. He also possesses healing powers, though they are not very strong.-->
+		<ExtToolTip ID="537" HeaderStringId="41375" TextStringId="42953"/>
+		<!--HeaderStringId: Mage of Elements-->
+		<!--TextStringId: This character is well-skilled in the powers of the three most important elements: Earth, Fire and Ice. He causes great damage with his elemental powers and his area spells.-->
+		<ExtToolTip ID="538" HeaderStringId="41376" TextStringId="42954"/>
+		<!--HeaderStringId: Start here as the Phoenix Guardian.-->
+		<!--TextStringId: After your experiences in 'The Order of Dawn', you have taken possession of the Phoenix Stone and you have taken off to far away lands. But now, your old friends have called for your help once again.-->
+		<ExtToolTip ID="539" HeaderStringId="42943" TextStringId="42939"/>
+		<!--HeaderStringId: Start here as the Wielder of the Shadowblade.-->
+		<!--TextStringId: After your experiences in 'The Breath of Winter', your soul is still bound to the Shadowblade and the mysterious Masked One, the only one who has an antidote for your dying soul, has forced you to take on a new journey.-->
+		<ExtToolTip ID="540" HeaderStringId="42942" TextStringId="42941"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: With that you have access to the advanced features of 'The Shadow of the Phoenix'. You may import Avatars from the Coop Mode and the ready-made Avatars have building destructors and swarm units. However, only players with 'Shadow of the Phoenix' installed can enter this game.-->
+		<ExtToolTip ID="541" HeaderStringId="32115" TextStringId="42403"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Here you can select which type of Avatar you would like to use. 'Imported' is only available if you have activated 'Phoenix Features'. In doing so you have the possibility to import Avatars from the Freeplay Mode.-->
+		<ExtToolTip ID="542" HeaderStringId="32115" TextStringId="48150"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: Import an Avatar from a former savegame for 'Order of Dawn' or 'Breath of Winter'.-->
+		<ExtToolTip ID="543" HeaderStringId="32115" TextStringId="42404"/>
+		<!--HeaderStringId: Phoenix-Avatar:-->
+		<!--TextStringId: You start as the Phoenix Guard.-->
+		<ExtToolTip ID="544" HeaderStringId="42947" TextStringId="42936"/>
+		<!--HeaderStringId: Shadowblade-Avatar:-->
+		<!--TextStringId: You start as the carrier of the Shadowblade.-->
+		<ExtToolTip ID="545" HeaderStringId="42946" TextStringId="42937"/>
+		<!--HeaderStringId: Import a character.-->
+		<!--TextStringId: Here you may import an Avatar from an older 'Order of Dawn' or 'Breath of Winter' savegame.-->
+		<ExtToolTip ID="546" HeaderStringId="42955" TextStringId="42956"/>
+		<!--HeaderStringId: Army Building (Swarm Units)-->
+		<!--TextStringId: Produces Bloodhound Swarm Units-->
+		<ExtToolTip ID="547" HeaderStringId="42957" TextStringId="42958"/>
+		<!--HeaderStringId: Army Building (Swarm Units)-->
+		<!--TextStringId: Produces Pixie Swarm Units-->
+		<ExtToolTip ID="548" HeaderStringId="42957" TextStringId="42959"/>
+		<!--HeaderStringId: Army Building (Swarm Units)-->
+		<!--TextStringId: Produces Ironbeak Swarm Units.-->
+		<ExtToolTip ID="549" HeaderStringId="42957" TextStringId="42961"/>
+		<!--HeaderStringId: Army Building (Swarm Units)-->
+		<!--TextStringId: Produces Darkwing Swarm Units.-->
+		<ExtToolTip ID="550" HeaderStringId="42957" TextStringId="42962"/>
+		<!--HeaderStringId: Army Building (Swarm Units)-->
+		<!--TextStringId: Produces Stoneram Swarm Units.-->
+		<ExtToolTip ID="551" HeaderStringId="42957" TextStringId="42963"/>
+		<!--HeaderStringId: Army Building (Swarm Units)-->
+		<!--TextStringId: Produces Wildboar Swarm Units.-->
+		<ExtToolTip ID="552" HeaderStringId="42957" TextStringId="42964"/>
+		<!--HeaderStringId: Army Building (Siege Weapons)-->
+		<!--TextStringId: Produces Star Mages (Building Destructors).-->
+		<ExtToolTip ID="553" HeaderStringId="42965" TextStringId="42966"/>
+		<!--HeaderStringId: Army Building (Siege Weapons)-->
+		<!--TextStringId: Produces Stormbringers  (Building Destructors).-->
+		<ExtToolTip ID="554" HeaderStringId="42965" TextStringId="42967"/>
+		<!--HeaderStringId: Army Building (Siege Weapons)-->
+		<!--TextStringId: Produces the Walking Fortress (Building Destructors).-->
+		<ExtToolTip ID="555" HeaderStringId="42965" TextStringId="42968"/>
+		<!--HeaderStringId: Army Building (Siege Weapons)-->
+		<!--TextStringId: Produces Harbinger of Chaos (Building Destructors).-->
+		<ExtToolTip ID="556" HeaderStringId="42965" TextStringId="42969"/>
+		<!--HeaderStringId: Army Building (Siege Weapons)-->
+		<!--TextStringId: Produces Siege Warriors (Building Destructors).-->
+		<ExtToolTip ID="557" HeaderStringId="42965" TextStringId="42970"/>
+		<!--HeaderStringId: Army Building (Siege Weapons)-->
+		<!--TextStringId: Produces Infernos (Building Destructors).-->
+		<ExtToolTip ID="558" HeaderStringId="42965" TextStringId="42971"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: A magician with a special Starlight spell, which damages buildings.-->
+		<ExtToolTip ID="559" HeaderStringId="32115" TextStringId="47496"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: A magician, who can summon the forces of Nature to destroy buildings.-->
+		<ExtToolTip ID="560" HeaderStringId="32115" TextStringId="47497"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: A magician, who can combine the forces of Chaos and catapult them against buildings.-->
+		<ExtToolTip ID="561" HeaderStringId="32115" TextStringId="47498"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: A Giant Troll with a siege tower buckled on to his body.-->
+		<ExtToolTip ID="562" HeaderStringId="32115" TextStringId="47493"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: A warrior with a heavy shield and strong armor, who causes high damage to buildings.-->
+		<ExtToolTip ID="563" HeaderStringId="32115" TextStringId="47494"/>
+		<!--HeaderStringId: -->
+		<!--TextStringId: A Fire Mage, who can catapult a special fire attack against buildings.-->
+		<ExtToolTip ID="564" HeaderStringId="32115" TextStringId="47495"/>
+		<!--HeaderStringId: Start here as the Wielder of the Shadowblade.-->
+		<!--TextStringId: Only available if 'SpellForce: The Breath of Winter' is installed.-->
+		<ExtToolTip ID="565" HeaderStringId="42942" TextStringId="48232"/>
+		<!--TextStringId: You can choose one of three window modes: 'Windowed' will run the game in a window of given resolution; 'Borderless' will run the game in a borderless window which covers the entire screen; 'Fullscreen' will run the game in fullscreen mode of given resolution.-->
+		<ExtToolTip ID="566" HeaderStringId="18242" TextStringId="48287"/>
+	</ExtToolTips>
+</XMLChunk>

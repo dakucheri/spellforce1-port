@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2029" SubType="0" Flags="0" Version="9">
+	<BuildingBases>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="1" RaceID="1" StringID="11873" UIExtTTId="0" LifePoints="250" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="2" CenterOfRotationX="-70" CenterOfRotationY="-500" AngleOffset="315" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="2" RaceID="1" StringID="192" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="15" CenterOfRotationY="-325" AngleOffset="315" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="3" RaceID="1" StringID="193" UIExtTTId="0" LifePoints="500" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="1" CenterOfRotationX="0" CenterOfRotationY="-650" AngleOffset="315" Flags="1"/>
+		<!--StringID: Woodcutter's Hut-->
+		<BuildingBase BuildingID="4" RaceID="1" StringID="194" UIExtTTId="0" LifePoints="40" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Sawmill-->
+		<BuildingBase BuildingID="5" RaceID="1" StringID="196" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="2" CenterOfRotationX="400" CenterOfRotationY="-340" AngleOffset="300" Flags="1"/>
+		<!--StringID: Cattle Breeding-->
+		<BuildingBase BuildingID="6" RaceID="1" StringID="195" UIExtTTId="0" LifePoints="160" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="430" AngleOffset="180" Flags="1"/>
+		<!--StringID: Quarry-->
+		<BuildingBase BuildingID="7" RaceID="1" StringID="197" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="140" CenterOfRotationY="-140" AngleOffset="45" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="8" RaceID="1" StringID="198" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="2" CenterOfRotationX="400" CenterOfRotationY="-400" AngleOffset="330" Flags="1"/>
+		<!--StringID: Hunting Lodge-->
+		<BuildingBase BuildingID="9" RaceID="1" StringID="199" UIExtTTId="0" LifePoints="60" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="315" Flags="1"/>
+		<!--StringID: Fisher's Hut-->
+		<BuildingBase BuildingID="10" RaceID="1" StringID="200" UIExtTTId="0" LifePoints="60" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-415" CenterOfRotationY="100" AngleOffset="45" Flags="1"/>
+		<!--StringID: Fishing Guild-->
+		<BuildingBase BuildingID="11" RaceID="1" StringID="201" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="280" CenterOfRotationY="-700" AngleOffset="315" Flags="1"/>
+		<!--StringID: Grainfarm-->
+		<BuildingBase BuildingID="12" RaceID="1" StringID="202" UIExtTTId="0" LifePoints="160" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="2" CenterOfRotationX="350" CenterOfRotationY="-400" AngleOffset="45" Flags="1"/>
+		<!--StringID: Crossbow Tower-->
+		<BuildingBase BuildingID="13" RaceID="1" StringID="203" UIExtTTId="0" LifePoints="130" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-260" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mine-->
+		<BuildingBase BuildingID="14" RaceID="1" StringID="204" UIExtTTId="0" LifePoints="70" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="420" CenterOfRotationY="-670" AngleOffset="315" Flags="1"/>
+		<!--StringID: Smelting Works-->
+		<BuildingBase BuildingID="15" RaceID="1" StringID="206" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="2" CenterOfRotationX="60" CenterOfRotationY="640" AngleOffset="225" Flags="1"/>
+		<!--StringID: Ariashrine-->
+		<BuildingBase BuildingID="16" RaceID="1" StringID="207" UIExtTTId="0" LifePoints="80" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="2" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Temple of Light-->
+		<BuildingBase BuildingID="17" RaceID="1" StringID="208" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="2" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Academy-->
+		<BuildingBase BuildingID="18" RaceID="1" StringID="12380" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="4000" DependentBuildingID="1" CenterOfRotationX="0" CenterOfRotationY="-360" AngleOffset="0" Flags="1"/>
+		<!--StringID: Master Armory-->
+		<BuildingBase BuildingID="19" RaceID="1" StringID="12381" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="1" CenterOfRotationX="-140" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="20" RaceID="3" StringID="12346" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="21" RaceID="3" StringID="212" UIExtTTId="0" LifePoints="250" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="20" CenterOfRotationX="0" CenterOfRotationY="-440" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="22" RaceID="3" StringID="213" UIExtTTId="0" LifePoints="500" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="21" CenterOfRotationX="365" CenterOfRotationY="-600" AngleOffset="320" Flags="1"/>
+		<!--StringID: Forester-->
+		<BuildingBase BuildingID="23" RaceID="3" StringID="214" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="20" CenterOfRotationX="160" CenterOfRotationY="-255" AngleOffset="225" Flags="1"/>
+		<!--StringID: Master Woodcutter-->
+		<BuildingBase BuildingID="24" RaceID="3" StringID="215" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="21" CenterOfRotationX="-530" CenterOfRotationY="330" AngleOffset="135" Flags="1"/>
+		<!--StringID: Hall of the Ancients-->
+		<BuildingBase BuildingID="25" RaceID="3" StringID="12344" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="21" CenterOfRotationX="-120" CenterOfRotationY="-360" AngleOffset="315" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="26" RaceID="3" StringID="217" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="5000" DependentBuildingID="20" CenterOfRotationX="250" CenterOfRotationY="-150" AngleOffset="315" Flags="1"/>
+		<!--StringID: Lenyagatherer-->
+		<BuildingBase BuildingID="27" RaceID="3" StringID="11678" UIExtTTId="0" LifePoints="80" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="20" CenterOfRotationX="160" CenterOfRotationY="-160" AngleOffset="0" Flags="1"/>
+		<!--StringID: Woodcutter's Hut-->
+		<BuildingBase BuildingID="28" RaceID="3" StringID="219" UIExtTTId="0" LifePoints="40" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="280" CenterOfRotationY="0" AngleOffset="315" Flags="1"/>
+		<!--StringID: Hunting Lodge-->
+		<BuildingBase BuildingID="29" RaceID="3" StringID="222" UIExtTTId="0" LifePoints="60" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-80" CenterOfRotationY="-200" AngleOffset="315" Flags="1"/>
+		<!--StringID: Iron Armory-->
+		<BuildingBase BuildingID="30" RaceID="3" StringID="12345" UIExtTTId="0" LifePoints="400" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="21" CenterOfRotationX="500" CenterOfRotationY="100" AngleOffset="225" Flags="1"/>
+		<!--StringID: Hunters Guild-->
+		<BuildingBase BuildingID="31" RaceID="3" StringID="221" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="21" CenterOfRotationX="-280" CenterOfRotationY="-560" AngleOffset="315" Flags="1"/>
+		<!--StringID: White Hand-->
+		<BuildingBase BuildingID="32" RaceID="1" StringID="223" UIExtTTId="0" LifePoints="130" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="2" CenterOfRotationX="0" CenterOfRotationY="-320" AngleOffset="270" Flags="1"/>
+		<!--StringID: Gathererhut-->
+		<BuildingBase BuildingID="33" RaceID="3" StringID="224" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="270" CenterOfRotationY="170" AngleOffset="225" Flags="1"/>
+		<!--StringID: Armory-->
+		<BuildingBase BuildingID="34" RaceID="3" StringID="225" UIExtTTId="0" LifePoints="60" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-150" CenterOfRotationY="-450" AngleOffset="0" Flags="1"/>
+		<!--StringID: Ailantery-->
+		<BuildingBase BuildingID="36" RaceID="3" StringID="11679" UIExtTTId="0" LifePoints="200" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="3000" DependentBuildingID="20" CenterOfRotationX="280" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Elf Druid Guild-->
+		<BuildingBase BuildingID="37" RaceID="3" StringID="11680" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-450" AngleOffset="0" Flags="1"/>
+		<!--StringID: Archer Tower-->
+		<BuildingBase BuildingID="38" RaceID="3" StringID="229" UIExtTTId="0" LifePoints="120" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Frostbringer-->
+		<BuildingBase BuildingID="39" RaceID="3" StringID="230" UIExtTTId="0" LifePoints="120" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="20" CenterOfRotationX="0" CenterOfRotationY="-200" AngleOffset="0" Flags="1"/>
+		<!--StringID: Archery Hall-->
+		<BuildingBase BuildingID="40" RaceID="3" StringID="13019" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="20" CenterOfRotationX="250" CenterOfRotationY="-275" AngleOffset="315" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="41" RaceID="2" StringID="12392" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="315" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="42" RaceID="2" StringID="12394" UIExtTTId="0" LifePoints="250" WorkerPlaces="1" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="41" CenterOfRotationX="-125" CenterOfRotationY="-430" AngleOffset="315" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="43" RaceID="2" StringID="12393" UIExtTTId="0" LifePoints="500" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="42" CenterOfRotationX="66" CenterOfRotationY="-350" AngleOffset="315" Flags="1"/>
+		<!--StringID: Quarry-->
+		<BuildingBase BuildingID="44" RaceID="2" StringID="12373" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-220" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Great Armory-->
+		<BuildingBase BuildingID="45" RaceID="2" StringID="12365" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="42" CenterOfRotationX="-340" CenterOfRotationY="75" AngleOffset="135" Flags="1"/>
+		<!--StringID: Stonemason's Hut-->
+		<BuildingBase BuildingID="46" RaceID="2" StringID="12389" UIExtTTId="0" LifePoints="130" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="3000" DependentBuildingID="41" CenterOfRotationX="367" CenterOfRotationY="-236" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="47" RaceID="2" StringID="12388" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="41" CenterOfRotationX="500" CenterOfRotationY="-280" AngleOffset="315" Flags="1"/>
+		<!--StringID: Pigfarm-->
+		<BuildingBase BuildingID="48" RaceID="2" StringID="12306" UIExtTTId="0" LifePoints="120" WorkerPlaces="1" MaxWorkers="1" OutlineCount="5" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-700" AngleOffset="135" Flags="1"/>
+		<!--StringID: Mine-->
+		<BuildingBase BuildingID="49" RaceID="2" StringID="12391" UIExtTTId="0" LifePoints="70" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-450" CenterOfRotationY="0" AngleOffset="45" Flags="1"/>
+		<!--StringID: Moonsilver Mine-->
+		<BuildingBase BuildingID="51" RaceID="2" StringID="13020" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="41" CenterOfRotationX="-280" CenterOfRotationY="-460" AngleOffset="315" Flags="1"/>
+		<!--StringID: Smelting Works-->
+		<BuildingBase BuildingID="52" RaceID="2" StringID="12390" UIExtTTId="0" LifePoints="140" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="3000" DependentBuildingID="41" CenterOfRotationX="-210" CenterOfRotationY="-580" AngleOffset="0" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="53" RaceID="2" StringID="12375" UIExtTTId="0" LifePoints="80" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-340" CenterOfRotationY="55" AngleOffset="135" Flags="1"/>
+		<!--StringID: Sawmill-->
+		<BuildingBase BuildingID="55" RaceID="3" StringID="1364" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="20" CenterOfRotationX="0" CenterOfRotationY="420" AngleOffset="180" Flags="1"/>
+		<!--StringID: Moonsilver Armory-->
+		<BuildingBase BuildingID="56" RaceID="6" StringID="12355" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="86" CenterOfRotationX="-140" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hall of Glory-->
+		<BuildingBase BuildingID="57" RaceID="5" StringID="12395" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="58" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="58" RaceID="5" StringID="249" UIExtTTId="0" LifePoints="90" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="45" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="59" RaceID="5" StringID="250" UIExtTTId="0" LifePoints="200" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="58" CenterOfRotationX="0" CenterOfRotationY="-750" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="60" RaceID="5" StringID="251" UIExtTTId="0" LifePoints="450" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="59" CenterOfRotationX="235" CenterOfRotationY="-400" AngleOffset="315" Flags="1"/>
+		<!--StringID: Woodcutter's Hut-->
+		<BuildingBase BuildingID="61" RaceID="5" StringID="252" UIExtTTId="0" LifePoints="40" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-300" CenterOfRotationY="150" AngleOffset="315" Flags="1"/>
+		<!--StringID: Smelting Works-->
+		<BuildingBase BuildingID="62" RaceID="5" StringID="253" UIExtTTId="0" LifePoints="200" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="58" CenterOfRotationX="350" CenterOfRotationY="-200" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="63" RaceID="5" StringID="254" UIExtTTId="0" LifePoints="140" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="58" CenterOfRotationX="0" CenterOfRotationY="-400" AngleOffset="315" Flags="1"/>
+		<!--StringID: Hunting Lodge-->
+		<BuildingBase BuildingID="64" RaceID="5" StringID="255" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-310" CenterOfRotationY="50" AngleOffset="90" Flags="1"/>
+		<!--StringID: Fisher's Hut-->
+		<BuildingBase BuildingID="65" RaceID="5" StringID="256" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-250" CenterOfRotationY="-150" AngleOffset="0" Flags="1"/>
+		<!--StringID: Boar Breeding-->
+		<BuildingBase BuildingID="66" RaceID="5" StringID="257" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-460" CenterOfRotationY="65" AngleOffset="90" Flags="1"/>
+		<!--StringID: Mine-->
+		<BuildingBase BuildingID="67" RaceID="5" StringID="258" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-750" CenterOfRotationY="-320" AngleOffset="90" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="68" RaceID="5" StringID="259" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-50" CenterOfRotationY="-400" AngleOffset="315" Flags="1"/>
+		<!--StringID: Croptent-->
+		<BuildingBase BuildingID="69" RaceID="5" StringID="11713" UIExtTTId="0" LifePoints="70" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="58" CenterOfRotationX="200" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Shaman's Hut-->
+		<BuildingBase BuildingID="70" RaceID="5" StringID="261" UIExtTTId="0" LifePoints="110" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="58" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Firestarter-->
+		<BuildingBase BuildingID="71" RaceID="5" StringID="262" UIExtTTId="0" LifePoints="140" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="280" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Blood Shrine-->
+		<BuildingBase BuildingID="72" RaceID="5" StringID="12396" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="59" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="73" RaceID="4" StringID="264" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="66" CenterOfRotationY="-470" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="74" RaceID="4" StringID="267" UIExtTTId="0" LifePoints="250" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="73" CenterOfRotationX="-140" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="75" RaceID="1" StringID="205" UIExtTTId="0" LifePoints="70" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-450" CenterOfRotationY="-170" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="76" RaceID="4" StringID="265" UIExtTTId="0" LifePoints="500" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="74" CenterOfRotationX="350" CenterOfRotationY="0" AngleOffset="0" Flags="1"/>
+		<!--StringID: Woodcutter's Hut-->
+		<BuildingBase BuildingID="77" RaceID="4" StringID="268" UIExtTTId="0" LifePoints="40" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-140" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Quarry-->
+		<BuildingBase BuildingID="78" RaceID="4" StringID="269" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-220" CenterOfRotationY="-430" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="79" RaceID="4" StringID="270" UIExtTTId="0" LifePoints="160" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="73" CenterOfRotationX="-420" CenterOfRotationY="-700" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hunting Lodge-->
+		<BuildingBase BuildingID="80" RaceID="4" StringID="271" UIExtTTId="0" LifePoints="60" WorkerPlaces="1" MaxWorkers="5" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-410" CenterOfRotationY="-230" AngleOffset="0" Flags="1"/>
+		<!--StringID: Stonecutter-->
+		<BuildingBase BuildingID="81" RaceID="4" StringID="12406" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="73" CenterOfRotationX="-90" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Corpse Collector-->
+		<BuildingBase BuildingID="82" RaceID="4" StringID="274" UIExtTTId="0" LifePoints="60" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-500" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mace Carver-->
+		<BuildingBase BuildingID="83" RaceID="4" StringID="276" UIExtTTId="0" LifePoints="90" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-320" CenterOfRotationY="-285" AngleOffset="0" Flags="1"/>
+		<!--StringID: Stone Thrower-->
+		<BuildingBase BuildingID="84" RaceID="4" StringID="275" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="73" CenterOfRotationX="0" CenterOfRotationY="-320" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="85" RaceID="6" StringID="277" UIExtTTId="0" LifePoints="110" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-450" AngleOffset="315" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="86" RaceID="6" StringID="278" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="85" CenterOfRotationX="0" CenterOfRotationY="-610" AngleOffset="45" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="87" RaceID="6" StringID="279" UIExtTTId="0" LifePoints="550" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="86" CenterOfRotationX="0" CenterOfRotationY="-910" AngleOffset="0" Flags="1"/>
+		<!--StringID: Quarry-->
+		<BuildingBase BuildingID="88" RaceID="6" StringID="280" UIExtTTId="0" LifePoints="50" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-187" CenterOfRotationY="-220" AngleOffset="0" Flags="1"/>
+		<!--StringID: Moonsilver Mine-->
+		<BuildingBase BuildingID="89" RaceID="6" StringID="281" UIExtTTId="0" LifePoints="160" WorkerPlaces="1" MaxWorkers="5" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="85" CenterOfRotationX="-55" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Stonemason-->
+		<BuildingBase BuildingID="90" RaceID="6" StringID="282" UIExtTTId="0" LifePoints="130" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="85" CenterOfRotationX="-280" CenterOfRotationY="-280" AngleOffset="90" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="91" RaceID="6" StringID="283" UIExtTTId="0" LifePoints="180" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="85" CenterOfRotationX="0" CenterOfRotationY="-460" AngleOffset="0" Flags="1"/>
+		<!--StringID: Fungus Farm-->
+		<BuildingBase BuildingID="92" RaceID="6" StringID="284" UIExtTTId="0" LifePoints="120" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="85" CenterOfRotationX="-220" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Breeder-->
+		<BuildingBase BuildingID="93" RaceID="6" StringID="285" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="-480" CenterOfRotationY="-480" AngleOffset="0" Flags="1"/>
+		<!--StringID: Smelting Works-->
+		<BuildingBase BuildingID="94" RaceID="6" StringID="286" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="3000" DependentBuildingID="85" CenterOfRotationX="140" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mine-->
+		<BuildingBase BuildingID="95" RaceID="6" StringID="287" UIExtTTId="0" LifePoints="80" WorkerPlaces="1" MaxWorkers="5" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-240" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="96" RaceID="6" StringID="288" UIExtTTId="0" LifePoints="80" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="3000" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="135" Flags="1"/>
+		<!--StringID: Arkanum-->
+		<BuildingBase BuildingID="98" RaceID="6" StringID="12353" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="86" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Onyxshrine-->
+		<BuildingBase BuildingID="99" RaceID="6" StringID="291" UIExtTTId="0" LifePoints="80" WorkerPlaces="1" MaxWorkers="5" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="85" CenterOfRotationX="0" CenterOfRotationY="-320" AngleOffset="0" Flags="1"/>
+		<!--StringID: Onyx Tower-->
+		<BuildingBase BuildingID="100" RaceID="6" StringID="293" UIExtTTId="0" LifePoints="140" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="5000" DependentBuildingID="85" CenterOfRotationX="420" CenterOfRotationY="210" AngleOffset="0" Flags="1"/>
+		<!--StringID: Tower of Sorcery-->
+		<BuildingBase BuildingID="102" RaceID="6" StringID="12332" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mindbreaker-->
+		<BuildingBase BuildingID="103" RaceID="6" StringID="12333" UIExtTTId="0" LifePoints="150" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="85" CenterOfRotationX="0" CenterOfRotationY="-320" AngleOffset="0" Flags="1"/>
+		<!--StringID: Dark Academy-->
+		<BuildingBase BuildingID="104" RaceID="6" StringID="12354" UIExtTTId="0" LifePoints="175" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="85" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="106" RaceID="105" StringID="4759" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="107" RaceID="105" StringID="4760" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-750" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="108" RaceID="105" StringID="4761" UIExtTTId="0" LifePoints="200" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="235" CenterOfRotationY="-400" AngleOffset="0" Flags="1"/>
+		<!--StringID: Boar Breeding-->
+		<BuildingBase BuildingID="109" RaceID="105" StringID="4775" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-460" CenterOfRotationY="65" AngleOffset="0" Flags="1"/>
+		<!--StringID: Fisher's Hut-->
+		<BuildingBase BuildingID="110" RaceID="105" StringID="4776" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-150" CenterOfRotationY="-250" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="111" RaceID="105" StringID="4777" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-400" AngleOffset="0" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="112" RaceID="105" StringID="4778" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-50" CenterOfRotationY="-400" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mine-->
+		<BuildingBase BuildingID="113" RaceID="105" StringID="4779" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-750" CenterOfRotationY="-320" AngleOffset="0" Flags="1"/>
+		<!--StringID: Woodcutter's Hut-->
+		<BuildingBase BuildingID="114" RaceID="105" StringID="4780" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-300" CenterOfRotationY="150" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Hut-->
+		<BuildingBase BuildingID="115" RaceID="105" StringID="8369" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Hut-->
+		<BuildingBase BuildingID="116" RaceID="105" StringID="8370" UIExtTTId="0" LifePoints="120" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-50" CenterOfRotationY="-500" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="117" RaceID="140" StringID="8885" UIExtTTId="0" LifePoints="200" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="350" CenterOfRotationY="0" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="118" RaceID="140" StringID="8886" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-140" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small Headquarters-->
+		<BuildingBase BuildingID="119" RaceID="140" StringID="8887" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="66" CenterOfRotationY="-470" AngleOffset="0" Flags="1"/>
+		<!--StringID: Stone Thrower-->
+		<BuildingBase BuildingID="120" RaceID="140" StringID="8888" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="121" RaceID="140" StringID="8889" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="200" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Quarry-->
+		<BuildingBase BuildingID="122" RaceID="140" StringID="8890" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-140" CenterOfRotationY="200" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hostile Crossbow Tower-->
+		<BuildingBase BuildingID="123" RaceID="150" StringID="18493" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Wulfgar Crossbow Tower-->
+		<BuildingBase BuildingID="124" RaceID="139" StringID="11928" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mace Carver-->
+		<BuildingBase BuildingID="125" RaceID="140" StringID="11930" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-320" CenterOfRotationY="-285" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hunting Lodge-->
+		<BuildingBase BuildingID="126" RaceID="140" StringID="11931" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-320" CenterOfRotationY="-285" AngleOffset="0" Flags="1"/>
+		<!--StringID: Corpse Collector-->
+		<BuildingBase BuildingID="127" RaceID="140" StringID="11933" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-320" CenterOfRotationY="-285" AngleOffset="0" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="128" RaceID="150" StringID="12414" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-450" CenterOfRotationY="-170" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="129" RaceID="150" StringID="11955" UIExtTTId="0" LifePoints="200" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-650" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="130" RaceID="150" StringID="11956" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-70" CenterOfRotationY="-500" AngleOffset="0" Flags="1"/>
+		<!--StringID: Smelting Works-->
+		<BuildingBase BuildingID="131" RaceID="150" StringID="11957" UIExtTTId="0" LifePoints="120" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-160" CenterOfRotationY="-320" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="132" RaceID="150" StringID="11958" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="400" CenterOfRotationY="-400" AngleOffset="0" Flags="1"/>
+		<!--StringID: Shadowforge-->
+		<BuildingBase BuildingID="133" RaceID="6" StringID="12356" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="86" CenterOfRotationX="0" CenterOfRotationY="-340" AngleOffset="0" Flags="1"/>
+		<!--StringID: Sanctuary-->
+		<BuildingBase BuildingID="134" RaceID="2" StringID="12366" UIExtTTId="0" LifePoints="350" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="42" CenterOfRotationX="140" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Moonsilver Hall-->
+		<BuildingBase BuildingID="135" RaceID="2" StringID="13021" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="41" CenterOfRotationX="-220" CenterOfRotationY="0" AngleOffset="0" Flags="1"/>
+		<!--StringID: Shooting Range-->
+		<BuildingBase BuildingID="136" RaceID="1" StringID="13018" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="2" CenterOfRotationX="450" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mace Carver-->
+		<BuildingBase BuildingID="137" RaceID="5" StringID="12397" UIExtTTId="0" LifePoints="70" WorkerPlaces="1" MaxWorkers="1" OutlineCount="3" SpecialWalkJobDuration="5500" DependentBuildingID="0" CenterOfRotationX="280" CenterOfRotationY="-700" AngleOffset="0" Flags="1"/>
+		<!--StringID: Dark Forge-->
+		<BuildingBase BuildingID="138" RaceID="5" StringID="12398" UIExtTTId="0" LifePoints="300" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="59" CenterOfRotationX="360" CenterOfRotationY="-360" AngleOffset="0" Flags="1"/>
+		<!--StringID: Ironhouse-->
+		<BuildingBase BuildingID="139" RaceID="4" StringID="12407" UIExtTTId="0" LifePoints="400" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="74" CenterOfRotationX="55" CenterOfRotationY="-220" AngleOffset="0" Flags="1"/>
+		<!--StringID: Blacksmith-->
+		<BuildingBase BuildingID="140" RaceID="4" StringID="12408" UIExtTTId="0" LifePoints="400" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="74" CenterOfRotationX="55" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Small headquarters-->
+		<BuildingBase BuildingID="141" RaceID="137" StringID="12411" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-450" AngleOffset="0" Flags="1"/>
+		<!--StringID: Forge-->
+		<BuildingBase BuildingID="142" RaceID="137" StringID="12412" UIExtTTId="0" LifePoints="120" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Onyx Shrine-->
+		<BuildingBase BuildingID="143" RaceID="137" StringID="12413" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-200" AngleOffset="0" Flags="1"/>
+		<!--StringID: Food Store-->
+		<BuildingBase BuildingID="144" RaceID="137" StringID="12415" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-460" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Headquarters-->
+		<BuildingBase BuildingID="145" RaceID="137" StringID="12416" UIExtTTId="0" LifePoints="200" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-910" AngleOffset="0" Flags="1"/>
+		<!--StringID: Wulfgar CrossbowґTower-->
+		<BuildingBase BuildingID="146" RaceID="139" StringID="23714" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="1" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Firestarter-->
+		<BuildingBase BuildingID="147" RaceID="105" StringID="18518" UIExtTTId="0" LifePoints="100" WorkerPlaces="1" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="280" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Grave-->
+		<BuildingBase BuildingID="148" RaceID="114" StringID="19668" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="135" Flags="1"/>
+		<!--StringID: Bone Tower-->
+		<BuildingBase BuildingID="149" RaceID="114" StringID="21420" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Demon Gate-->
+		<BuildingBase BuildingID="150" RaceID="121" StringID="22135" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="0" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hostile White Hand-->
+		<BuildingBase BuildingID="151" RaceID="150" StringID="22999" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-320" AngleOffset="270" Flags="1"/>
+		<!--StringID: Eyrie-->
+		<BuildingBase BuildingID="152" RaceID="162" StringID="24210" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-300" AngleOffset="0" Flags="1"/>
+		<!--StringID: Crypt-->
+		<BuildingBase BuildingID="153" RaceID="114" StringID="24211" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-60" CenterOfRotationY="-360" AngleOffset="0" Flags="1"/>
+		<!--StringID: Elemental Node Air-->
+		<BuildingBase BuildingID="154" RaceID="178" StringID="24212" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Elemental Node Earth-->
+		<BuildingBase BuildingID="155" RaceID="178" StringID="24213" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Elemental Node Fire-->
+		<BuildingBase BuildingID="156" RaceID="178" StringID="24214" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Elemental Node Ice-->
+		<BuildingBase BuildingID="157" RaceID="178" StringID="24215" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Basilisk's Lair-->
+		<BuildingBase BuildingID="158" RaceID="122" StringID="24216" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Blade Nexus-->
+		<BuildingBase BuildingID="159" RaceID="124" StringID="24217" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-420" CenterOfRotationY="0" AngleOffset="0" Flags="1"/>
+		<!--StringID: Black Tower-->
+		<BuildingBase BuildingID="160" RaceID="124" StringID="25837" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-340" AngleOffset="0" Flags="1"/>
+		<!--StringID: Spitflower-->
+		<BuildingBase BuildingID="161" RaceID="124" StringID="25838" UIExtTTId="0" LifePoints="250" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Academy-->
+		<BuildingBase BuildingID="162" RaceID="163" StringID="25972" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-120" CenterOfRotationY="-360" AngleOffset="315" Flags="1"/>
+		<!--StringID: Frostbringer-->
+		<BuildingBase BuildingID="163" RaceID="163" StringID="26034" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-200" CenterOfRotationY="500" AngleOffset="0" Flags="1"/>
+		<!--StringID: Damaged Black Tower-->
+		<BuildingBase BuildingID="164" RaceID="124" StringID="26809" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-340" CenterOfRotationY="1100" AngleOffset="0" Flags="1"/>
+		<!--StringID: Dark Crystal-->
+		<BuildingBase BuildingID="165" RaceID="183" StringID="27196" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Dark Mananode-->
+		<BuildingBase BuildingID="166" RaceID="183" StringID="27198" UIExtTTId="0" LifePoints="250" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mindbreaker-->
+		<BuildingBase BuildingID="167" RaceID="137" StringID="12333" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-320" AngleOffset="0" Flags="1"/>
+		<!--StringID: Holy Statue-->
+		<BuildingBase BuildingID="168" RaceID="135" StringID="28126" UIExtTTId="0" LifePoints="200" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-240" AngleOffset="0" Flags="1"/>
+		<!--StringID: Sun Tower-->
+		<BuildingBase BuildingID="169" RaceID="137" StringID="28479" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Moon Tower-->
+		<BuildingBase BuildingID="170" RaceID="137" StringID="28481" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Darkelf Towngate-->
+		<BuildingBase BuildingID="171" RaceID="137" StringID="28618" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="0" AngleOffset="0" Flags="1"/>
+		<!--StringID: Great Spitflower-->
+		<BuildingBase BuildingID="172" RaceID="124" StringID="30729" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="200" CenterOfRotationY="-200" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Headquarters-->
+		<BuildingBase BuildingID="173" RaceID="137" StringID="212" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-610" AngleOffset="45" Flags="1"/>
+		<!--StringID: Small Spider Nest-->
+		<BuildingBase BuildingID="174" RaceID="109" StringID="36268" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-70" CenterOfRotationY="190" AngleOffset="0" Flags="1"/>
+		<!--StringID: Medium Spider Nest-->
+		<BuildingBase BuildingID="175" RaceID="109" StringID="36269" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-310" AngleOffset="0" Flags="1"/>
+		<!--StringID: Large Spider Nest-->
+		<BuildingBase BuildingID="176" RaceID="109" StringID="36270" UIExtTTId="0" LifePoints="100" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="140" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Arkanum-->
+		<BuildingBase BuildingID="177" RaceID="137" StringID="12353" UIExtTTId="0" LifePoints="350" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Tower of Sorcery-->
+		<BuildingBase BuildingID="178" RaceID="137" StringID="12332" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Mine-->
+		<BuildingBase BuildingID="179" RaceID="137" StringID="204" UIExtTTId="0" LifePoints="80" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-240" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Moonsilver Mine-->
+		<BuildingBase BuildingID="180" RaceID="137" StringID="281" UIExtTTId="0" LifePoints="160" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-55" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Moonsilver Armory-->
+		<BuildingBase BuildingID="181" RaceID="137" StringID="12355" UIExtTTId="0" LifePoints="350" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-140" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Onyx Tower-->
+		<BuildingBase BuildingID="182" RaceID="137" StringID="293" UIExtTTId="0" LifePoints="140" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="420" CenterOfRotationY="210" AngleOffset="0" Flags="1"/>
+		<!--StringID: Fungus Farm-->
+		<BuildingBase BuildingID="183" RaceID="137" StringID="284" UIExtTTId="0" LifePoints="120" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-220" CenterOfRotationY="-350" AngleOffset="0" Flags="1"/>
+		<!--StringID: Shadowforge-->
+		<BuildingBase BuildingID="184" RaceID="137" StringID="12356" UIExtTTId="0" LifePoints="350" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-340" CenterOfRotationY="750" AngleOffset="0" Flags="1"/>
+		<!--StringID: Smelting Works-->
+		<BuildingBase BuildingID="185" RaceID="137" StringID="206" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="140" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Dark Academy-->
+		<BuildingBase BuildingID="186" RaceID="137" StringID="12354" UIExtTTId="0" LifePoints="175" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Quarry-->
+		<BuildingBase BuildingID="187" RaceID="137" StringID="197" UIExtTTId="0" LifePoints="50" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-187" CenterOfRotationY="-220" AngleOffset="0" Flags="1"/>
+		<!--StringID: Stonemason-->
+		<BuildingBase BuildingID="188" RaceID="137" StringID="282" UIExtTTId="0" LifePoints="130" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-280" CenterOfRotationY="-280" AngleOffset="90" Flags="1"/>
+		<!--StringID: Breeder-->
+		<BuildingBase BuildingID="189" RaceID="137" StringID="285" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-480" CenterOfRotationY="-480" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hideout-->
+		<BuildingBase BuildingID="190" RaceID="188" StringID="36591" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-70" CenterOfRotationY="-100" AngleOffset="0" Flags="1"/>
+		<!--StringID: Hideout-->
+		<BuildingBase BuildingID="191" RaceID="188" StringID="36592" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="340" CenterOfRotationY="-220" AngleOffset="0" Flags="1"/>
+		<!--StringID: Desert Tent-->
+		<BuildingBase BuildingID="192" RaceID="105" StringID="37598" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Desert Tent-->
+		<BuildingBase BuildingID="193" RaceID="105" StringID="37598" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="60" CenterOfRotationY="-400" AngleOffset="0" Flags="1"/>
+		<!--StringID: Desert Tent-->
+		<BuildingBase BuildingID="194" RaceID="105" StringID="37598" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Desert Tent-->
+		<BuildingBase BuildingID="195" RaceID="105" StringID="37598" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Market Tent-->
+		<BuildingBase BuildingID="196" RaceID="105" StringID="37604" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="1"/>
+		<!--StringID: Shadow Tower-->
+		<BuildingBase BuildingID="197" RaceID="6" StringID="38174" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Stone Ram House-->
+		<BuildingBase BuildingID="198" RaceID="2" StringID="38175" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-560" AngleOffset="0" Flags="1"/>
+		<!--StringID: Pixie House-->
+		<BuildingBase BuildingID="199" RaceID="3" StringID="38176" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-310" AngleOffset="0" Flags="1"/>
+		<!--StringID: Dog Kennels-->
+		<BuildingBase BuildingID="200" RaceID="1" StringID="38177" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="140" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Warboar Pit-->
+		<BuildingBase BuildingID="201" RaceID="5" StringID="38178" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="290" CenterOfRotationY="-290" AngleOffset="0" Flags="1"/>
+		<!--StringID: Nest-->
+		<BuildingBase BuildingID="202" RaceID="4" StringID="38179" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="0" CenterOfRotationY="-280" AngleOffset="0" Flags="1"/>
+		<!--StringID: Star Monastery-->
+		<BuildingBase BuildingID="203" RaceID="1" StringID="38315" UIExtTTId="553" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="1" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="0"/>
+		<!--StringID: Wind Temple-->
+		<BuildingBase BuildingID="204" RaceID="3" StringID="38316" UIExtTTId="554" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="21" CenterOfRotationX="0" CenterOfRotationY="-420" AngleOffset="0" Flags="0"/>
+		<!--StringID: Hall of Valor-->
+		<BuildingBase BuildingID="205" RaceID="2" StringID="38317" UIExtTTId="557" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="42" CenterOfRotationX="-220" CenterOfRotationY="140" AngleOffset="180" Flags="0"/>
+		<!--StringID: Fire Temple-->
+		<BuildingBase BuildingID="206" RaceID="5" StringID="38318" UIExtTTId="558" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="2" SpecialWalkJobDuration="0" DependentBuildingID="59" CenterOfRotationX="0" CenterOfRotationY="-140" AngleOffset="0" Flags="0"/>
+		<!--StringID: Siege Workshop-->
+		<BuildingBase BuildingID="207" RaceID="4" StringID="38319" UIExtTTId="555" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="74" CenterOfRotationX="80" CenterOfRotationY="-340" AngleOffset="0" Flags="0"/>
+		<!--StringID: Academy of Destruction-->
+		<BuildingBase BuildingID="208" RaceID="6" StringID="38321" UIExtTTId="556" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="86" CenterOfRotationX="220" CenterOfRotationY="-160" AngleOffset="0" Flags="0"/>
+		<!--StringID: Great Tower of Sorcery-->
+		<BuildingBase BuildingID="209" RaceID="137" StringID="41377" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-350" CenterOfRotationY="500" AngleOffset="0" Flags="0"/>
+		<!--StringID: Great Bone Tower-->
+		<BuildingBase BuildingID="210" RaceID="114" StringID="41378" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-280" CenterOfRotationY="500" AngleOffset="0" Flags="0"/>
+		<!--StringID: Great Bone Tower-->
+		<BuildingBase BuildingID="211" RaceID="114" StringID="41379" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-280" CenterOfRotationY="500" AngleOffset="0" Flags="0"/>
+		<!--StringID: Great Firestarter-->
+		<BuildingBase BuildingID="212" RaceID="105" StringID="41380" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="280" CenterOfRotationY="-140" AngleOffset="0" Flags="0"/>
+		<!--StringID: Old Dark Tower-->
+		<BuildingBase BuildingID="213" RaceID="124" StringID="41381" UIExtTTId="0" LifePoints="150" WorkerPlaces="0" MaxWorkers="0" OutlineCount="1" SpecialWalkJobDuration="0" DependentBuildingID="0" CenterOfRotationX="-340" CenterOfRotationY="1100" AngleOffset="0" Flags="0"/>
+	</BuildingBases>
+</XMLChunk>

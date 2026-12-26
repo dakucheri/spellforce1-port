@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE XMLChunk
+SYSTEM "file:///D%3a%5c%21Projects%5cspellforce1-port%5ctools%5cSFCFF%5cSFCFF.dtd">
+<XMLChunk Type="2053" SubType="0" Flags="0" Version="3">
+	<Portals>
+		<!--Coordinates must not be negative; they are unsigned 16bit integers.-->
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="2" PlatformID="34" TargetX="150" TargetY="70" Flags="0" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="3" PlatformID="79" TargetX="250" TargetY="264" Flags="0" StringID="0"/>
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="4" PlatformID="77" TargetX="12" TargetY="12" Flags="0" StringID="0"/>
+		<!--StringID: Testportal-->
+		<Portal PortalID="5" PlatformID="100" TargetX="5" TargetY="5" Flags="0" StringID="41207"/>
+		<!--StringID: sf2speedtestportal-->
+		<Portal PortalID="6" PlatformID="502" TargetX="280" TargetY="137" Flags="1" StringID="41410"/>
+		<!--StringID: Portal to Greyfell-->
+		<Portal PortalID="1048" PlatformID="63" TargetX="470" TargetY="338" Flags="0" StringID="23958"/>
+		<!--StringID: Portal to the Greydusk Vale-->
+		<Portal PortalID="1067" PlatformID="12" TargetX="198" TargetY="422" Flags="0" StringID="24490"/>
+		<!--StringID: Portal to the Southern Windwalls-->
+		<Portal PortalID="1068" PlatformID="10" TargetX="781" TargetY="447" Flags="0" StringID="24491"/>
+		<!--StringID: Portal to Greyfell-->
+		<Portal PortalID="1074" PlatformID="63" TargetX="420" TargetY="145" Flags="0" StringID="23958"/>
+		<!--StringID: Portal to the Godwall-->
+		<Portal PortalID="1076" PlatformID="17" TargetX="212" TargetY="69" Flags="1" StringID="24257"/>
+		<!--StringID: MAP NOT IN PREVIEW: do not use this portal!-->
+		<Portal PortalID="1086" PlatformID="9" TargetX="259" TargetY="481" Flags="1" StringID="24736"/>
+		<!--StringID: Portal to Whisper-->
+		<Portal PortalID="1095" PlatformID="16" TargetX="372" TargetY="464" Flags="0" StringID="24734"/>
+		<!--StringID: Portal to the Godwall-->
+		<Portal PortalID="1099" PlatformID="17" TargetX="310" TargetY="415" Flags="0" StringID="24257"/>
+		<!--StringID: Portal to Farlorn's Hope-->
+		<Portal PortalID="1104" PlatformID="21" TargetX="337" TargetY="50" Flags="0" StringID="24255"/>
+		<!--StringID: Portal to Liannon-->
+		<Portal PortalID="1117" PlatformID="1" TargetX="114" TargetY="23" Flags="1" StringID="23960"/>
+		<!--StringID: Portal to Eloni-->
+		<Portal PortalID="1127" PlatformID="2" TargetX="360" TargetY="48" Flags="1" StringID="23961"/>
+		<!--StringID: Portal to the Shiel-->
+		<Portal PortalID="1128" PlatformID="5" TargetX="57" TargetY="275" Flags="0" StringID="23963"/>
+		<!--StringID: Portal to the Wildland Pass-->
+		<Portal PortalID="1129" PlatformID="6" TargetX="34" TargetY="193" Flags="1" StringID="24487"/>
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="1133" PlatformID="34" TargetX="100" TargetY="100" Flags="0" StringID="0"/>
+		<!--StringID: Portal to the Southern Windwalls-->
+		<Portal PortalID="1134" PlatformID="10" TargetX="240" TargetY="370" Flags="0" StringID="24491"/>
+		<!--StringID: Portal to Liannon-->
+		<Portal PortalID="1140" PlatformID="1" TargetX="57" TargetY="212" Flags="0" StringID="23960"/>
+		<!--StringID: Portal to Leafshade-->
+		<Portal PortalID="1141" PlatformID="4" TargetX="91" TargetY="142" Flags="1" StringID="24486"/>
+		<!--StringID: Portal to Eloni-->
+		<Portal PortalID="1142" PlatformID="2" TargetX="442" TargetY="424" Flags="0" StringID="23961"/>
+		<!--StringID: Portal to Leafshade-->
+		<Portal PortalID="1144" PlatformID="4" TargetX="460" TargetY="235" Flags="0" StringID="24486"/>
+		<!--StringID: Portal to the Frost Marshes-->
+		<Portal PortalID="1146" PlatformID="7" TargetX="56" TargetY="40" Flags="1" StringID="24488"/>
+		<!--StringID: Portal to Farlorn's Hope-->
+		<Portal PortalID="1147" PlatformID="21" TargetX="60" TargetY="219" Flags="0" StringID="24255"/>
+		<!--StringID: Portal to Nightwhisper Dale-->
+		<Portal PortalID="1150" PlatformID="27" TargetX="103" TargetY="437" Flags="1" StringID="27215"/>
+		<!--StringID: Portal to the Ruins-->
+		<Portal PortalID="1151" PlatformID="25" TargetX="383" TargetY="139" Flags="0" StringID="27212"/>
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="1152" PlatformID="59" TargetX="252" TargetY="242" Flags="1" StringID="0"/>
+		<!--StringID: Portal to the Southern Godmark-->
+		<Portal PortalID="1153" PlatformID="25" TargetX="255" TargetY="474" Flags="1" StringID="27217"/>
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="1154" PlatformID="76" TargetX="291" TargetY="254" Flags="1" StringID="0"/>
+		<!--StringID: Portal to the Northern Windwalls-->
+		<Portal PortalID="1155" PlatformID="9" TargetX="259" TargetY="481" Flags="1" StringID="24492"/>
+		<!--StringID: <No String ID>-->
+		<Portal PortalID="1156" PlatformID="77" TargetX="15" TargetY="15" Flags="1" StringID="0"/>
+		<!--StringID: Portal to Greyfell-->
+		<Portal PortalID="1158" PlatformID="63" TargetX="69" TargetY="265" Flags="1" StringID="23958"/>
+		<!--StringID: Tutorial-World-Enter!-->
+		<Portal PortalID="1163" PlatformID="78" TargetX="138" TargetY="404" Flags="1" StringID="24738"/>
+		<!--StringID: Portal to the Godwall-->
+		<Portal PortalID="1164" PlatformID="17" TargetX="212" TargetY="69" Flags="0" StringID="24257"/>
+		<!--StringID: Portal to Farlorn's Hope-->
+		<Portal PortalID="1165" PlatformID="21" TargetX="307" TargetY="318" Flags="1" StringID="24255"/>
+		<!--StringID: Portal to Farlorn's Hope-->
+		<Portal PortalID="1167" PlatformID="21" TargetX="309" TargetY="313" Flags="1" StringID="24255"/>
+		<!--StringID: Portal to end the prologue-->
+		<Portal PortalID="1168" PlatformID="63" TargetX="69" TargetY="265" Flags="0" StringID="23959"/>
+		<!--StringID: Portal to end the prologue-->
+		<Portal PortalID="1169" PlatformID="63" TargetX="69" TargetY="265" Flags="0" StringID="23959"/>
+		<!--StringID: Portal to the Shiel-->
+		<Portal PortalID="1170" PlatformID="5" TargetX="153" TargetY="418" Flags="1" StringID="23963"/>
+		<!--StringID: Portal to Liannon-->
+		<Portal PortalID="1171" PlatformID="1" TargetX="226" TargetY="51" Flags="0" StringID="23960"/>
+		<!--StringID: Portal to the Shiel-->
+		<Portal PortalID="1172" PlatformID="5" TargetX="470" TargetY="301" Flags="0" StringID="23963"/>
+		<!--StringID: Portal to the Southern Windwalls-->
+		<Portal PortalID="1173" PlatformID="10" TargetX="297" TargetY="655" Flags="1" StringID="24491"/>
+		<!--StringID: Portal to the Northern Windwalls-->
+		<Portal PortalID="1174" PlatformID="9" TargetX="71" TargetY="239" Flags="0" StringID="24492"/>
+		<!--StringID: Portal to Stoneblade Mountain-->
+		<Portal PortalID="1175" PlatformID="11" TargetX="232" TargetY="46" Flags="0" StringID="24493"/>
+		<!--StringID: Portal to the Greydusk Vale-->
+		<Portal PortalID="1176" PlatformID="12" TargetX="68" TargetY="180" Flags="1" StringID="24490"/>
+		<!--StringID: Portal to the Howling Mounds-->
+		<Portal PortalID="1177" PlatformID="15" TargetX="114" TargetY="111" Flags="1" StringID="24731"/>
+		<!--StringID: Portal to the Northern Windwalls-->
+		<Portal PortalID="1178" PlatformID="9" TargetX="226" TargetY="32" Flags="0" StringID="24492"/>
+		<!--StringID: Portal to the Greydusk Vale-->
+		<Portal PortalID="1179" PlatformID="12" TargetX="471" TargetY="276" Flags="0" StringID="24490"/>
+		<!--StringID: Portal to the Inner Fortress-->
+		<Portal PortalID="1180" PlatformID="15" TargetX="399" TargetY="231" Flags="0" StringID="24735"/>
+		<!--StringID: Portal to the old Fortress-->
+		<Portal PortalID="1181" PlatformID="15" TargetX="347" TargetY="222" Flags="0" StringID="24732"/>
+		<!--StringID: Portal to Whisper-->
+		<Portal PortalID="1182" PlatformID="16" TargetX="123" TargetY="325" Flags="1" StringID="24734"/>
+		<!--StringID: Portal to the Howling Mounds-->
+		<Portal PortalID="1183" PlatformID="15" TargetX="460" TargetY="240" Flags="0" StringID="24731"/>
+		<!--StringID: Portal to Mulandir-->
+		<Portal PortalID="1184" PlatformID="19" TargetX="221" TargetY="49" Flags="1" StringID="24254"/>
+		<!--StringID: Portal to Mulandir-->
+		<Portal PortalID="1185" PlatformID="19" TargetX="74" TargetY="305" Flags="0" StringID="24254"/>
+		<!--StringID: Portal to Greyfell-->
+		<Portal PortalID="1186" PlatformID="63" TargetX="467" TargetY="230" Flags="0" StringID="23958"/>
+		<!--StringID: Portal to the Rift-->
+		<Portal PortalID="1187" PlatformID="23" TargetX="90" TargetY="213" Flags="0" StringID="24256"/>
+		<!--StringID: Portal to Mulandir-->
+		<Portal PortalID="1188" PlatformID="19" TargetX="402" TargetY="334" Flags="0" StringID="24254"/>
+		<!--StringID: Portal to the Frost Marshes-->
+		<Portal PortalID="1189" PlatformID="7" TargetX="148" TargetY="39" Flags="0" StringID="27213"/>
+		<!--StringID: Portal to the Wildland Pass-->
+		<Portal PortalID="1190" PlatformID="6" TargetX="389" TargetY="341" Flags="0" StringID="24487"/>
+		<!--StringID: Portal to the Southern Godmark-->
+		<Portal PortalID="1191" PlatformID="25" TargetX="263" TargetY="474" Flags="0" StringID="27292"/>
+		<Portal PortalID="1192" PlatformID="80" TargetX="248" TargetY="250" Flags="1" StringID="18242"/>
+		<!--StringID: Portal to the Breathing Forest-->
+		<Portal PortalID="1193" PlatformID="30" TargetX="445" TargetY="251" Flags="1" StringID="27293"/>
+		<!--StringID: Portal to the Southern Godmark-->
+		<Portal PortalID="1194" PlatformID="25" TargetX="425" TargetY="119" Flags="0" StringID="27217"/>
+		<!--StringID: Portal to the Plain-->
+		<Portal PortalID="1195" PlatformID="32" TargetX="408" TargetY="212" Flags="0" StringID="26488"/>
+		<!--StringID: Portal to the Obsidian Mountain-->
+		<Portal PortalID="1197" PlatformID="32" TargetX="149" TargetY="267" Flags="0" StringID="26520"/>
+		<!--StringID: Portal to Sharrowdale-->
+		<Portal PortalID="1199" PlatformID="32" TargetX="55" TargetY="130" Flags="1" StringID="27216"/>
+		<Portal PortalID="1200" PlatformID="32" TargetX="5" TargetY="5" Flags="0" StringID="18242"/>
+		<!--StringID: Portal to the old Dwarf Town-->
+		<Portal PortalID="1201" PlatformID="25" TargetX="352" TargetY="132" Flags="0" StringID="27214"/>
+		<!--StringID: Portal to Nightwhisper Dale-->
+		<Portal PortalID="1202" PlatformID="27" TargetX="324" TargetY="172" Flags="0" StringID="27215"/>
+		<!--StringID: Portal to the Swamp-->
+		<Portal PortalID="1203" PlatformID="32" TargetX="381" TargetY="148" Flags="0" StringID="26489"/>
+		<!--StringID: Portal to the Plain-->
+		<Portal PortalID="1204" PlatformID="32" TargetX="211" TargetY="233" Flags="0" StringID="26488"/>
+		<!--StringID: -->
+		<Portal PortalID="1223" PlatformID="112" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<Portal PortalID="1229" PlatformID="101" TargetX="37" TargetY="57" Flags="1" StringID="18242"/>
+		<!--StringID: Portal to the North-->
+		<Portal PortalID="1239" PlatformID="109" TargetX="242" TargetY="465" Flags="0" StringID="30887"/>
+		<!--StringID: Portal to the South-->
+		<Portal PortalID="1244" PlatformID="109" TargetX="323" TargetY="364" Flags="0" StringID="28203"/>
+		<!--StringID: Portal into the Echo Swamps-->
+		<Portal PortalID="1252" PlatformID="103" TargetX="98" TargetY="177" Flags="1" StringID="31461"/>
+		<!--StringID: Portal to the Stormcleaver Rocks-->
+		<Portal PortalID="1253" PlatformID="102" TargetX="39" TargetY="76" Flags="1" StringID="31462"/>
+		<!--StringID: Portal to Frostfall-->
+		<Portal PortalID="1254" PlatformID="104" TargetX="466" TargetY="54" Flags="1" StringID="29175"/>
+		<!--StringID: Portal to Shal'Dun-->
+		<Portal PortalID="1255" PlatformID="110" TargetX="130" TargetY="217" Flags="0" StringID="31468"/>
+		<!--StringID: Portal to Mirraw Thur-->
+		<Portal PortalID="1256" PlatformID="101" TargetX="29" TargetY="421" Flags="0" StringID="29179"/>
+		<!--StringID: Portal to Mirraw Thur-->
+		<Portal PortalID="1257" PlatformID="101" TargetX="342" TargetY="72" Flags="0" StringID="29179"/>
+		<!--StringID: Portal to Mirraw Thur-->
+		<Portal PortalID="1258" PlatformID="101" TargetX="459" TargetY="465" Flags="0" StringID="29179"/>
+		<!--StringID: Portal to Tirganach-->
+		<Portal PortalID="1259" PlatformID="105" TargetX="120" TargetY="109" Flags="1" StringID="29183"/>
+		<!--StringID: Portal to Frostfall-->
+		<Portal PortalID="1260" PlatformID="104" TargetX="162" TargetY="359" Flags="0" StringID="29175"/>
+		<!--StringID: Portal to the Frostweaver Rift-->
+		<Portal PortalID="1261" PlatformID="115" TargetX="221" TargetY="37" Flags="1" StringID="31463"/>
+		<!--StringID: Portal to Winterdeep-->
+		<Portal PortalID="1262" PlatformID="107" TargetX="23" TargetY="93" Flags="1" StringID="31466"/>
+		<!--StringID: Portal to the Nevershade Frontier-->
+		<Portal PortalID="1263" PlatformID="109" TargetX="46" TargetY="85" Flags="1" StringID="31465"/>
+		<!--StringID: Portal to Tirganach-->
+		<Portal PortalID="1264" PlatformID="105" TargetX="403" TargetY="447" Flags="0" StringID="29183"/>
+		<!--StringID: Portal to Winterdeep-->
+		<Portal PortalID="1266" PlatformID="107" TargetX="140" TargetY="45" Flags="0" StringID="31466"/>
+		<!--StringID: Portal to Shal'Dun-->
+		<Portal PortalID="1268" PlatformID="110" TargetX="50" TargetY="388" Flags="1" StringID="31468"/>
+		<!--StringID: Portal to Tirganach-->
+		<Portal PortalID="1269" PlatformID="105" TargetX="111" TargetY="347" Flags="0" StringID="29183"/>
+		<!--StringID: Portal to Shal'Dun-->
+		<Portal PortalID="1270" PlatformID="110" TargetX="476" TargetY="284" Flags="0" StringID="31468"/>
+		<!--StringID: Portal to Shal'Dun-->
+		<Portal PortalID="1271" PlatformID="110" TargetX="451" TargetY="255" Flags="0" StringID="37004"/>
+		<!--StringID: Portal to Tirganach-->
+		<Portal PortalID="1272" PlatformID="105" TargetX="392" TargetY="82" Flags="0" StringID="29183"/>
+		<!--StringID: Portal to the Nevershade Frontier-->
+		<Portal PortalID="1273" PlatformID="109" TargetX="400" TargetY="200" Flags="0" StringID="31465"/>
+		<!--StringID: Portal to the Burning Rock-->
+		<Portal PortalID="1274" PlatformID="110" TargetX="331" TargetY="265" Flags="0" StringID="31735"/>
+		<!--StringID: Portal to the outer cities-->
+		<Portal PortalID="1275" PlatformID="110" TargetX="300" TargetY="258" Flags="0" StringID="31736"/>
+		<!--StringID: Portal to the Burning Rock-->
+		<Portal PortalID="1276" PlatformID="110" TargetX="331" TargetY="265" Flags="0" StringID="31735"/>
+		<!--StringID: Portal to the Burning Rock-->
+		<Portal PortalID="1277" PlatformID="110" TargetX="331" TargetY="265" Flags="0" StringID="31735"/>
+		<!--StringID: Portal into the Abyss-->
+		<Portal PortalID="1278" PlatformID="113" TargetX="275" TargetY="153" Flags="1" StringID="31737"/>
+		<!--StringID: Portal to the Firefangs-->
+		<Portal PortalID="1279" PlatformID="111" TargetX="253" TargetY="304" Flags="0" StringID="31738"/>
+		<!--StringID: Portal to Mirraw Thur-->
+		<Portal PortalID="1280" PlatformID="101" TargetX="400" TargetY="248" Flags="0" StringID="29179"/>
+		<!--StringID: Portal to the Breathing Forest-->
+		<Portal PortalID="1281" PlatformID="30" TargetX="142" TargetY="145" Flags="0" StringID="26060"/>
+		<!--StringID: Portal to Return-->
+		<Portal PortalID="1282" PlatformID="501" TargetX="100" TargetY="100" Flags="0" StringID="31777"/>
+		<!--StringID: Portal to Frostfall-->
+		<Portal PortalID="1283" PlatformID="104" TargetX="460" TargetY="159" Flags="0" StringID="29175"/>
+		<!--StringID: Portal to Fastholme-->
+		<Portal PortalID="1284" PlatformID="108" TargetX="115" TargetY="376" Flags="0" StringID="31467"/>
+		<!--StringID: Defeated-->
+		<Portal PortalID="1285" PlatformID="119" TargetX="268" TargetY="268" Flags="1" StringID="28407"/>
+		<!--StringID: Portal to the Stone Tablet-->
+		<Portal PortalID="1294" PlatformID="119" TargetX="258" TargetY="245" Flags="0" StringID="36889"/>
+		<!--StringID: Portal to the Stone Tablet-->
+		<Portal PortalID="1295" PlatformID="119" TargetX="258" TargetY="245" Flags="0" StringID="36889"/>
+		<!--StringID: Portal to the Stone Tablet-->
+		<Portal PortalID="1296" PlatformID="119" TargetX="258" TargetY="245" Flags="0" StringID="36889"/>
+		<!--StringID: Portal to the Stone Tablet-->
+		<Portal PortalID="1297" PlatformID="119" TargetX="258" TargetY="245" Flags="0" StringID="36889"/>
+		<!--StringID: Defeated-->
+		<Portal PortalID="1298" PlatformID="116" TargetX="127" TargetY="115" Flags="0" StringID="28407"/>
+		<!--StringID: Portal to Shal'Dun-->
+		<Portal PortalID="1299" PlatformID="110" TargetX="133" TargetY="277" Flags="0" StringID="37004"/>
+		<!--StringID: Portal to the Onyx Shores-->
+		<Portal PortalID="1300" PlatformID="203" TargetX="27" TargetY="457" Flags="0" StringID="37448"/>
+		<!--StringID: Portal to Blackwater Coast-->
+		<Portal PortalID="1301" PlatformID="201" TargetX="188" TargetY="34" Flags="0" StringID="37450"/>
+		<!--StringID: -->
+		<Portal PortalID="1304" PlatformID="201" TargetX="161" TargetY="217" Flags="1" StringID="37291"/>
+		<!--StringID: -->
+		<Portal PortalID="1305" PlatformID="209" TargetX="231" TargetY="169" Flags="0" StringID="14348"/>
+		<!--StringID: Portal to the City-->
+		<Portal PortalID="1306" PlatformID="209" TargetX="258" TargetY="179" Flags="0" StringID="47873"/>
+		<!--StringID: -->
+		<Portal PortalID="1307" PlatformID="209" TargetX="125" TargetY="455" Flags="1" StringID="14348"/>
+		<!--StringID: -->
+		<Portal PortalID="1308" PlatformID="202" TargetX="345" TargetY="421" Flags="1" StringID="14348"/>
+		<!--StringID: Portal into the West-->
+		<Portal PortalID="1310" PlatformID="209" TargetX="232" TargetY="169" Flags="0" StringID="47874"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1312" PlatformID="210" TargetX="470" TargetY="264" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1313" PlatformID="210" TargetX="409" TargetY="316" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1314" PlatformID="210" TargetX="409" TargetY="284" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1315" PlatformID="210" TargetX="446" TargetY="273" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1316" PlatformID="210" TargetX="443" TargetY="361" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1317" PlatformID="210" TargetX="435" TargetY="232" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1318" PlatformID="210" TargetX="424" TargetY="382" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1319" PlatformID="210" TargetX="413" TargetY="188" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1320" PlatformID="210" TargetX="372" TargetY="201" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1321" PlatformID="210" TargetX="434" TargetY="204" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1322" PlatformID="210" TargetX="372" TargetY="153" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1324" PlatformID="210" TargetX="456" TargetY="194" Flags="0" StringID="38010"/>
+		<!--StringID: -->
+		<Portal PortalID="1326" PlatformID="209" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<!--StringID: Portal to the Battleground-->
+		<Portal PortalID="1327" PlatformID="209" TargetX="351" TargetY="183" Flags="0" StringID="47872"/>
+		<!--StringID: Portal to the City-->
+		<Portal PortalID="1328" PlatformID="209" TargetX="325" TargetY="184" Flags="0" StringID="47871"/>
+		<!--StringID: Portal to the Dryad Cove-->
+		<Portal PortalID="1330" PlatformID="205" TargetX="252" TargetY="123" Flags="0" StringID="38116"/>
+		<!--StringID: Portal into the Clockwork Crypts-->
+		<Portal PortalID="1331" PlatformID="210" TargetX="29" TargetY="83" Flags="0" StringID="42657"/>
+		<!--StringID: Portal to Kathai-->
+		<Portal PortalID="1332" PlatformID="209" TargetX="424" TargetY="82" Flags="0" StringID="41081"/>
+		<!--StringID: Portal into the Gorge-->
+		<Portal PortalID="1333" PlatformID="212" TargetX="381" TargetY="462" Flags="0" StringID="41891"/>
+		<!--StringID: Portal to the Blazing Stones-->
+		<Portal PortalID="1334" PlatformID="208" TargetX="352" TargetY="399" Flags="0" StringID="42171"/>
+		<!--StringID: Portal to the Arena-->
+		<Portal PortalID="1335" PlatformID="200" TargetX="130" TargetY="128" Flags="0" StringID="47870"/>
+		<!--StringID: Portal to the Market-->
+		<Portal PortalID="1336" PlatformID="200" TargetX="107" TargetY="128" Flags="0" StringID="47869"/>
+		<!--StringID: Portal to the Dryad Cove-->
+		<Portal PortalID="1337" PlatformID="205" TargetX="231" TargetY="443" Flags="0" StringID="40936"/>
+		<!--StringID: Portal to Empyria-->
+		<Portal PortalID="1338" PlatformID="204" TargetX="274" TargetY="366" Flags="0" StringID="37451"/>
+		<!--StringID: Portal to the Onyx Shores-->
+		<Portal PortalID="1339" PlatformID="203" TargetX="84" TargetY="423" Flags="0" StringID="37448"/>
+		<!--StringID: Portal to the Red Wastes-->
+		<Portal PortalID="1340" PlatformID="206" TargetX="447" TargetY="272" Flags="0" StringID="40941"/>
+		<!--StringID: Portal to the City of Souls-->
+		<Portal PortalID="1341" PlatformID="202" TargetX="225" TargetY="92" Flags="0" StringID="40947"/>
+		<!--StringID: Portal to the Raven Pass-->
+		<Portal PortalID="1343" PlatformID="207" TargetX="288" TargetY="478" Flags="0" StringID="40946"/>
+		<!--StringID: Portal to the Red Wastes-->
+		<Portal PortalID="1344" PlatformID="206" TargetX="297" TargetY="473" Flags="1" StringID="40941"/>
+		<!--StringID: Portal to Empyria-->
+		<Portal PortalID="1345" PlatformID="204" TargetX="361" TargetY="169" Flags="0" StringID="37451"/>
+		<!--StringID: Portal out of the camp-->
+		<Portal PortalID="1346" PlatformID="207" TargetX="158" TargetY="237" Flags="0" StringID="41065"/>
+		<!--StringID: Portal to the outside of the fortress-->
+		<Portal PortalID="1347" PlatformID="207" TargetX="158" TargetY="237" Flags="0" StringID="47875"/>
+		<!--StringID: Portal to the Inner Fortress-->
+		<Portal PortalID="1348" PlatformID="207" TargetX="85" TargetY="128" Flags="0" StringID="24735"/>
+		<!--StringID: Portal to the Raven Pass-->
+		<Portal PortalID="1349" PlatformID="207" TargetX="273" TargetY="39" Flags="0" StringID="40946"/>
+		<!--StringID: Portal to the Raven Pass-->
+		<Portal PortalID="1350" PlatformID="207" TargetX="273" TargetY="39" Flags="0" StringID="40946"/>
+		<!--StringID: Portal to the Raven Pass-->
+		<Portal PortalID="1351" PlatformID="209" TargetX="124" TargetY="453" Flags="0" StringID="40946"/>
+		<!--StringID: Portal to Kathai-->
+		<Portal PortalID="1352" PlatformID="209" TargetX="124" TargetY="453" Flags="0" StringID="41081"/>
+		<!--StringID: Portal to the Red Wastes-->
+		<Portal PortalID="1353" PlatformID="206" TargetX="5" TargetY="5" Flags="0" StringID="40941"/>
+		<!--StringID: Portal to Darkwind Keep-->
+		<Portal PortalID="1354" PlatformID="211" TargetX="391" TargetY="387" Flags="0" StringID="41274"/>
+		<!--StringID: -->
+		<Portal PortalID="1355" PlatformID="210" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<!--StringID: -->
+		<Portal PortalID="1356" PlatformID="210" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<!--StringID: -->
+		<Portal PortalID="1357" PlatformID="210" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<!--StringID: Portal into the Clockwork Crypts-->
+		<Portal PortalID="1358" PlatformID="210" TargetX="56" TargetY="369" Flags="1" StringID="42744"/>
+		<!--StringID: Portal to Kathai-->
+		<Portal PortalID="1359" PlatformID="209" TargetX="415" TargetY="302" Flags="0" StringID="41081"/>
+		<!--StringID: Portal to Darkwind Keep-->
+		<Portal PortalID="1360" PlatformID="211" TargetX="85" TargetY="100" Flags="0" StringID="47630"/>
+		<!--StringID: Portal to the Onyx Shores-->
+		<Portal PortalID="1361" PlatformID="203" TargetX="278" TargetY="84" Flags="0" StringID="37448"/>
+		<!--StringID: Portal to Darkwind Keep-->
+		<Portal PortalID="1362" PlatformID="211" TargetX="85" TargetY="100" Flags="0" StringID="41274"/>
+		<!--StringID: Portal to Empyria-->
+		<Portal PortalID="1363" PlatformID="204" TargetX="174" TargetY="315" Flags="0" StringID="37451"/>
+		<!--StringID: Portal to the Red Wastes-->
+		<Portal PortalID="1364" PlatformID="206" TargetX="182" TargetY="40" Flags="0" StringID="40941"/>
+		<!--StringID: Portal to the Bone Temple-->
+		<Portal PortalID="1365" PlatformID="213" TargetX="109" TargetY="406" Flags="0" StringID="41988"/>
+		<!--StringID: Portal to the Inner Temple-->
+		<Portal PortalID="1366" PlatformID="213" TargetX="298" TargetY="100" Flags="0" StringID="47628"/>
+		<!--StringID: Portal to the Island-->
+		<Portal PortalID="1367" PlatformID="213" TargetX="236" TargetY="96" Flags="0" StringID="47629"/>
+		<!--StringID: Portal to the Raven Pass-->
+		<Portal PortalID="1368" PlatformID="207" TargetX="174" TargetY="72" Flags="0" StringID="42170"/>
+		<!--StringID: Portal to the Blazing Stones-->
+		<Portal PortalID="1369" PlatformID="208" TargetX="468" TargetY="316" Flags="1" StringID="42171"/>
+		<!--StringID: Portal to the Blazing Stones-->
+		<Portal PortalID="1370" PlatformID="208" TargetX="468" TargetY="316" Flags="0" StringID="42171"/>
+		<!--StringID: Portal to the Arena-->
+		<Portal PortalID="1371" PlatformID="204" TargetX="374" TargetY="214" Flags="0" StringID="42738"/>
+		<!--StringID: Portal to the city-->
+		<Portal PortalID="1372" PlatformID="204" TargetX="374" TargetY="202" Flags="0" StringID="42739"/>
+		<!--StringID: Portal to the Master Game-->
+		<Portal PortalID="1373" PlatformID="208" TargetX="428" TargetY="358" Flags="0" StringID="42658"/>
+		<!--StringID: -->
+		<Portal PortalID="1374" PlatformID="210" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<!--StringID: -->
+		<Portal PortalID="1375" PlatformID="210" TargetX="5" TargetY="5" Flags="0" StringID="14348"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1376" PlatformID="210" TargetX="5" TargetY="5" Flags="0" StringID="38010"/>
+		<!--StringID: Portal to the Colosseum-->
+		<Portal PortalID="1377" PlatformID="200" TargetX="73" TargetY="128" Flags="0" StringID="42932"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1378" PlatformID="210" TargetX="205" TargetY="111" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1379" PlatformID="210" TargetX="477" TargetY="357" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1380" PlatformID="210" TargetX="256" TargetY="109" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1381" PlatformID="210" TargetX="178" TargetY="94" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1382" PlatformID="210" TargetX="204" TargetY="77" Flags="0" StringID="38010"/>
+		<!--StringID: Portal inside the Labyrinth-->
+		<Portal PortalID="1383" PlatformID="210" TargetX="131" TargetY="110" Flags="0" StringID="38010"/>
+		<!--StringID: Portal to Darkwind Keep-->
+		<Portal PortalID="1384" PlatformID="211" TargetX="269" TargetY="454" Flags="0" StringID="41274"/>
+		<!--StringID: Portal into the Clockwork Crypts-->
+		<Portal PortalID="1385" PlatformID="210" TargetX="265" TargetY="461" Flags="0" StringID="42657"/>
+		<!--StringID: Portal to Empyria-->
+		<Portal PortalID="1386" PlatformID="204" TargetX="132" TargetY="243" Flags="1" StringID="37451"/>
+		<!--StringID: Portal into the Gorge-->
+		<Portal PortalID="1387" PlatformID="212" TargetX="263" TargetY="54" Flags="0" StringID="41891"/>
+	</Portals>
+</XMLChunk>
